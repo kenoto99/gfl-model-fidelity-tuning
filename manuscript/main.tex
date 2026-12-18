@@ -11,6 +11,9 @@
 \usepackage{textcomp}
 \usepackage{xcolor}
 \usepackage{url}
+\usepackage[hidelinks,bookmarks=false]{hyperref}
+% ORCID iD icon after an author name, linked to the profile (figures/orcid.pdf)
+\newcommand{\orcidlink}[1]{\,\href{https://orcid.org/#1}{\includegraphics[height=1.7ex]{orcid.pdf}}}
 \usepackage{float}
 \usepackage{array}
 \usepackage{tabularx}
@@ -36,17 +39,17 @@
 \title{Model-Fidelity-Aware Robust Tuning of Digitally Controlled Grid-Following Converters: Sampled-Data Stability and Delay Sensitivity}
 
 \author{
-\uppercase{Thananan Chooseang}\authorrefmark{1},
-\uppercase{Kritphon Phanrattanachai}\authorrefmark{2},
+\uppercase{Thananan Chooseang}\orcidlink{0009-0008-1143-9955}\authorrefmark{1},
+\uppercase{Kritphon Phanrattanachai}\orcidlink{0000-0002-7882-8006}\authorrefmark{2},
 \IEEEmembership{Member, IEEE},
-\uppercase{Prakasit Prabpal}\authorrefmark{3},
-\uppercase{Somchat Sonasang}\authorrefmark{4},
+\uppercase{Prakasit Prabpal}\orcidlink{0000-0002-2252-744X}\authorrefmark{3},
+\uppercase{Somchat Sonasang}\orcidlink{0000-0002-3261-4547}\authorrefmark{4},
 \IEEEmembership{Member, IEEE},
-\uppercase{Niwat Angkawisittpan}\authorrefmark{5},
+\uppercase{Niwat Angkawisittpan}\orcidlink{0000-0001-5413-8417}\authorrefmark{5},
 \IEEEmembership{Member, IEEE},
-\uppercase{THUNYAPUT KITTIPHOTIKLANG}\authorrefmark{6,$*$},
+\uppercase{Thunyaput Kittiphotiklang}\orcidlink{0009-0000-5826-3012}\authorrefmark{6,$*$},
 and
-\uppercase{Krischonme Bhumkittipich}\authorrefmark{7}
+\uppercase{Krischonme Bhumkittipich}\orcidlink{0000-0003-3917-4828}\authorrefmark{7}
 \IEEEmembership{Senior Member, IEEE}
 }
 
@@ -54,41 +57,41 @@ and
 \address[1]{Department of Electronic Technology,
 Pathum Thani Technical College,
 Institute of Vocational Education Central Region 1,
-Pathum Thani 12000, Thailand (e-mail: thananan@pttc.ac.th\rev{; ORCID 0009-0008-1143-9955})}
+Pathum Thani 12000, Thailand (e-mail: thananan@pttc.ac.th)}
 
 
 \address[2]{Department of Electronics and Automation
 Engineering, Faculty of Agricultural and Industrial
 Technology, Phetchabun Rajabhat University,
-Phetchabun 67000, Thailand (e-mail: kritphon.ai@pcru.ac.th\rev{; ORCID 0000-0002-7882-8006})}
+Phetchabun 67000, Thailand (e-mail: kritphon.ai@pcru.ac.th)}
 
 
 \address[3]{Department of Electrical Technology,
 Udon Thani Technical College,
 Institute of Vocational Education Northeastern Region 1,
-Udon Thani 41000, Thailand (e-mail: prakasit.pra@udontech.ac.th\rev{; ORCID 0000-0002-2252-744X})}
+Udon Thani 41000, Thailand (e-mail: prakasit.pra@udontech.ac.th)}
 
 \address[4]{Electrical Engineering and Wireless
 Communication Research Unit (EEWDU),
 Faculty of Industrial Technology,
 Nakhon Phanom University,
-Nakhon Phanom 48000, Thailand (e-mail: somchat.s@npu.ac.th\rev{; ORCID 0000-0002-3261-4547})}
+Nakhon Phanom 48000, Thailand (e-mail: somchat.s@npu.ac.th)}
 
 \address[5]{Research Unit for Electromagnetic
 Compatibility and Electromagnetic Technology (RECENT),
 Faculty of Engineering,
 Mahasarakham University,
-Maha Sarakham 44150, Thailand (e-mail: niwat.a@msu.ac.th\rev{; ORCID 0000-0001-5413-8417})}
+Maha Sarakham 44150, Thailand (e-mail: niwat.a@msu.ac.th)}
 
 \address[6]{Department of Electrical Technology,
 Institute of Vocational Education Eastern Region,
-Rayong 21000, Thailand (e-mail: thunyaput.k@technicrayong.ac.th\rev{; ORCID 0009-0000-5826-3012})}
+Rayong 21000, Thailand (e-mail: thunyaput.k@technicrayong.ac.th)}
 
 
 \address[7]{Department of Electrical Engineering,
 Faculty of Engineering,
 Rajamangala University of Technology Thanyaburi,
-Pathum Thani 12110, Thailand (e-mail: krischonme.b@en.rmutt.ac.th\rev{; ORCID 0000-0003-3917-4828})}
+Pathum Thani 12110, Thailand (e-mail: krischonme.b@en.rmutt.ac.th)}
 
 
 \tfootnote{\rev{This work received no external funding.}}
