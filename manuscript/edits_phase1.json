@@ -173,5 +173,10 @@
   "tag": "funding",
   "old": "\\tfootnote{Funding information will be provided\nfollowing confirmation of the supporting institution\nand grant number.}",
   "new": "\\tfootnote{\\rev{This work received no external funding.}}"
+ },
+ {
+  "tag": "orcid",
+  "old": "(none)",
+  "new": "ORCID identifiers added to the seven address lines"
  }
 ]
