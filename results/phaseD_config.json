@@ -1,0 +1,137 @@
+{
+ "n_seeds": 30,
+ "success_tolerance": {
+  "exact": 0.0001,
+  "sampled": 0.05
+ },
+ "representative_SCR": [
+  1.25,
+  1.5,
+  2.0,
+  3.0
+ ],
+ "systems": [
+  "base_SCR1.25",
+  "off_SCR1.25",
+  "base_SCR1.5",
+  "off_SCR1.5",
+  "base_SCR2.0",
+  "off_SCR2.0",
+  "base_SCR3.0",
+  "off_SCR3.0",
+  "path00_SCR3.0_it0",
+  "path00_SCR3.0_it1",
+  "path00_SCR3.0_it2",
+  "path00_SCR3.0_it3",
+  "path01_SCR2.5_it0",
+  "path01_SCR2.5_it1",
+  "path02_SCR2.0_it0",
+  "path02_SCR2.0_it1",
+  "path03_SCR1.6_it0",
+  "path03_SCR1.6_it1",
+  "path04_SCR1.4_it0",
+  "path05_SCR1.3_it0",
+  "path06_SCR1.25_it0",
+  "path07_SCR1.4_it0",
+  "path07_SCR1.4_it1",
+  "path08_SCR2.0_it0",
+  "path08_SCR2.0_it1",
+  "path09_SCR3.0_it0",
+  "path09_SCR3.0_it1"
+ ],
+ "systems_with_shot_runs": "base_SCR1.25, base_SCR1.5, base_SCR2.0, base_SCR3.0 (theta0 = (0.825, 0))",
+ "exact_optimizers": [
+  "COBYLA",
+  "Nelder-Mead",
+  "Powell"
+ ],
+ "sampler_levels": {
+  "1024": [
+   "COBYLA"
+  ],
+  "4096": [
+   "COBYLA"
+  ],
+  "16384": [
+   "COBYLA"
+  ]
+ },
+ "binom_levels": [
+  1024,
+  4096,
+  16384,
+  65536,
+  262144,
+  1048576,
+  4194304,
+  16777216,
+  67108864
+ ],
+ "binom_optimizers": [
+  "COBYLA",
+  "Nelder-Mead"
+ ],
+ "optimizer_settings": {
+  "exact": {
+   "COBYLA": {
+    "tol": 1e-10,
+    "options": {
+     "maxiter": 500,
+     "rhobeg": 0.5
+    }
+   },
+   "Nelder-Mead": {
+    "tol": 1e-12,
+    "options": {
+     "maxiter": 500,
+     "xatol": 1e-09,
+     "fatol": 1e-14
+    }
+   },
+   "Powell": {
+    "tol": 1e-12,
+    "options": {
+     "maxiter": 500,
+     "xtol": 1e-09,
+     "ftol": 1e-14
+    }
+   }
+  },
+  "shots": {
+   "COBYLA": {
+    "tol": 0.002,
+    "options": {
+     "maxiter": 120,
+     "rhobeg": 0.5
+    }
+   },
+   "Nelder-Mead": {
+    "tol": null,
+    "options": {
+     "maxiter": 120,
+     "maxfev": 120,
+     "xatol": 0.002,
+     "fatol": 0.0001
+    }
+   }
+  }
+ },
+ "alpha0_distribution": "uniform(-pi, pi)",
+ "seeds_rule": "np.random.SeedSequence([sum(ord(c)*(k+1) for k,c in enumerate(system_id)), mode_code, shots, optimizer_code, seed_index])",
+ "cost": "C = 1 - <b|A|x>^2 / <x|A^T A|x>, one-qubit Ry ansatz, 6 circuits per evaluation (4 overlap, 2 single-qubit)",
+ "reconstruction": "s = sigma_b * sign(<b|A|x>) * ||r|| / sqrt(<x|A^T A|x>) * x(alpha), measured with the same evaluator and shot count as the optimisation",
+ "versions": {
+  "python": "3.13.16",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "qiskit": "2.5.2"
+ },
+ "deviations_and_post_hoc_changes": [
+  "Integer seed passed to qiskit StatevectorSampler gave identical counts on every call (frozen noise); fixed by passing a numpy Generator BEFORE any reported run.",
+  "First study launch ran Nelder-Mead on the true Qiskit sampler: ~300 cost evaluations (~26 s) per run, so it was dropped for that back-end after 81 runs; those NM-sampler rows were discarded. NM is reported on the statistically equivalent binomial back-end with maxfev=120.",
+  "An earlier development launch was interrupted and resumed with reused rows; the packaged results come instead from ONE clean end-to-end run (run_all.sh) with no reused rows. Same seeds and code, so the earlier rows are reproduced exactly (compared in results/reproducibility_check.json).",
+  "Local-minimum counter of the cost landscape double-counted the periodic end point (alpha = -pi and +pi are the same state); grid changed to endpoint=False. The cost has exactly one minimum per period analytically (rank-one generalised Rayleigh quotient).",
+  "The binomial shot ladder was extended from 4.2e6 to 6.7e7 after seeing that the error decreased slowly (post-hoc extension, same protocol).",
+  "The direct-estimator diagnostic and the optimiser-hyper-parameter sensitivity were added after seeing the sampled-mode results (post-hoc analyses; labelled as such in the report and not used in the main tables)."
+ ]
+}

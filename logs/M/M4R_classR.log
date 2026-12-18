@@ -1,0 +1,5 @@
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+SF_ALL|R|rank1|s1002 7 lost of 41 ['F2_sag30', 'F2_sag50', 'F3_vrec30_200ms', 'F3_vrec50_500ms', 'F4_phase25', 'F4_phase40', 'F10_upf_scr1.2_sag30']
+SSDC_F|R|rank1|s1010 7 lost of 41 ['F2_sag30', 'F2_sag50', 'F3_vrec30_200ms', 'F3_vrec50_500ms', 'F4_phase25', 'F4_phase40', 'F10_upf_scr1.2_sag30']

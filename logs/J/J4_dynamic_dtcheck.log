@@ -1,0 +1,5 @@
+/home/claude/pkgJ/src/J4_dynamic.py:53: RuntimeWarning: Mean of empty slice
+  pre = (tr > t1 - 0.1) & (tr < t1); P_pre = np.nanmean(P[pre]) if pre.any() else np.nan
+/home/claude/pkgJ/src/J4_dynamic.py:53: RuntimeWarning: Mean of empty slice
+  pre = (tr > t1 - 0.1) & (tr < t1); P_pre = np.nanmean(P[pre]) if pre.any() else np.nan
+runs 46 wall 176.9972264766693

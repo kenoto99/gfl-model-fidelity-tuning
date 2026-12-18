@@ -1,0 +1,8 @@
+{'u': 'i_d_ref', 'y': 'dw_PLL', 'abs_R': 147.33665496321862, 'arg_R_deg': 34.878946788275144, 'gain_sign': 1, 'phase_error_with_Gfix_deg': 10.011653120121538, 'eff_cos': 0.9847724151546927, 'D_uy': 0.0}
+{'u': 'i_d_ref', 'y': '|V_pcc|', 'abs_R': 144.55470256445415, 'arg_R_deg': 111.52101961972276, 'gain_sign': 1, 'phase_error_with_Gfix_deg': 86.65372595156916, 'eff_cos': 0.05837030339539979, 'D_uy': 2.842963400417897}
+{'u': 'i_d_ref', 'y': 'P_pcc', 'abs_R': 144.554702543136, 'arg_R_deg': 111.52101962083725, 'gain_sign': 1, 'phase_error_with_Gfix_deg': 86.65372595268363, 'eff_cos': 0.05837030337598185, 'D_uy': 2.842963400417897}
+{'u': 'i_d_ref', 'y': 'Q_pcc', 'abs_R': 188.60275023948333, 'arg_R_deg': 74.48921017672915, 'gain_sign': 1, 'phase_error_with_Gfix_deg': 49.621916508575524, 'eff_cos': 0.6478285536496526, 'D_uy': 2.7755575615628914e-11}
+{'u': 'i_q_ref', 'y': 'dw_PLL', 'abs_R': 115.99109316168416, 'arg_R_deg': 121.36940445725024, 'gain_sign': 1, 'phase_error_with_Gfix_deg': 96.50211078909663, 'eff_cos': -0.11323981709638185, 'D_uy': 1.9900743804042444}
+{'u': 'i_q_ref', 'y': '|V_pcc|', 'abs_R': 113.80099525334619, 'arg_R_deg': -161.98852271130215, 'gain_sign': 1, 'phase_error_with_Gfix_deg': 173.14418362054423, 'eff_cos': -0.9928496902195797, 'D_uy': 0.0}
+{'u': 'i_q_ref', 'y': 'P_pcc', 'abs_R': 113.80099523656342, 'arg_R_deg': -161.98852271018768, 'gain_sign': 1, 'phase_error_with_Gfix_deg': 173.14418362165873, 'eff_cos': -0.9928496902219016, 'D_uy': 0.0}
+{'u': 'i_q_ref', 'y': 'Q_pcc', 'abs_R': 148.47791392467127, 'arg_R_deg': 160.97966784570423, 'gain_sign': 1, 'phase_error_with_Gfix_deg': 136.11237417755063, 'eff_cos': -0.720700848965062, 'D_uy': 2.8429634005289195}

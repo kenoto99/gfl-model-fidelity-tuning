@@ -1,0 +1,67 @@
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+S3_lowgain_td 104 runs
+[
+ {
+  "design": "B4_Kscaled",
+  "K": 0.0,
+  "phi": -30,
+  "J": 0.48269222108981064,
+  "J_mean": 0.5997634697421752,
+  "n_stable": 30,
+  "u_gain": null,
+  "violation": 0.0
+ },
+ {
+  "design": "B4_Kscaled",
+  "K": 0.5,
+  "phi": -30,
+  "J": 0.5387525815267519,
+  "J_mean": 0.6200005041803961,
+  "n_stable": 30,
+  "u_gain": 0.17255099977253496,
+  "violation": 0.0
+ },
+ {
+  "design": "B4_Kscaled",
+  "K": 1.0,
+  "phi": -30,
+  "J": 0.5612271086690789,
+  "J_mean": 0.635018540876507,
+  "n_stable": 30,
+  "u_gain": 0.2941344404698073,
+  "violation": 0.0
+ },
+ {
+  "design": "B4_Kscaled",
+  "K": 1.5,
+  "phi": -30,
+  "J": 0.5867580972388997,
+  "J_mean": 0.64815568214003,
+  "n_stable": 30,
+  "u_gain": 0.3879017685505345,
+  "violation": 0.0
+ },
+ {
+  "design": "B4_Kscaled",
+  "K": 2.0,
+  "phi": -30,
+  "J": 0.6134002338159356,
+  "J_mean": 0.6604465229736695,
+  "n_stable": 30,
+  "u_gain": 0.46816092992502706,
+  "violation": 0.0
+ },
+ {
+  "design": "B4_Kscaled",
+  "K": 2.7,
+  "phi": -30,
+  "J": 0.6369272282618095,
+  "J_mean": 0.6746154263716914,
+  "n_stable": 30,
+  "u_gain": 0.5708250666148926,
+  "violation": 0.7082506661489263
+ }
+]
+lowgain wall 138.3

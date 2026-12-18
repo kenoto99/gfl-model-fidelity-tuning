@@ -1,0 +1,12 @@
+[
+ {
+  "figure": "figL3_01_convergence.png",
+  "data": "results/L/L3_de_runs.json, results/K/K4_opt_runs*.json",
+  "script": "src/L3_analyze.py"
+ },
+ {
+  "figure": "figL3_02_seed_spread.png",
+  "data": "results/L/L3_de_runs.json, L3_nm_runs.json",
+  "script": "src/L3_analyze.py"
+ }
+]

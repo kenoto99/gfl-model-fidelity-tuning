@@ -1,0 +1,53 @@
+{
+"none": {
+"diverged": 8,
+"settled": 2
+},
+"PhaseB_fixed_original": {
+"limit cycle / not settled": 3,
+"diverged": 5,
+"settled": 2
+},
+"F_robust_fixed": {
+"limit cycle / not settled": 2,
+"diverged": 6,
+"settled": 2
+},
+"F_reviewer_fixed": {
+"limit cycle / not settled": 2,
+"diverged": 6,
+"settled": 2
+},
+"J2A_robust_fixed": {
+"settled": 5,
+"diverged": 5
+},
+"J2A2_fixed_POSTHOC": {
+"limit cycle / not settled": 2,
+"diverged": 6,
+"settled": 2
+},
+"J4_Rstab_M4_POSTHOC": {
+"settled": 4,
+"diverged": 6
+},
+"J4_RA2_M4_POSTHOC": {
+"settled": 4,
+"diverged": 6
+},
+"J2B_schedule": {
+"limit cycle / not settled": 8,
+"diverged": 16,
+"settled": 6
+},
+"J2B2_schedule_POSTHOC": {
+"limit cycle / not settled": 13,
+"diverged": 16,
+"settled": 1
+},
+"Classical_adaptive_offline_table": {
+"limit cycle / not settled": 15,
+"diverged": 15
+}
+}
+{'agree': 217, 'n': 230} {'runs_with_any_saturation': 227, 'n_runs': 230}

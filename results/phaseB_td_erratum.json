@@ -1,0 +1,95 @@
+{
+ "description": "Discrepancy check found during the Phase D-F reproduction: the Phase B time-domain table (phaseB.py, `simulate`) evaluated the plant\nOUTPUTS (P_pcc, delta-omega) with the UN-modulated current reference w = [i_d0, i_q0, E] instead of [i_d0 + delta i_d*, i_q0, E].\nThe state trajectories were correct (the ODE used the modulated reference); only the post-processed P_pcc (which depends algebraically on\ni_d* through the current-controller PI term) was affected, and with it the P-based settling time.  delta-omega has no direct feed-through\nfrom i_d* (D = 0), so peak delta-omega, delta i_d*, RMS effort and peak current are unaffected.  Open-loop rows (delta i_d* = 0) are unaffected.\nThis script re-runs the Phase B cases with the corrected post-processing (the Phase C / F simulator) and writes\nresults/phaseB_td_erratum.json.  Original Phase B files are not modified.",
+ "cases": {
+  "1.25": {
+   "OL": {
+    "peak_dP_phaseB": 0.38633443077191965,
+    "peak_dP_corrected": 0.38633443068810674,
+    "settle_phaseB": null,
+    "settle_corrected": NaN,
+    "peak_dw_Hz_phaseB": 9.877149619074482,
+    "peak_dw_Hz_corrected": 9.877149618911755,
+    "peak_ud_phaseB": 0.0,
+    "peak_ud_corrected": 0.0,
+    "rms_ud_phaseB": 0.0,
+    "rms_ud_corrected": 0.0,
+    "peak_current_phaseB": 1.0007976512178312,
+    "peak_current_corrected": 1.0007976512577752
+   },
+   "CL": {
+    "peak_dP_phaseB": 0.06829367762183591,
+    "peak_dP_corrected": 0.06684640804061381,
+    "settle_phaseB": 0.04320000000000124,
+    "settle_corrected": 0.034000000000000974,
+    "peak_dw_Hz_phaseB": 1.6288990228205709,
+    "peak_dw_Hz_corrected": 1.6288990230043994,
+    "peak_ud_phaseB": 0.02450731001654933,
+    "peak_ud_corrected": 0.024507310018548077,
+    "rms_ud_phaseB": 0.0020827887663562297,
+    "rms_ud_corrected": 0.002082788766249161,
+    "peak_current_phaseB": 1.0244793487149815,
+    "peak_current_corrected": 1.024479348666881
+   }
+  },
+  "1.4": {
+   "OL": {
+    "peak_dP_phaseB": 0.07497559098914575,
+    "peak_dP_corrected": 0.07497559098907469,
+    "settle_phaseB": 0.18800000000000539,
+    "settle_corrected": 0.18800000000000539,
+    "peak_dw_Hz_phaseB": 1.5786586708341501,
+    "peak_dw_Hz_corrected": 1.5786586708361319,
+    "peak_ud_phaseB": 0.0,
+    "peak_ud_corrected": 0.0,
+    "rms_ud_phaseB": 0.0,
+    "rms_ud_corrected": 0.0,
+    "peak_current_phaseB": 1.0000259274931385,
+    "peak_current_corrected": 1.0000259274940646
+   },
+   "CL": {
+    "peak_dP_phaseB": 0.05367252836867531,
+    "peak_dP_corrected": 0.05796073667328827,
+    "settle_phaseB": 0.03920000000000112,
+    "settle_corrected": 0.029600000000000848,
+    "peak_dw_Hz_phaseB": 1.2891760680173396,
+    "peak_dw_Hz_corrected": 1.289176068629932,
+    "peak_ud_phaseB": 0.019188779143201287,
+    "peak_ud_corrected": 0.01918877914528125,
+    "rms_ud_phaseB": 0.0015900153767451793,
+    "rms_ud_corrected": 0.0015900153768315486,
+    "peak_current_phaseB": 1.019092198070625,
+    "peak_current_corrected": 1.019092198081603
+   }
+  },
+  "2.0": {
+   "OL": {
+    "peak_dP_phaseB": 0.041681326750866554,
+    "peak_dP_corrected": 0.04168132675482905,
+    "settle_phaseB": 0.038600000000001106,
+    "settle_corrected": 0.038600000000001106,
+    "peak_dw_Hz_phaseB": 0.7736265969415856,
+    "peak_dw_Hz_corrected": 0.7736265969943973,
+    "peak_ud_phaseB": 0.0,
+    "peak_ud_corrected": 0.0,
+    "rms_ud_phaseB": 0.0,
+    "rms_ud_corrected": 0.0,
+    "peak_current_phaseB": 1.0000044751923225,
+    "peak_current_corrected": 1.0000044751922688
+   },
+   "CL": {
+    "peak_dP_phaseB": 0.03789754160532144,
+    "peak_dP_corrected": 0.043690838856000336,
+    "settle_phaseB": 0.02380000000000068,
+    "settle_corrected": 0.02380000000000068,
+    "peak_dw_Hz_phaseB": 0.7248627415761026,
+    "peak_dw_Hz_corrected": 0.7248627415048299,
+    "peak_ud_phaseB": 0.010661218024056096,
+    "peak_ud_corrected": 0.01066121803796502,
+    "rms_ud_phaseB": 0.00088884426434877,
+    "rms_ud_corrected": 0.0008888442644518442,
+    "peak_current_phaseB": 1.0105983461581596,
+    "peak_current_corrected": 1.0105983461664747
+   }
+  }
+ }
+}

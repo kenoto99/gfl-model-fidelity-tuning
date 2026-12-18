@@ -1,0 +1,46 @@
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: divide by zero encountered in log
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: invalid value encountered in add
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: divide by zero encountered in log
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: invalid value encountered in add
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: invalid value encountered in multiply
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: invalid value encountered in multiply
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: invalid value encountered in log
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: invalid value encountered in log
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+F5_g+all_zwide 11 0.8149 {'fc_cl': 297.378, 'fz_cl': 5.0, 'fn_pll': 8.067, 'z_pll': 1.897, 'g': 0.588, 'pf': 300.0, 'Rv': 0.2}
+F5_g+all_zwide 22 0.8154 {'fc_cl': 300.0, 'fz_cl': 40.0, 'fn_pll': 8.0, 'z_pll': 0.916, 'g': 0.598, 'pf': 52.72, 'Rv': 0.097}
+F5_g+all_zwide 33 0.8158 {'fc_cl': 298.844, 'fz_cl': 5.0, 'fn_pll': 8.0, 'z_pll': 2.0, 'g': 0.571, 'pf': 300.0, 'Rv': 0.2}
+S3_all+SSDC_sat_zwide 11 0.8286 {'fc_cl': 300.0, 'fz_cl': 5.0, 'fn_pll': 8.0, 'z_pll': 2.0, 'g': 0.519, 'pf': 288.859, 'Rv': 0.187, 'K': 0.588, 'phi': -59.025, 'fll': 26.906}
+S3_all+SSDC_sat_zwide 22 0.8176 {'fc_cl': 241.195, 'fz_cl': 5.0, 'fn_pll': 8.066, 'z_pll': 2.0, 'g': 0.635, 'pf': 300.0, 'Rv': 0.199, 'K': 0.006, 'phi': -60.0, 'fll': 45.0}
+S3_all+SSDC_sat_zwide 33 0.8122 {'fc_cl': 283.825, 'fz_cl': 5.0, 'fn_pll': 8.0, 'z_pll': 1.494, 'g': 0.55, 'pf': 229.518, 'Rv': 0.108, 'K': 2.167, 'phi': -60.0, 'fll': 21.792}
+F5P_g+all_perf_zwide 11 0.7213 {'fc_cl': 298.103, 'fz_cl': 5.0, 'fn_pll': 15.0, 'z_pll': 1.229, 'g': 0.667, 'pf': 299.611, 'Rv': 0.199}
+F5P_g+all_perf_zwide 22 0.7168 {'fc_cl': 292.628, 'fz_cl': 5.0, 'fn_pll': 15.004, 'z_pll': 1.226, 'g': 0.671, 'pf': 296.611, 'Rv': 0.2}
+F5P_g+all_perf_zwide 33 0.7181 {'fc_cl': 299.023, 'fz_cl': 5.011, 'fn_pll': 15.0, 'z_pll': 1.234, 'g': 0.662, 'pf': 296.093, 'Rv': 0.2}
+S3P_all+SSDC_sat_perf_zwide 11 0.7574 {'fc_cl': 213.63, 'fz_cl': 5.436, 'fn_pll': 15.217, 'z_pll': 1.198, 'g': 0.724, 'pf': 300.0, 'Rv': 0.189, 'K': 0.616, 'phi': -37.995, 'fll': 15.0}
+S3P_all+SSDC_sat_perf_zwide 22 0.7671 {'fc_cl': 298.245, 'fz_cl': 5.0, 'fn_pll': 15.0, 'z_pll': 1.147, 'g': 0.659, 'pf': 300.0, 'Rv': 0.187, 'K': 0.534, 'phi': -47.626, 'fll': 25.799}
+S3P_all+SSDC_sat_perf_zwide 33 0.7664 {'fc_cl': 300.0, 'fz_cl': 5.0, 'fn_pll': 15.06, 'z_pll': 1.053, 'g': 0.655, 'pf': 300.0, 'Rv': 0.115, 'K': 1.709, 'phi': -60.0, 'fll': 22.217}
+F1P_g_perf_zwide 11 0.5192 {'fc_cl': 299.881, 'fz_cl': 5.0, 'fn_pll': 15.008, 'z_pll': 1.784, 'g': 0.542}
+F1P_g_perf_zwide 22 0.5185 {'fc_cl': 297.004, 'fz_cl': 5.001, 'fn_pll': 15.0, 'z_pll': 1.786, 'g': 0.548}
+F1P_g_perf_zwide 33 0.5193 {'fc_cl': 300.0, 'fz_cl': 5.0, 'fn_pll': 15.0, 'z_pll': 1.788, 'g': 0.542}
+S2P_g+SSDC_sat_perf_zwide 11 0.5619 {'fc_cl': 200.0, 'fz_cl': 5.0, 'fn_pll': 15.0, 'z_pll': 1.467, 'g': 0.724, 'K': 0.307, 'phi': -16.834, 'fll': 19.285}
+S2P_g+SSDC_sat_perf_zwide 22 0.5609 {'fc_cl': 265.167, 'fz_cl': 5.059, 'fn_pll': 15.375, 'z_pll': 1.756, 'g': 0.608, 'K': 0.122, 'phi': 5.433, 'fll': 45.0}
+S2P_g+SSDC_sat_perf_zwide 33 0.5876 {'fc_cl': 200.0, 'fz_cl': 5.0, 'fn_pll': 15.132, 'z_pll': 1.496, 'g': 0.712, 'K': 0.543, 'phi': -30.829, 'fll': 16.878}

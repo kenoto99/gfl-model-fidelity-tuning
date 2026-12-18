@@ -1,0 +1,67 @@
+n rows 40
+
+per-run table (arch seed train_obj hold_min hold_lf val_min K plateaued stable):
+SF_ALL    6001 train 0.3866 viol 0.000 hold 0.2978 lf 0.3794 val 0.4125 K 0.0000 plateau True gain25 0.0080 stable 192 fail 0 inf 1336 wall 876 worst 1.1/600/2475.8210850139544
+SF_ALL    6002 train 0.3925 viol 0.000 hold 0.3006 lf 0.3574 val 0.4142 K 0.0000 plateau True gain25 0.0047 stable 192 fail 0 inf 929 wall 613 worst 1.1/600/2476.573310266077
+SF_ALL    6003 train 0.3938 viol 0.000 hold 0.3014 lf 0.3598 val 0.4147 K 0.0000 plateau True gain25 0.0054 stable 192 fail 0 inf 1258 wall 1954 worst 1.1/600/2476.816394145212
+SF_ALL    6004 train 0.3772 viol 0.000 hold 0.2616 lf 0.3514 val 0.4111 K 0.0000 plateau False gain25 0.0187 stable 192 fail 0 inf 1540 wall 619 worst 5.0/600/326.04441295294174
+SF_ALL    6005 train 0.3565 viol 0.000 hold 0.1793 lf 0.3781 val 0.3321 K 0.0000 plateau False gain25 0.0139 stable 192 fail 0 inf 2139 wall 630 worst 5.0/600/356.999233186064
+SF_ALL    6006 train 0.3901 viol 0.000 hold 0.2996 lf 0.3653 val 0.4138 K 0.0000 plateau False gain25 0.0134 stable 192 fail 0 inf 1331 wall 605 worst 1.1/600/2476.2316157634855
+SF_ALL    6007 train 0.3652 viol 0.000 hold 0.2174 lf 0.3420 val 0.3903 K 0.0000 plateau True gain25 0.0089 stable 192 fail 0 inf 1778 wall 619 worst 5.0/600/352.91702154616064
+SF_ALL    6008 train 0.3872 viol 0.000 hold 0.2981 lf 0.3672 val 0.4126 K 0.0000 plateau False gain25 0.0104 stable 192 fail 0 inf 1550 wall 615 worst 1.1/600/2475.970998022038
+SF_ALL    6009 train 0.3888 viol 0.000 hold 0.2987 lf 0.3591 val 0.4131 K 0.0000 plateau True gain25 0.0060 stable 192 fail 0 inf 1321 wall 625 worst 1.1/600/2476.316383018356
+SF_ALL    6010 train 0.3862 viol 0.000 hold 0.2972 lf 0.3681 val 0.4128 K 0.0000 plateau False gain25 0.0152 stable 192 fail 0 inf 870 wall 620 worst 5.0/500/2405.7709987609023
+SF_DFF    6001 train 0.2966 viol 0.000 hold 0.2454 lf 0.2454 val 0.2828 K 0.0000 plateau False gain25 0.0114 stable 192 fail 0 inf 2270 wall 661 worst 1.1/600/86.07490151625088
+SF_DFF    6002 train 0.2892 viol 0.000 hold 0.2380 lf 0.2424 val 0.2769 K 0.0000 plateau True gain25 0.0068 stable 192 fail 0 inf 1930 wall 1106 worst 5.0/500/2455.5982360823377
+SF_DFF    6003 train 0.2901 viol 0.000 hold 0.2203 lf 0.2203 val 0.2805 K 0.0000 plateau True gain25 0.0073 stable 192 fail 0 inf 2303 wall 868 worst 1.3/400/43.68300503286806
+SF_DFF    6004 train 0.2966 viol 0.000 hold 0.2209 lf 0.2209 val 0.2938 K 0.0000 plateau True gain25 0.0091 stable 192 fail 0 inf 1794 wall 667 worst 1.3/400/39.27999567641036
+SF_DFF    6005 train 0.3143 viol 0.000 hold 0.2666 lf 0.2666 val 0.3254 K 0.0000 plateau True gain25 0.0026 stable 192 fail 0 inf 2302 wall 662 worst 1.3/400/14.350807701711819
+SF_DFF    6006 train 0.3002 viol 0.000 hold 0.2334 lf 0.2334 val 0.2859 K 0.0000 plateau True gain25 0.0036 stable 192 fail 0 inf 1817 wall 640 worst 1.3/400/40.21616602232729
+SF_DFF    6007 train 0.2819 viol 0.000 hold 0.2233 lf 0.2233 val 0.2622 K 0.0000 plateau True gain25 0.0091 stable 192 fail 0 inf 2234 wall 654 worst 1.3/400/49.34415822569825
+SF_DFF    6008 train 0.2850 viol 0.000 hold 0.2350 lf 0.2350 val 0.2703 K 0.0000 plateau True gain25 0.0097 stable 192 fail 0 inf 2237 wall 666 worst 1.1/600/88.07539278798575
+SF_DFF    6009 train 0.3104 viol 0.000 hold 0.2708 lf 0.2763 val 0.3341 K 0.0000 plateau True gain25 0.0066 stable 192 fail 0 inf 2083 wall 669 worst 5.0/500/2448.893777584689
+SF_DFF    6010 train 0.3067 viol 0.000 hold 0.2671 lf 0.2712 val 0.3012 K 0.0000 plateau False gain25 0.0254 stable 192 fail 0 inf 2421 wall 651 worst 5.0/500/2452.511095225608
+SF_PLEAD  6001 train 0.3606 viol 0.000 hold 0.1939 lf 0.3554 val 0.3623 K 0.0000 plateau False gain25 0.0144 stable 192 fail 0 inf 1853 wall 650 worst 5.0/600/358.8024474462762
+SF_PLEAD  6002 train 0.3355 viol 0.000 hold 0.1261 lf 0.3382 val 0.2684 K 0.0000 plateau True gain25 0.0036 stable 192 fail 0 inf 1698 wall 992 worst 5.0/600/368.6963540971257
+SF_PLEAD  6003 train 0.3607 viol 0.000 hold 0.2397 lf 0.3473 val 0.4128 K 0.0000 plateau False gain25 0.0190 stable 192 fail 0 inf 2267 wall 916 worst 5.0/600/337.4176631072532
+SF_PLEAD  6004 train 0.3766 viol 0.000 hold 0.2840 lf 0.3653 val 0.4099 K 0.0000 plateau False gain25 0.0195 stable 192 fail 0 inf 1870 wall 643 worst 5.0/600/316.23082503951105
+SF_PLEAD  6005 train 0.3721 viol 0.000 hold 0.2471 lf 0.3410 val 0.4102 K 0.0000 plateau True gain25 0.0073 stable 192 fail 0 inf 1894 wall 647 worst 5.0/600/338.2830953435184
+SF_PLEAD  6006 train 0.3661 viol 0.000 hold 0.2771 lf 0.3592 val 0.3947 K 0.0000 plateau False gain25 0.0121 stable 192 fail 0 inf 1723 wall 621 worst 5.0/600/327.48074299924986
+SF_PLEAD  6007 train 0.3741 viol 0.000 hold 0.2596 lf 0.3452 val 0.4102 K 0.0000 plateau False gain25 0.0295 stable 192 fail 0 inf 1769 wall 641 worst 5.0/600/325.9148213983283
+SF_PLEAD  6008 train 0.2796 viol 0.000 hold 0.2040 lf 0.2985 val 0.3383 K 0.0000 plateau False gain25 0.0201 stable 192 fail 0 inf 2758 wall 639 worst 5.0/500/2430.5315373939425
+SF_PLEAD  6009 train 0.3395 viol 0.000 hold 0.1620 lf 0.3530 val 0.3334 K 0.0000 plateau True gain25 0.0055 stable 192 fail 0 inf 2218 wall 654 worst 5.0/600/380.18670679772447
+SF_PLEAD  6010 train 0.3625 viol 0.000 hold 0.1979 lf 0.3772 val 0.3562 K 0.0000 plateau False gain25 0.0164 stable 192 fail 0 inf 2584 wall 642 worst 5.0/600/342.2509990424137
+SSDC_F    6001 train 0.3888 viol 0.000 hold 0.2991 lf 0.3599 val 0.4135 K 0.0179 plateau False gain25 0.0128 stable 192 fail 0 inf 1444 wall 892 worst 1.1/600/2476.3679951776444
+SSDC_F    6002 train 0.3681 viol 0.000 hold 0.2409 lf 0.3485 val 0.4079 K 0.0321 plateau True gain25 0.0052 stable 192 fail 0 inf 1863 wall 623 worst 5.0/600/344.15861313425995
+SSDC_F    6003 train 0.3906 viol 0.000 hold 0.2996 lf 0.3785 val 0.4137 K 0.0000 plateau False gain25 0.0100 stable 192 fail 0 inf 1591 wall 1920 worst 1.1/600/2476.4082980693192
+SSDC_F    6004 train 0.3446 viol 0.000 hold 0.1678 lf 0.3548 val 0.3393 K 0.0064 plateau True gain25 0.0007 stable 192 fail 0 inf 2227 wall 636 worst 5.0/600/368.3241946670876
+SSDC_F    6005 train 0.3874 viol 0.000 hold 0.2985 lf 0.3594 val 0.4131 K 0.0642 plateau True gain25 0.0056 stable 192 fail 0 inf 1505 wall 652 worst 5.0/500/2405.4628122593235
+SSDC_F    6006 train 0.3403 viol 0.000 hold 0.1349 lf 0.3429 val 0.2779 K 0.0000 plateau True gain25 0.0044 stable 192 fail 0 inf 2198 wall 615 worst 5.0/600/365.4185046496375
+SSDC_F    6007 train 0.3418 viol 0.000 hold 0.1511 lf 0.3594 val 0.3221 K 0.0079 plateau True gain25 0.0019 stable 192 fail 0 inf 2144 wall 626 worst 5.0/600/383.7065903541904
+SSDC_F    6008 train 0.3896 viol 0.000 hold 0.2994 lf 0.3703 val 0.4132 K 0.0853 plateau True gain25 0.0099 stable 192 fail 0 inf 1207 wall 621 worst 1.1/600/2475.646578432862
+SSDC_F    6009 train 0.3420 viol 0.000 hold 0.1520 lf 0.3568 val 0.3292 K 0.2137 plateau True gain25 0.0016 stable 192 fail 0 inf 1630 wall 622 worst 5.0/600/385.6325567836243
+SSDC_F    6010 train 0.3904 viol 0.000 hold 0.2999 lf 0.3609 val 0.4139 K 0.0301 plateau True gain25 0.0099 stable 192 fail 0 inf 1590 wall 647 worst 1.1/600/2476.2049640100063
+
+training medians {'SF_ALL': np.float64(0.38693262846785814), 'SF_DFF': np.float64(0.29657390627373365), 'SF_PLEAD': np.float64(0.3616234688310084), 'SSDC_F': np.float64(0.3777470019782983)}
+strongest SF by training median: SF_ALL
+hold_min B [0.1349 0.1511 0.152  0.1678 0.2409 0.2985 0.2991 0.2994 0.2996 0.2999]
+hold_min A [0.1793 0.2174 0.2616 0.2972 0.2978 0.2981 0.2987 0.2996 0.3006 0.3014]
+primary HL -0.002159164901439997 CI [-0.13089639  0.00157444] MW p 0.3846730627355087
+CI with seed 1 / 2: [-0.13089639  0.00157444] [-0.13089639  0.0015487 ]
+training-selected B 6003 A 6003 P1 -0.001725728889360123
+S1_lf HL -0.0043877592652291075 CI [-0.01331534  0.00497536] P1 0.018672136834806174
+S3 val HL -0.001111223054603594
+hold medians {'SF_ALL': np.float64(0.29793101550220275), 'SF_DFF': np.float64(0.23649054766552435), 'SF_PLEAD': np.float64(0.22186357418272534), 'SSDC_F': np.float64(0.26970804886654975)}
+K_B [0.0179494106423807, 0.03209760731724904, 0.0, 0.006352618990125533, 0.06422403876020685, 0.0, 0.007897561486462933, 0.0852699240779939, 0.21366764583805653, 0.03009272745659081] n<0.06 7
+plateaued {'SF_ALL': 5, 'SF_DFF': 8, 'SF_PLEAD': 3, 'SSDC_F': 8}
+HL without worst B seed -0.0013227158980866904 [-0.11080861  0.00185376]
+pair D-A HL -0.0410 p 0.0452
+pair C-A HL -0.0539 p 0.0091
+pair B-A HL -0.0022 p 0.3847
+pair C-D HL -0.0227 p 0.4727
+pair B-D HL +0.0242 p 0.6776
+pair B-C HL +0.0224 p 0.4274
+SF_ALL kendall train vs hold SignificanceResult(statistic=np.float64(0.9999999999999999), pvalue=np.float64(5.511463844797178e-07))
+SF_DFF kendall train vs hold SignificanceResult(statistic=np.float64(0.5111111111111111), pvalue=np.float64(0.04662257495590829))
+SF_PLEAD kendall train vs hold SignificanceResult(statistic=np.float64(0.6888888888888888), pvalue=np.float64(0.00468694885361552))
+SSDC_F kendall train vs hold SignificanceResult(statistic=np.float64(0.9555555555555554), pvalue=np.float64(5.5114638447971785e-06))

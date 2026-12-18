@@ -1,0 +1,159 @@
+{
+ "design_set": {
+  "SCR": [
+   1.25,
+   1.4,
+   1.6,
+   2.0,
+   3.0
+  ],
+  "delay_us": [
+   0,
+   100,
+   150,
+   200,
+   300,
+   450
+  ],
+  "plant": "nominal Phase A plant, X/R 10, voltage-support op. point (|i*|=1, |V|=1)",
+  "ssdc_delay_ms": 1.0,
+  "ff": "full unfiltered PCC-voltage feed-forward (K4 varies this)",
+  "angle_comp": "ideal at nominal frequency (rot = 0)"
+ },
+ "case_metric": "zeta_min = min damping ratio of oscillatory roots with |lambda| < 2*pi*400 (Pade-5); an unstable real root -> -1",
+ "objectives": {
+  "R": "robust delay-agnostic design: maximise J_rob = min over all 30 (SCR, delay) cases of zeta_min; tie-break mean",
+  "P_d": "known-delay design for delay d: maximise J_d = min over the 5 SCRs at delay d",
+  "family_PI": "PI-only retune (PLL fixed at original 35 Hz / 0.5): maximise J_rob",
+  "family_PLL": "PLL-only retune (PI fixed at original 200 Hz / 20 Hz): maximise J_rob"
+ },
+ "inner_grid": {
+  "fc_cl": [
+   100,
+   125,
+   150,
+   200,
+   250,
+   300
+  ],
+  "fz_cl": [
+   5,
+   10,
+   20,
+   40
+  ],
+  "fn_pll": [
+   8,
+   10,
+   12.5,
+   15,
+   20,
+   25,
+   35
+  ],
+  "z_pll": [
+   0.5,
+   0.707,
+   1.0
+  ]
+ },
+ "constraints": {
+  "current_loop_bandwidth_Hz": [
+   100,
+   300
+  ],
+  "pll_natural_freq_Hz": [
+   8,
+   35
+  ],
+  "pll_damping": [
+   0.5,
+   1.0
+  ],
+  "note": "100 Hz minimum current-loop bandwidth for current tracking; 300 Hz maximum = fs/16.7 at 5 kHz sampling (Ts = 200 us); PLL >= 8 Hz for synchronisation speed; limits checked inactive at every operating point"
+ },
+ "compensation_variants": {
+  "rot": [
+   "nominal (rot=0, baseline)",
+   "uncompensated (rot=-w0*Tdi)"
+  ],
+  "pred": [
+   false,
+   true
+  ]
+ },
+ "ssdc": {
+  "structure": "unchanged J2 SSDC: washout 0.5 s, LPF 200 Hz, delay 1 ms, lead-lag, gain, dw_PLL -> delta i_d*",
+  "grid": {
+   "K": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.4,
+    1.5,
+    1.6,
+    1.7,
+    1.8,
+    1.9,
+    2.0,
+    2.1,
+    2.2,
+    2.3,
+    2.4,
+    2.5,
+    2.6,
+    2.7,
+    2.8,
+    2.9,
+    3.0
+   ],
+   "phi_deg": [
+    -60,
+    -55,
+    -50,
+    -45,
+    -40,
+    -35,
+    -30,
+    -25,
+    -20,
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+   ],
+   "lead_lag_centre_Hz": [
+    20.0,
+    38.0
+   ]
+  },
+  "objective": "same J as the inner design it is added to (same case set); the SSDC receives the same evaluation budget (1500 points) as the 504-point inner grid x 3",
+  "inners": [
+   "ORIG",
+   "R",
+   "P_300"
+  ]
+ }
+}

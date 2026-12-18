@@ -1,0 +1,5 @@
+test,switching,extra_delay,max_abs_diff,identical
+V1,False,0,0.0,True
+V1,False,1,0.0,True
+V1,True,0,0.0,True
+V1,True,1,0.0,True

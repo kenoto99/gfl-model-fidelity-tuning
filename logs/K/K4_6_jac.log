@@ -1,0 +1,17 @@
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+ALL_SSDCfree|R done
+F_ALL+SSDC|R done
+G_ALL+schedSSDC|R done
+ALL_SSDCfree|P30 done
+F_ALL+SSDC|P30 done
+G_ALL+schedSSDC|P30 done
+ALL_SSDCfree|P30A done
+F_ALL+SSDC|P30A done
+C_W_F5_g+all done
+C_W_S3_all+SSDC_sat done
+C_W_F5P_g+all_perf done
+C_W_S3P_all+SSDC_sat_perf done
+C_B4_Rff_g0.75+SSDC done
+wall 646.0271933078766

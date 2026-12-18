@@ -1,0 +1,8 @@
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+[18:56:56] N1_SF_ALL_P30A_NM-fromSSDCbest_K0_s0.json train 0.5192 J 0.5192 hold 0.1332 K 0.000 rho 0.282 wall 193s
+[19:03:25] N1_SSDC_F_P30A_NM-fromSFbest_addSSDC_s0.json train 0.4284 J 0.4284 hold 0.1125 K 0.034 rho 0.342 wall 387s

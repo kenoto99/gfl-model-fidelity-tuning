@@ -1,0 +1,7 @@
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+K4 runs 160 wall 80.8

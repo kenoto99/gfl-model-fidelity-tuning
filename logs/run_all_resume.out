@@ -1,0 +1,32 @@
+skip A
+skip A_scale
+skip B
+skip B_chan
+skip C
+skip C_konly
+skip C_td
+skip ABC_check
+skip B_erratum
+skip A_erratum
+skip D_setup
+skip D_study
+skip D_summarise
+skip D_traces
+skip D_diag
+skip D_tuning
+skip D_config
+skip E_main
+skip E_propagation
+skip E_sequences
+skip E_uncertainty
+skip E_summarise
+skip E_schedscan
+skip F_modal
+skip F_timedomain
+[20:43:27] start F_robustness
+[20:45:39] done  F_robustness (132 s)
+[20:45:39] start F_ablation
+[20:45:40] done  F_ablation (1 s)
+[20:45:40] start F_timing
+[20:48:49] done  F_timing (189 s)
+ALL STAGES DONE

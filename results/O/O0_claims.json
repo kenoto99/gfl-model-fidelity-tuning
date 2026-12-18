@@ -1,0 +1,646 @@
+{
+ "C1": {
+  "claim": "DE found little robust SSDC advantage",
+  "n": [
+   10,
+   10
+  ],
+  "HL": 0.000338012006326896,
+  "CI95": [
+   -0.006159259487571761,
+   0.028647788181985726
+  ],
+  "stored_HL": 0.000338012006326896,
+  "stored_CI": [
+   -0.006159259487571761,
+   0.028647788181985726
+  ],
+  "K_winners_B": [
+   0.0,
+   0.077,
+   1.0743,
+   0.0,
+   0.0002,
+   0.7376,
+   0.0,
+   0.2537,
+   0.0301,
+   0.1198
+  ],
+  "n_K_lt_006": 5,
+  "CMA_HL": 0.0012067899592442671,
+  "CMA_CI": [
+   -0.06690788861799668,
+   0.11606063783192577
+  ],
+  "CMA_feasible_HL": 0.0889406469587555,
+  "CMA_feasible_CI": [
+   -0.009430911437013745,
+   0.1286998959877816
+  ],
+  "CMA_feasible_n": [
+   7,
+   8
+  ],
+  "verdict": "REPRODUCED"
+ },
+ "C2": {
+  "claim": "Sampled-data evaluation could reverse controller rankings",
+  "rerun_identical_to_N4_record": true,
+  "wall_s": 204.71114420890808,
+  "lines": [
+   "DE continuous: HL(B-A) +0.0003 CI [-0.0062, 0.0286]  P1 training-selected -0.0008  medians B 0.1311 A 0.1314",
+   "DE sampled   : HL(B-A) -0.0061 CI [-0.0305, 0.0047]  P1 training-selected -0.0010  medians B 0.1444 A 0.1510",
+   "DE sampled, feasible runs only (n 10 vs 10): HL -0.0061 CI [-0.0305, 0.0047]",
+   "CMA continuous: HL(B-A) +0.0012 CI [-0.0669, 0.1161]  P1 training-selected +0.1287  medians B 0.1207 A 0.1321",
+   "CMA sampled   : HL(B-A) -0.0207 CI [-0.086, 0.0076]  P1 training-selected +0.0165  medians B 0.1188 A 0.1512",
+   "CMA sampled, feasible runs only (n 7 vs 8): HL -0.0087 CI [-0.0303, 0.0142]"
+  ],
+  "note": "N1_discrete (ZOH of the continuous model, NO measurement-averaging lag): HL sign changes +0.0003 -> -0.0061 (DE) and +0.0012 -> -0.0207 (CMA), training-selected CMA difference +0.129 -> +0.017; every CI includes 0. A sign change of a non-significant difference is not a ranking reversal in a statistical sense.",
+  "verdict": "PARTIALLY REPRODUCED (numbers reproduce; 'reverse rankings' is an overstatement: the A-B difference changes sign but is not significant under either model)"
+ },
+ "C3": {
+  "claim": "Exact continuous-delay roots near 2.3-2.5 kHz were sensitive to sampled-data representation",
+  "rows": [
+   {
+    "design": "A_DE_s3005",
+    "SCR": "5.0",
+    "T": "500.0",
+    "emt_f": 2500.0,
+    "emt_zeta": 0.08635019165365704,
+    "cont_f": 2850.069233373071,
+    "cont_zeta": 0.13954299115235178,
+    "disc_f": 2473.4302810435634,
+    "disc_zeta": 0.15290951043395257
+   },
+   {
+    "design": "A_DE_s3005",
+    "SCR": "5.0",
+    "T": "500.0",
+    "emt_f": 2500.0,
+    "emt_zeta": 0.0736435324469043,
+    "cont_f": 2850.069233373071,
+    "cont_zeta": 0.13954299115235178,
+    "disc_f": 2473.4302810435634,
+    "disc_zeta": 0.15290951043395257
+   },
+   {
+    "design": "A_DE_s3005",
+    "SCR": "1.25",
+    "T": "500.0",
+    "emt_f": 2500.0,
+    "emt_zeta": 0.50807975481503,
+    "cont_f": 2297.062035900028,
+    "cont_zeta": 0.3597107868167822,
+    "disc_f": 1803.7844914172913,
+    "disc_zeta": 0.3792769452804144
+   },
+   {
+    "design": "B_DE_s3007",
+    "SCR": "5.0",
+    "T": "500.0",
+    "emt_f": 2500.0,
+    "emt_zeta": 0.08651534047328549,
+    "cont_f": 2850.9012699465047,
+    "cont_zeta": 0.1387287296105437,
+    "disc_f": 2473.827382423063,
+    "disc_zeta": 0.15191781321565467
+   },
+   {
+    "design": "B_DE_s3007",
+    "SCR": "5.0",
+    "T": "500.0",
+    "emt_f": 2500.0,
+    "emt_zeta": 0.07116927458823202,
+    "cont_f": 2850.9012699465047,
+    "cont_zeta": 0.1387287296105437,
+    "disc_f": 2473.827382423063,
+    "disc_zeta": 0.15191781321565467
+   },
+   {
+    "design": "B_DE_s3007",
+    "SCR": "1.25",
+    "T": "500.0",
+    "emt_f": 2500.0,
+    "emt_zeta": 0.4846029362988542,
+    "cont_f": 2310.380196732718,
+    "cont_zeta": 0.36155792637389805,
+    "disc_f": 1808.8161764859058,
+    "disc_zeta": 0.3833445073793709
+   },
+   {
+    "design": "A_CMA_s4006",
+    "SCR": "5.0",
+    "T": "500.0",
+    "emt_f": 2500.0,
+    "emt_zeta": 0.085569016307612,
+    "cont_f": 2850.3248606264756,
+    "cont_zeta": 0.1388745503239383,
+    "disc_f": 2473.5341604170894,
+    "disc_zeta": 0.1521682794342761
+   },
+   {
+    "design": "A_CMA_s4006",
+    "SCR": "5.0",
+    "T": "500.0",
+    "emt_f": 2500.0,
+    "emt_zeta": 0.07338082353110159,
+    "cont_f": 2850.3248606264756,
+    "cont_zeta": 0.1388745503239383,
+    "disc_f": 2473.5341604170894,
+    "disc_zeta": 0.1521682794342761
+   },
+   {
+    "design": "A_CMA_s4006",
+    "SCR": "1.25",
+    "T": "500.0",
+    "emt_f": 2500.0,
+    "emt_zeta": 0.51434882789249,
+    "cont_f": 2294.343058021644,
+    "cont_zeta": 0.3586883571961527,
+    "disc_f": 1802.8226960272118,
+    "disc_zeta": 0.37781759508339197
+   },
+   {
+    "design": "A_DE_s3005",
+    "SCR": "5.0",
+    "T": "700.0",
+    "emt_f": 1838.8405000679888,
+    "emt_zeta": 0.09365006592278714,
+    "cont_f": 2003.1381021748846,
+    "cont_zeta": 0.13771132717940798,
+    "disc_f": 1827.7672507747031,
+    "disc_zeta": 0.1455169185988042
+   },
+   {
+    "design": "B_DE_s3007",
+    "SCR": "5.0",
+    "T": "700.0",
+    "emt_f": 1838.9394913992448,
+    "emt_zeta": 0.09288568147381873,
+    "cont_f": 2003.8531454202057,
+    "cont_zeta": 0.13690554456167697,
+    "disc_f": 1827.8350301458877,
+    "disc_zeta": 0.14458237395200446
+   },
+   {
+    "design": "A_CMA_s4006",
+    "SCR": "5.0",
+    "T": "700.0",
+    "emt_f": 1838.263053882868,
+    "emt_zeta": 0.0915905702948263,
+    "cont_f": 2003.3647189899812,
+    "cont_zeta": 0.13703417006959584,
+    "disc_f": 1827.8209624159756,
+    "disc_zeta": 0.14479601372343512
+   }
+  ],
+  "max_dzeta_cont_vs_emt": 0.15566047069633732,
+  "max_dzeta_disc_vs_emt": 0.13653123280909807,
+  "verdict": "REPRODUCED (record): continuous roots at 2.85 kHz (above f_N) fold to 2.15 kHz; EMT shows 2.5 kHz / 1.84 kHz components; continuous and N1_discrete damping 0.14-0.15 vs EMT 0.07-0.09 at SCR 5; at SCR 1.25 neither model matches (EMT 0.48-0.51 vs 0.36-0.38)"
+ },
+ "C4": {
+  "claim": "Aliasing and measurement averaging created discrepancies near the Nyquist frequency",
+  "verdict": "PARTIALLY SUPPORTED by Phase N records: the discrepancy exists (C3) but Phase N never isolated its cause; the averaging hypothesis is TESTED in O1 (O1_Aliasing_Investigation)"
+ },
+ "C5": {
+  "claim": "PCC capacitance and LCL dynamics substantially changed the stability of L-designed controllers",
+  "n_designs": 8,
+  "max_hold_stable_nonL": 72,
+  "hold_stable_L": [
+   192,
+   192,
+   192,
+   192,
+   192,
+   192,
+   192,
+   192
+  ],
+  "per_design_max_nonL": {
+   "N1_A_SF_ALL_DE_s3005": 18,
+   "N1_B_SSDC_F_DE_s3007": 18,
+   "N1_C_SF_PLEAD_DE_s3005": 18,
+   "N1_D_SF_PLUS_DE_s3008": 72,
+   "PhaseM_BASE_SF_ALL": 0,
+   "PhaseM_BASE_SSDC_F": 24,
+   "PhaseM_M2c_SF_ALL": 0,
+   "PhaseM_M2c_SSDC_F": 0
+  },
+  "verdict": "REPRODUCED (record)"
+ },
+ "C6": {
+  "claim": "Some redesigned controllers remained unstable without suitable active damping",
+  "runs": [
+   {
+    "f": "SF_ALL_s5001",
+    "train": 0.030159378712294512,
+    "hold_stable": 181,
+    "hold_min": -1.0,
+    "val_stable": 12,
+    "fc_cl": 100.0
+   },
+   {
+    "f": "SF_ALL_s5002",
+    "train": 0.033033399066924284,
+    "hold_stable": 181,
+    "hold_min": -1.0,
+    "val_stable": 12,
+    "fc_cl": 100.0
+   },
+   {
+    "f": "SF_ALL_s5003",
+    "train": 0.02739994228878009,
+    "hold_stable": 181,
+    "hold_min": -1.0,
+    "val_stable": 12,
+    "fc_cl": 100.0
+   },
+   {
+    "f": "SF_ALL_s5004",
+    "train": -1.0,
+    "hold_stable": 102,
+    "hold_min": -1.0,
+    "val_stable": 12,
+    "fc_cl": 351.32190370695787
+   },
+   {
+    "f": "SF_ALL_s5005",
+    "train": 0.02755236626203958,
+    "hold_stable": 180,
+    "hold_min": -1.0,
+    "val_stable": 12,
+    "fc_cl": 100.0
+   },
+   {
+    "f": "SSDC_F_s5001",
+    "train": 0.030823176697096527,
+    "hold_stable": 181,
+    "hold_min": -1.0,
+    "val_stable": 12,
+    "fc_cl": 100.0
+   },
+   {
+    "f": "SSDC_F_s5002",
+    "train": 0.0020124159868046606,
+    "hold_stable": 172,
+    "hold_min": -1.0,
+    "val_stable": 12,
+    "fc_cl": 107.79285895674849
+   },
+   {
+    "f": "SSDC_F_s5003",
+    "train": 0.021135421659693534,
+    "hold_stable": 180,
+    "hold_min": -1.0,
+    "val_stable": 12,
+    "fc_cl": 100.0
+   },
+   {
+    "f": "SSDC_F_s5004",
+    "train": -1.0,
+    "hold_stable": 87,
+    "hold_min": -1.0,
+    "val_stable": 12,
+    "fc_cl": 305.9200823275136
+   },
+   {
+    "f": "SSDC_F_s5005",
+    "train": 0.026532426537957697,
+    "hold_stable": 181,
+    "hold_min": -1.0,
+    "val_stable": 12,
+    "fc_cl": 100.0
+   }
+  ],
+  "verdict": "REPRODUCED (record): N2b C05 redesigns reach train J ~0.03 with f_c at the 100 Hz bound, unstable in part of the validation set; no active damping existed in any architecture"
+ },
+ "C7": {
+  "claim": "EMT agreement promising for low-frequency PLL/grid modes, incomplete for higher-frequency modes",
+  "cases": [
+   {
+    "design": "N1_A_SF_ALL_DE",
+    "case": "L1",
+    "eq": "True",
+    "cls": "True",
+    "mode": "False",
+    "worst": "False",
+    "emt_dom_f": "399.55385465691825",
+    "emt_dom_zeta": "0.005031704655097076",
+    "lin_near_f": "106.92638852966147",
+    "lin_near_zeta": "0.7580597807605494"
+   },
+   {
+    "design": "N1_A_SF_ALL_DE",
+    "case": "L2",
+    "eq": "True",
+    "cls": "True",
+    "mode": "False",
+    "worst": "False",
+    "emt_dom_f": "99.94732938732078",
+    "emt_dom_zeta": "0.000530297608175784",
+    "lin_near_f": "53.67566888242274",
+    "lin_near_zeta": "0.898706794572029"
+   },
+   {
+    "design": "N1_A_SF_ALL_DE",
+    "case": "L3",
+    "eq": "True",
+    "cls": "True",
+    "mode": "False",
+    "worst": "False",
+    "emt_dom_f": "9.855915423390556",
+    "emt_dom_zeta": "0.5014143513379681",
+    "lin_near_f": "11.974167355389643",
+    "lin_near_zeta": "0.8030492444944337"
+   },
+   {
+    "design": "N1_A_SF_ALL_DE",
+    "case": "L4",
+    "eq": "True",
+    "cls": "False",
+    "mode": "False",
+    "worst": "False",
+    "emt_dom_f": "59.87996345176212",
+    "emt_dom_zeta": "-0.0010540852107194393",
+    "lin_near_f": "34.30011031046835",
+    "lin_near_zeta": "0.7151011412803583"
+   },
+   {
+    "design": "N1_A_SF_ALL_DE",
+    "case": "C1",
+    "eq": "False",
+    "cls": "True",
+    "mode": "False",
+    "worst": "False",
+    "emt_dom_f": "116.62182048428201",
+    "emt_dom_zeta": "0.001512994112084325",
+    "lin_near_f": "54.54443305509517",
+    "lin_near_zeta": "0.883889829136634"
+   },
+   {
+    "design": "N1_A_SF_ALL_DE",
+    "case": "X1",
+    "eq": "False",
+    "cls": "True",
+    "mode": "",
+    "worst": "",
+    "emt_dom_f": "nan",
+    "emt_dom_zeta": "nan",
+    "lin_near_f": "nan",
+    "lin_near_zeta": "nan"
+   },
+   {
+    "design": "N1_B_SSDC_F_DE",
+    "case": "L1",
+    "eq": "True",
+    "cls": "True",
+    "mode": "False",
+    "worst": "False",
+    "emt_dom_f": "99.9597066788342",
+    "emt_dom_zeta": "-0.0003206904914547047",
+    "lin_near_f": "107.54071428001554",
+    "lin_near_zeta": "0.7515480391038835"
+   },
+   {
+    "design": "N1_B_SSDC_F_DE",
+    "case": "L2",
+    "eq": "True",
+    "cls": "True",
+    "mode": "False",
+    "worst": "False",
+    "emt_dom_f": "159.58039898050885",
+    "emt_dom_zeta": "0.03214303719067943",
+    "lin_near_f": "54.59106621405862",
+    "lin_near_zeta": "0.905302189680785"
+   },
+   {
+    "design": "N1_B_SSDC_F_DE",
+    "case": "L3",
+    "eq": "True",
+    "cls": "True",
+    "mode": "False",
+    "worst": "False",
+    "emt_dom_f": "9.533551858289469",
+    "emt_dom_zeta": "0.5370765335854154",
+    "lin_near_f": "12.022297397667623",
+    "lin_near_zeta": "0.7944038937474802"
+   },
+   {
+    "design": "N1_B_SSDC_F_DE",
+    "case": "L4",
+    "eq": "True",
+    "cls": "False",
+    "mode": "False",
+    "worst": "False",
+    "emt_dom_f": "60.095893851377774",
+    "emt_dom_zeta": "-0.0008171323911745719",
+    "lin_near_f": "34.70510440232032",
+    "lin_near_zeta": "0.7075167510110801"
+   },
+   {
+    "design": "N1_B_SSDC_F_DE",
+    "case": "C1",
+    "eq": "False",
+    "cls": "True",
+    "mode": "False",
+    "worst": "False",
+    "emt_dom_f": "115.18491632568963",
+    "emt_dom_zeta": "0.0008852876673201261",
+    "lin_near_f": "55.75521736690372",
+    "lin_near_zeta": "0.8910191175451739"
+   },
+   {
+    "design": "N1_B_SSDC_F_DE",
+    "case": "X1",
+    "eq": "False",
+    "cls": "True",
+    "mode": "",
+    "worst": "",
+    "emt_dom_f": "nan",
+    "emt_dom_zeta": "nan",
+    "lin_near_f": "nan",
+    "lin_near_zeta": "nan"
+   }
+  ],
+  "verdict": "PARTIALLY REPRODUCED: equilibrium (L cases) and classification pass; the per-case 'mode_pass' and 'worst_pass' flags in N3_EMT_cases.csv are False for all L cases (the Phase-N report states dominant 7-10 Hz modes within 3 %; the tabulated pass flags use a stricter combined test) -> discrepancy D-O-1"
+ },
+ "C8": {
+  "claim": "External benchmark reproduction remained incomplete",
+  "burgos": {
+   "T0us_SCR2.5942": {
+    "first_unstable_BW": 82.388,
+    "published": 72.136,
+    "match": false
+   },
+   "T0us_SCR1.4463": {
+    "first_unstable_BW": 40.723,
+    "published": 30.898,
+    "match": false
+   },
+   "T50us_SCR2.5942": {
+    "first_unstable_BW": 82.388,
+    "published": 72.136,
+    "match": false
+   },
+   "T50us_SCR1.4463": {
+    "first_unstable_BW": 40.723,
+    "published": 30.898,
+    "match": false
+   },
+   "T100us_SCR2.5942": {
+    "first_unstable_BW": 72.136,
+    "published": 72.136,
+    "match": true
+   },
+   "T100us_SCR1.4463": {
+    "first_unstable_BW": 40.723,
+    "published": 30.898,
+    "match": false
+   },
+   "T150us_SCR2.5942": {
+    "first_unstable_BW": 10.277,
+    "published": 72.136,
+    "match": false
+   },
+   "T150us_SCR1.4463": {
+    "first_unstable_BW": 10.277,
+    "published": 30.898,
+    "match": false
+   },
+   "T200us_SCR2.5942": {
+    "first_unstable_BW": 10.277,
+    "published": 72.136,
+    "match": false
+   },
+   "T200us_SCR1.4463": {
+    "first_unstable_BW": 10.277,
+    "published": 30.898,
+    "match": false
+   },
+   "T300us_SCR2.5942": {
+    "first_unstable_BW": 10.277,
+    "published": 72.136,
+    "match": false
+   },
+   "T300us_SCR1.4463": {
+    "first_unstable_BW": 10.277,
+    "published": 30.898,
+    "match": false
+   }
+  },
+  "verdict": "REPRODUCED (Wu et al. not completed; Burgos-Mellado T1 15/15, T2 0/2)"
+ },
+ "C9": {
+  "claim": "Incremental SSDC benefit not confirmed",
+  "DE_HL": 0.000338012006326896,
+  "DE_CI": [
+   -0.006159259487571761,
+   0.028647788181985726
+  ],
+  "basin_ablation": [
+   [
+    "B_CMA_s4009_K0.59",
+    "5.0",
+    "500.0",
+    "0.4763853579463357"
+   ],
+   [
+    "B_CMA_s4009_K0",
+    "5.0",
+    "500.0",
+    "0.4544185361125653"
+   ],
+   [
+    "SF_ALL_NM_from_Bbasin",
+    "5.0",
+    "500.0",
+    "0.17931740760480153"
+   ],
+   [
+    "SF_PLEAD_NM_from_Bbasin",
+    "5.0",
+    "500.0",
+    "0.18170313417184591"
+   ],
+   [
+    "A_DE_s3005",
+    "5.0",
+    "500.0",
+    "0.0736435324469043"
+   ],
+   [
+    "A_DE_s3005",
+    "1.25",
+    "500.0",
+    "0.4913133299086551"
+   ],
+   [
+    "A_CMA_s4006",
+    "5.0",
+    "500.0",
+    "0.07338082353110159"
+   ],
+   [
+    "A_CMA_s4006",
+    "1.25",
+    "500.0",
+    "0.49268944100779544"
+   ],
+   [
+    "B_CMA_s4009_K0.59",
+    "5.0",
+    "700.0",
+    "0.16027639810530994"
+   ],
+   [
+    "B_CMA_s4009_K0",
+    "5.0",
+    "700.0",
+    "0.1639168709809935"
+   ],
+   [
+    "SF_ALL_NM_from_Bbasin",
+    "5.0",
+    "700.0",
+    "0.15142651816217434"
+   ],
+   [
+    "SF_PLEAD_NM_from_Bbasin",
+    "5.0",
+    "700.0",
+    "0.16302285418211693"
+   ],
+   [
+    "A_DE_s3005",
+    "5.0",
+    "700.0",
+    "0.057823143808338265"
+   ],
+   [
+    "A_DE_s3005",
+    "1.25",
+    "700.0",
+    "0.5220311392925475"
+   ],
+   [
+    "A_CMA_s4006",
+    "5.0",
+    "700.0",
+    "0.05529550210849651"
+   ],
+   [
+    "A_CMA_s4006",
+    "1.25",
+    "700.0",
+    "0.5161363357232858"
+   ]
+  ],
+  "verdict": "REPRODUCED (record + recomputed endpoint)"
+ },
+ "unit_tests_tail": [
+  "/home/claude/pkgO/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the ",
+  " improvement from the last ten iterations.",
+  "  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))"
+ ]
+}

@@ -1,0 +1,240 @@
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+{
+ "full_g1.0|R_ff": {
+  "n": 540,
+  "stable": 540,
+  "J": 0.31305463815722756,
+  "frac_ge_0p3": 1.0,
+  "J_at_Td1ms": 0.31305463815722756
+ },
+ "full_g1.0|R_ff+SSDC": {
+  "n": 1620,
+  "stable": 1620,
+  "J": 0.3115846198911432,
+  "frac_ge_0p3": 1.0,
+  "J_at_Td1ms": 0.34706747603667404
+ },
+ "full_g0.75|R_ff": {
+  "n": 540,
+  "stable": 540,
+  "J": 0.45758768795384286,
+  "frac_ge_0p3": 1.0,
+  "J_at_Td1ms": 0.45758768795384286
+ },
+ "full_g0.75|R_ff+SSDC": {
+  "n": 1620,
+  "stable": 1620,
+  "J": 0.5574960794652428,
+  "frac_ge_0p3": 1.0,
+  "J_at_Td1ms": 0.6315568855016144
+ },
+ "full_g0.5|R_ff": {
+  "n": 540,
+  "stable": 540,
+  "J": 0.4987272153786718,
+  "frac_ge_0p3": 1.0,
+  "J_at_Td1ms": 0.4987272153786718
+ },
+ "full_g0.5|R_ff+SSDC": {
+  "n": 1620,
+  "stable": 1620,
+  "J": 0.4260810408927345,
+  "frac_ge_0p3": 1.0,
+  "J_at_Td1ms": 0.5280309136044398
+ },
+ "full_g0.25|R_ff": {
+  "n": 540,
+  "stable": 540,
+  "J": 0.422616081930491,
+  "frac_ge_0p3": 1.0,
+  "J_at_Td1ms": 0.422616081930491
+ },
+ "full_g0.25|R_ff+SSDC": {
+  "n": 1620,
+  "stable": 1620,
+  "J": 0.4629906063896962,
+  "frac_ge_0p3": 1.0,
+  "J_at_Td1ms": 0.4654553457828446
+ },
+ "filt_50Hz|R_ff": {
+  "n": 540,
+  "stable": 540,
+  "J": 0.27248053528520955,
+  "frac_ge_0p3": 0.9925925925925926,
+  "J_at_Td1ms": 0.27248053528520955
+ },
+ "filt_50Hz|R_ff+SSDC": {
+  "n": 1620,
+  "stable": 1620,
+  "J": 0.3530123911716183,
+  "frac_ge_0p3": 1.0,
+  "J_at_Td1ms": 0.36439894122865796
+ },
+ "filt_100Hz|R_ff": {
+  "n": 540,
+  "stable": 540,
+  "J": 0.24916844193392718,
+  "frac_ge_0p3": 0.9074074074074074,
+  "J_at_Td1ms": 0.24916844193392718
+ },
+ "filt_100Hz|R_ff+SSDC": {
+  "n": 1620,
+  "stable": 1620,
+  "J": 0.16805146846611202,
+  "frac_ge_0p3": 0.7080246913580247,
+  "J_at_Td1ms": 0.285930294954328
+ },
+ "filt_200Hz|R_ff": {
+  "n": 540,
+  "stable": 540,
+  "J": 0.21213237433635077,
+  "frac_ge_0p3": 0.7277777777777777,
+  "J_at_Td1ms": 0.21213237433635077
+ },
+ "filt_200Hz|R_ff+SSDC": {
+  "n": 1620,
+  "stable": 1620,
+  "J": 0.1639187788103112,
+  "frac_ge_0p3": 0.5222222222222223,
+  "J_at_Td1ms": 0.22397323310450667
+ },
+ "filt_400Hz|R_ff": {
+  "n": 540,
+  "stable": 540,
+  "J": 0.24278907204707595,
+  "frac_ge_0p3": 0.937037037037037,
+  "J_at_Td1ms": 0.24278907204707595
+ },
+ "filt_400Hz|R_ff+SSDC": {
+  "n": 1620,
+  "stable": 1620,
+  "J": 0.24505530667131406,
+  "frac_ge_0p3": 0.8351851851851851,
+  "J_at_Td1ms": 0.28089214078274827
+ },
+ "filt_800Hz|R_ff": {
+  "n": 540,
+  "stable": 540,
+  "J": 0.2770042542782445,
+  "frac_ge_0p3": 0.9888888888888889,
+  "J_at_Td1ms": 0.2770042542782445
+ },
+ "filt_800Hz|R_ff+SSDC": {
+  "n": 1620,
+  "stable": 1620,
+  "J": 0.26795191394397855,
+  "frac_ge_0p3": 0.9555555555555556,
+  "J_at_Td1ms": 0.30149033298434
+ },
+ "off|R_ff": {
+  "n": 540,
+  "stable": 540,
+  "J": 0.32594401606693163,
+  "frac_ge_0p3": 1.0,
+  "J_at_Td1ms": 0.32594401606693163
+ },
+ "off|R_ff+SSDC": {
+  "n": 1620,
+  "stable": 1620,
+  "J": 0.3969268057197474,
+  "frac_ge_0p3": 1.0,
+  "J_at_Td1ms": 0.4002505008242348
+ }
+}
+full_g1.0|ORIG|1.25|0 (37.8, 0.042, 'PLL')
+full_g1.0|ORIG|1.25|300 (39.4, -0.131, 'PLL')
+full_g1.0|ORIG|2.0|0 (38.1, 0.288, 'PLL')
+full_g1.0|ORIG|2.0|300 (41.5, 0.256, 'PLL')
+full_g1.0|R_ff|1.25|0 (6.5, 0.356, 'PLL')
+full_g1.0|R_ff|1.25|300 (6.7, 0.352, 'PLL')
+full_g1.0|R_ff|2.0|0 (7.0, 0.44, 'PLL')
+full_g1.0|R_ff|2.0|300 (7.1, 0.439, 'PLL')
+full_g0.75|ORIG|1.25|0 (28.5, -0.214, 'PLL')
+full_g0.75|ORIG|1.25|300 (27.1, -0.3, 'PLL')
+full_g0.75|ORIG|2.0|0 (36.9, 0.116, 'PLL')
+full_g0.75|ORIG|2.0|300 (37.8, 0.039, 'PLL')
+full_g0.75|R_ff|1.25|0 (7.8, 0.483, 'PLL')
+full_g0.75|R_ff|1.25|300 (7.7, 0.509, 'PLL')
+full_g0.75|R_ff|2.0|0 (6.4, 0.662, 'PLL')
+full_g0.75|R_ff|2.0|300 (6.3, 0.665, 'PLL')
+full_g0.5|ORIG|1.25|0 (21.6, -0.366, 'PLL')
+full_g0.5|ORIG|1.25|300 (20.5, -0.41, 'PLL')
+full_g0.5|ORIG|2.0|0 (32.5, -0.005, 'PLL')
+full_g0.5|ORIG|2.0|300 (32.2, -0.064, 'PLL')
+full_g0.5|R_ff|1.25|0 (8.7, 0.537, 'PLL')
+full_g0.5|R_ff|1.25|300 (8.7, 0.542, 'PLL')
+full_g0.5|R_ff|2.0|0 (7.8, 0.662, 'PLL')
+full_g0.5|R_ff|2.0|300 (7.8, 0.663, 'PLL')
+full_g0.25|ORIG|1.25|0 (17.1, -0.476, 'PLL')
+full_g0.25|ORIG|1.25|300 (16.4, -0.499, 'PLL')
+full_g0.25|ORIG|2.0|0 (28.5, -0.091, 'PLL')
+full_g0.25|ORIG|2.0|300 (27.9, -0.134, 'PLL')
+full_g0.25|R_ff|1.25|0 (21.1, 0.5, 'current-PI integrator')
+full_g0.25|R_ff|1.25|300 (22.5, 0.465, 'current-PI integrator')
+full_g0.25|R_ff|2.0|0 (27.5, 0.622, 'current-PI integrator')
+full_g0.25|R_ff|2.0|300 (30.2, 0.599, 'current-PI integrator')
+filt_50Hz|ORIG|1.25|0 (25.8, -0.523, 'PLL')
+filt_50Hz|ORIG|1.25|300 (23.7, -0.552, 'PLL')
+filt_50Hz|ORIG|2.0|0 (38.5, -0.234, 'PLL')
+filt_50Hz|ORIG|2.0|300 (36.2, -0.287, 'PLL')
+filt_50Hz|R_ff|1.25|0 (7.1, 0.366, 'PLL')
+filt_50Hz|R_ff|1.25|300 (23.6, 0.324, 'feed-forward filter')
+filt_50Hz|R_ff|2.0|0 (7.2, 0.452, 'PLL')
+filt_50Hz|R_ff|2.0|300 (7.2, 0.453, 'PLL')
+filt_100Hz|ORIG|1.25|0 (32.1, -0.443, 'PLL')
+filt_100Hz|ORIG|1.25|300 (28.5, -0.493, 'PLL')
+filt_100Hz|ORIG|2.0|0 (46.8, -0.142, 'PLL')
+filt_100Hz|ORIG|2.0|300 (42.9, -0.227, 'PLL')
+filt_100Hz|R_ff|1.25|0 (15.0, 0.282, 'PLL')
+filt_100Hz|R_ff|1.25|300 (15.6, 0.272, 'PLL')
+filt_100Hz|R_ff|2.0|0 (14.3, 0.425, 'PLL')
+filt_100Hz|R_ff|2.0|300 (49.1, 0.366, 'feed-forward filter')
+filt_200Hz|ORIG|1.25|0 (39.3, -0.309, 'PLL')
+filt_200Hz|ORIG|1.25|300 (33.6, -0.41, 'PLL')
+filt_200Hz|ORIG|2.0|0 (56.7, 0.07, 'PLL')
+filt_200Hz|ORIG|2.0|300 (50.8, -0.113, 'PLL')
+filt_200Hz|R_ff|1.25|0 (14.1, 0.292, 'PLL')
+filt_200Hz|R_ff|1.25|300 (101.7, 0.268, 'network current')
+filt_200Hz|R_ff|2.0|0 (14.1, 0.42, 'PLL')
+filt_200Hz|R_ff|2.0|300 (64.7, 0.304, 'feed-forward filter')
+filt_400Hz|ORIG|1.25|0 (43.2, -0.118, 'PLL')
+filt_400Hz|ORIG|1.25|300 (37.6, -0.313, 'PLL')
+filt_400Hz|ORIG|2.0|0 (41.3, 0.33, 'PLL')
+filt_400Hz|ORIG|2.0|300 (57.8, 0.079, 'PLL')
+filt_400Hz|R_ff|1.25|0 (8.6, 0.336, 'PLL')
+filt_400Hz|R_ff|1.25|300 (34.0, 0.314, 'network current')
+filt_400Hz|R_ff|2.0|0 (9.0, 0.434, 'PLL')
+filt_400Hz|R_ff|2.0|300 (46.1, 0.373, 'network current')
+filt_800Hz|ORIG|1.25|0 (40.9, -0.009, 'PLL')
+filt_800Hz|ORIG|1.25|300 (39.4, -0.23, 'PLL')
+filt_800Hz|ORIG|2.0|0 (39.4, 0.302, 'PLL')
+filt_800Hz|ORIG|2.0|300 (142.0, 0.27, 'network current')
+filt_800Hz|R_ff|1.25|0 (8.4, 0.339, 'PLL')
+filt_800Hz|R_ff|1.25|300 (8.8, 0.325, 'PLL')
+filt_800Hz|R_ff|2.0|0 (8.9, 0.433, 'PLL')
+filt_800Hz|R_ff|2.0|300 (9.1, 0.43, 'PLL')
+off|ORIG|1.25|0 (14.0, -0.562, 'PLL')
+off|ORIG|1.25|300 (13.5, -0.574, 'PLL')
+off|ORIG|2.0|0 (25.2, -0.159, 'PLL')
+off|ORIG|2.0|300 (24.6, -0.19, 'PLL')
+off|R_ff|1.25|0 (17.8, 0.396, 'current-PI integrator')
+off|R_ff|1.25|300 (18.5, 0.367, 'current-PI integrator')
+off|R_ff|2.0|0 (25.5, 0.526, 'current-PI integrator')
+off|R_ff|2.0|300 (27.0, 0.502, 'current-PI integrator')

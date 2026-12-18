@@ -1,0 +1,16 @@
+T=100us SCR 1.8577 BW 10.277: published 18 A, model 18.00 A, gate pass
+T=100us SCR 1.8577 BW 20.334: published 18 A, model 18.00 A, gate pass
+T=100us SCR 1.8577 BW 30.898: published 18 A, model 18.00 A, gate pass
+T=100us SCR 1.8577 BW 40.723: published 18 A, model 18.00 A, gate pass
+T=100us SCR 1.8577 BW 51.514: published 15.7 A, model 15.08 A, gate pass
+T=100us SCR 1.6265 BW 10.277: published 18 A, model 18.00 A, gate pass
+T=100us SCR 1.6265 BW 20.334: published 18 A, model 18.00 A, gate pass
+T=100us SCR 1.6265 BW 30.898: published 18 A, model 18.00 A, gate pass
+T=100us SCR 1.6265 BW 40.723: published 17.5 A, model 17.00 A, gate pass
+T=100us SCR 1.6265 BW 51.514: published 11.8 A, model 11.14 A, gate pass
+T=100us SCR 1.4463 BW 10.277: published 18 A, model 18.00 A, gate pass
+T=100us SCR 1.4463 BW 20.334: published 18 A, model 18.00 A, gate pass
+T=100us SCR 1.4463 BW 30.898: published 18 A, model 18.00 A, gate pass
+T=100us SCR 1.4463 BW 40.723: published 13.2 A, model 12.62 A, gate pass
+T=100us SCR 1.4463 BW 51.514: published 8.7 A, model 8.12 A, gate pass
+T=100us: T1 15/15 within the Phase-M gate; errors on the 5 non-saturated values: [np.float64(-0.62), np.float64(-0.5), np.float64(-0.66), np.float64(-0.58), np.float64(-0.58)]

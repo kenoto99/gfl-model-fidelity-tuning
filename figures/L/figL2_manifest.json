@@ -1,0 +1,17 @@
+[
+ {
+  "figure": "figL2_01_traces.png",
+  "data": "results/L/L2_emt_timeseries.npz, L2_emt_posthoc_timeseries.npz",
+  "script": "src/make_L2_figs.py"
+ },
+ {
+  "figure": "figL2_02_peakdP.png",
+  "data": "results/L/L2_emt_compare.csv, L2_emt_posthoc.csv",
+  "script": "src/make_L2_figs.py"
+ },
+ {
+  "figure": "figL2_03_delay.png",
+  "data": "results/L/L2_emt_compare.csv",
+  "script": "src/make_L2_figs.py"
+ }
+]

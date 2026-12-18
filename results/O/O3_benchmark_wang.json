@@ -1,0 +1,89 @@
+{
+ "targets": [
+  {
+   "Cf_uF": 4.7,
+   "kp": 16,
+   "ki": 600,
+   "isens": "i2",
+   "wres_over_ws": 0.2447090031905578,
+   "f_res_Hz": 2447.090031905578,
+   "eq_res": 4.606700902892906e-15,
+   "rho": 0.9998000199980002,
+   "stable": true,
+   "zeta_min": 0.12026921831090884,
+   "f_worst": 1945.9921349071751,
+   "case": "I",
+   "published": "STABLE (experiment)",
+   "match": true
+  },
+  {
+   "Cf_uF": 9.4,
+   "kp": 12,
+   "ki": 600,
+   "isens": "i2",
+   "wres_over_ws": 0.1730353955734439,
+   "f_res_Hz": 1730.353955734439,
+   "eq_res": 3.203754350120155e-14,
+   "rho": 1.0653822383876572,
+   "stable": false,
+   "zeta_min": -0.06735930894463972,
+   "f_worst": 1493.0332737735723,
+   "case": "II",
+   "published": "UNSTABLE (text)",
+   "match": true
+  },
+  {
+   "Cf_uF": 14.1,
+   "kp": 9,
+   "ki": 600,
+   "isens": "i2",
+   "wres_over_ws": 0.14128280886519354,
+   "f_res_Hz": 1412.8280886519353,
+   "eq_res": 6.28262418098162e-14,
+   "rho": 1.0765380236406985,
+   "stable": false,
+   "zeta_min": -0.09079385163428756,
+   "f_worst": 1287.4499402364106,
+   "case": "III",
+   "published": "UNSTABLE (z-domain analysis)",
+   "match": true
+  },
+  {
+   "Cf_uF": 13.5,
+   "kp": 9,
+   "ki": 600,
+   "isens": "i2",
+   "wres_over_ws": 0.14438829652475485,
+   "f_res_Hz": 1443.8829652475486,
+   "eq_res": 1.2061196374447475e-13,
+   "rho": 1.0729430678972478,
+   "stable": false,
+   "zeta_min": -0.0849943872280328,
+   "f_worst": 1313.595042296137,
+   "case": "III-TableI",
+   "published": "UNSTABLE (z-domain analysis)",
+   "match": true
+  }
+ ],
+ "transitions": {
+  "16": [
+   [
+    0.2165824447871323,
+    0.2147998429113154
+   ]
+  ],
+  "12": [
+   [
+    0.20196417114444312,
+    0.2005163806418059
+   ]
+  ],
+  "9": [
+   [
+    0.19502173556611552,
+    0.1937172277108491
+   ]
+  ]
+ },
+ "analytical_boundary": 0.16666666666666666
+}

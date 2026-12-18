@@ -1,0 +1,27 @@
+E_ALL+fixedSSDC|R {'J_train': 0.826, 'feasible': True, 'hold_min_zeta': 0.662, 'td_runs': 75, 'td_settled': 72, 'td_fail_scenarios': 'V5_phase25_scr1.25', 'peak_dP_V5_phase25_scr1.25': 1.216}
+E_ALL+fixedSSDC|P30 {'J_train': 0.221, 'feasible': False, 'hold_min_zeta': 0.029, 'td_runs': 75, 'td_settled': 75, 'td_fail_scenarios': '', 'peak_dP_V5_phase25_scr1.25': 0.195}
+F_ALL+SSDC|R {'J_train': 0.862, 'feasible': True, 'hold_min_zeta': 0.612, 'td_runs': 75, 'td_settled': 72, 'td_fail_scenarios': 'V5_phase25_scr1.25', 'peak_dP_V5_phase25_scr1.25': 1.214}
+F_ALL+SSDC|P30 {'J_train': 0.763, 'feasible': True, 'hold_min_zeta': 0.583, 'td_runs': 75, 'td_settled': 72, 'td_fail_scenarios': 'V3_sag20_scr1.25', 'peak_dP_V5_phase25_scr1.25': 0.228}
+G_ALL+schedSSDC|R {'J_train': 0.823, 'feasible': True, 'hold_min_zeta': 0.623, 'td_runs': 75, 'td_settled': 72, 'td_fail_scenarios': 'V5_phase25_scr1.25', 'peak_dP_V5_phase25_scr1.25': 1.219}
+G_ALL+schedSSDC|P30 {'J_train': 0.788, 'feasible': True, 'hold_min_zeta': 0.601, 'td_runs': 75, 'td_settled': 75, 'td_fail_scenarios': '', 'peak_dP_V5_phase25_scr1.25': 0.241}
+F_ALL+SSDC|P20 {'J_train': 0.764, 'feasible': True, 'hold_min_zeta': 0.631}
+F_ALL+SSDC|P45 {'J_train': 0.743, 'feasible': True, 'hold_min_zeta': 0.647}
+A_g|R {'J_train': 0.583, 'feasible': True, 'hold_min_zeta': 0.355, 'td_runs': 75, 'td_settled': 72, 'td_fail_scenarios': 'V5_phase25_scr1.25', 'peak_dP_V5_phase25_scr1.25': 1.242}
+A_g|P30 {'J_train': 0.456, 'feasible': True, 'hold_min_zeta': 0.32, 'td_runs': 75, 'td_settled': 69, 'td_fail_scenarios': 'V20_upf_scr1.2_d250_sag10;V3_sag20_scr1.25', 'peak_dP_V5_phase25_scr1.25': 0.264}
+B_g+PLLfilter|R {'J_train': 0.644, 'feasible': True, 'hold_min_zeta': 0.379, 'td_runs': 75, 'td_settled': 72, 'td_fail_scenarios': 'V5_phase25_scr1.25', 'peak_dP_V5_phase25_scr1.25': 1.242}
+B_g+PLLfilter|P30 {'J_train': 0.496, 'feasible': True, 'hold_min_zeta': 0.323, 'td_runs': 75, 'td_settled': 72, 'td_fail_scenarios': 'V3_sag20_scr1.25', 'peak_dP_V5_phase25_scr1.25': 0.279}
+C_g+Rv|R {'J_train': 0.611, 'feasible': True, 'hold_min_zeta': 0.315, 'td_runs': 75, 'td_settled': 72, 'td_fail_scenarios': 'V5_phase25_scr1.25', 'peak_dP_V5_phase25_scr1.25': 1.236}
+C_g+Rv|P30 {'J_train': 0.47, 'feasible': True, 'hold_min_zeta': 0.269, 'td_runs': 75, 'td_settled': 60, 'td_fail_scenarios': 'V15_delay500_scr1.15_sag10;V17_scrstep_3to1.25_scrEst-20pct_Trep100ms;V20_upf_scr1.2_d250_sag10;V3_sag20_scr1.25;V6_scrstep_3to1.25', 'peak_dP_V5_phase25_scr1.25': 0.246}
+D_g+pred|R {'J_train': 0.778, 'feasible': True, 'hold_min_zeta': 0.576, 'td_runs': 75, 'td_settled': 72, 'td_fail_scenarios': 'V5_phase25_scr1.25', 'peak_dP_V5_phase25_scr1.25': 1.219}
+D_g+pred|P30 {'J_train': 0.711, 'feasible': True, 'hold_min_zeta': 0.528, 'td_runs': 75, 'td_settled': 69, 'td_fail_scenarios': 'V20_upf_scr1.2_d250_sag10;V3_sag20_scr1.25', 'peak_dP_V5_phase25_scr1.25': 0.21}
+ALL_SSDCfree|R {'J_train': 0.807, 'feasible': True, 'hold_min_zeta': 0.601, 'td_runs': 75, 'td_settled': 72, 'td_fail_scenarios': 'V5_phase25_scr1.25', 'peak_dP_V5_phase25_scr1.25': 1.211}
+ALL_SSDCfree|P30 {'J_train': 0.768, 'feasible': True, 'hold_min_zeta': 0.596, 'td_runs': 75, 'td_settled': 72, 'td_fail_scenarios': 'V3_sag20_scr1.25', 'peak_dP_V5_phase25_scr1.25': 0.228}
+ALL_SSDCfree|P20 {'J_train': 0.76, 'feasible': True, 'hold_min_zeta': 0.578}
+ALL_SSDCfree|P45 {'J_train': 0.737, 'feasible': True, 'hold_min_zeta': 0.594}
+ALL_SSDCfree|P30A {'J_train': 0.724, 'feasible': True, 'hold_min_zeta': 0.558, 'td_runs': 75, 'td_settled': 75, 'td_fail_scenarios': '', 'peak_dP_V5_phase25_scr1.25': 0.233}
+F_ALL+SSDC|P30A {'J_train': 0.764, 'feasible': True, 'hold_min_zeta': 0.583, 'td_runs': 75, 'td_settled': 75, 'td_fail_scenarios': '', 'peak_dP_V5_phase25_scr1.25': 0.226}
+C_B4_Rff_g0.75+SSDC {'J_train': 0.531, 'feasible': False, 'hold_min_zeta': 0.455, 'td_runs': 75, 'td_settled': 75, 'td_fail_scenarios': '', 'peak_dP_V5_phase25_scr1.25': 0.281}
+C_W_F5_g+all {'J_train': 0.419, 'feasible': True, 'hold_min_zeta': 0.422, 'td_runs': 75, 'td_settled': 75, 'td_fail_scenarios': '', 'peak_dP_V5_phase25_scr1.25': 0.262}
+C_W_S3_all+SSDC_sat {'J_train': 0.64, 'feasible': False, 'hold_min_zeta': 0.51, 'td_runs': 75, 'td_settled': 75, 'td_fail_scenarios': '', 'peak_dP_V5_phase25_scr1.25': 0.259}
+C_W_F5P_g+all_perf {'J_train': 0.209, 'feasible': True, 'hold_min_zeta': 0.215, 'td_runs': 75, 'td_settled': 72, 'td_fail_scenarios': 'V3_sag20_scr1.25', 'peak_dP_V5_phase25_scr1.25': 0.232}
+C_W_S3P_all+SSDC_sat_perf {'J_train': 0.487, 'feasible': False, 'hold_min_zeta': 0.523, 'td_runs': 75, 'td_settled': 69, 'td_fail_scenarios': 'V20_upf_scr1.2_d250_sag10;V3_sag20_scr1.25', 'peak_dP_V5_phase25_scr1.25': 0.24}

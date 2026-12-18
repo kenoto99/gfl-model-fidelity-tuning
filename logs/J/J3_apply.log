@@ -1,0 +1,82 @@
+{
+ "lead_lag_centre_Hz": 4.989434888313607,
+ "open_loop_critical": [
+  4.650115920548103,
+  31.349543981381274
+ ],
+ "uncertainty_set": {
+  "pll_Hz": [
+   10.0,
+   11.0,
+   12.0,
+   14.0,
+   16.0
+  ],
+  "E": [
+   1.0,
+   1.02,
+   1.05
+  ],
+  "SCR": [
+   1.1,
+   1.25,
+   1.5
+  ]
+ },
+ "open_loop_unstable_cases": 9,
+ "open_loop_cases": 45,
+ "coarse_best": {
+  "K": 0.0,
+  "phi": -60.0,
+  "zmin": -0.15930647418642246,
+  "all_stable": false,
+  "worst": "(10.0, 1.0, 1.1)"
+ },
+ "refined_best": {
+  "K": 0.25,
+  "phi": -70.0,
+  "zmin": -0.15818972114950755,
+  "all_stable": false,
+  "worst": "(10.0, 1.0, 1.1)"
+ },
+ "n_coarse": 325,
+ "n_coarse_all_stable": 0,
+ "nonlinear_step_tests": {
+  "P0=0.99": {
+   "no_ssdc": {
+    "status": 1,
+    "end_s": 3.02,
+    "lost_sync": true
+   },
+   "ssdc": {
+    "status": 1,
+    "end_s": 3.0260000000000002,
+    "lost_sync": true
+   }
+  },
+  "P0=0.97": {
+   "no_ssdc": {
+    "status": 1,
+    "end_s": 2.813,
+    "lost_sync": true
+   },
+   "ssdc": {
+    "status": 1,
+    "end_s": 2.815,
+    "lost_sync": true
+   }
+  },
+  "P0=0.9": {
+   "no_ssdc": {
+    "status": 1,
+    "end_s": 2.602,
+    "lost_sync": true
+   },
+   "ssdc": {
+    "status": 1,
+    "end_s": 2.602,
+    "lost_sync": true
+   }
+  }
+ }
+}

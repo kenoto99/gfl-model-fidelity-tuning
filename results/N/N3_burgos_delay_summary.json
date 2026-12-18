@@ -1,0 +1,62 @@
+{
+ "T0us_SCR2.5942": {
+  "first_unstable_BW": 82.388,
+  "published": 72.136,
+  "match": false
+ },
+ "T0us_SCR1.4463": {
+  "first_unstable_BW": 40.723,
+  "published": 30.898,
+  "match": false
+ },
+ "T50us_SCR2.5942": {
+  "first_unstable_BW": 82.388,
+  "published": 72.136,
+  "match": false
+ },
+ "T50us_SCR1.4463": {
+  "first_unstable_BW": 40.723,
+  "published": 30.898,
+  "match": false
+ },
+ "T100us_SCR2.5942": {
+  "first_unstable_BW": 72.136,
+  "published": 72.136,
+  "match": true
+ },
+ "T100us_SCR1.4463": {
+  "first_unstable_BW": 40.723,
+  "published": 30.898,
+  "match": false
+ },
+ "T150us_SCR2.5942": {
+  "first_unstable_BW": 10.277,
+  "published": 72.136,
+  "match": false
+ },
+ "T150us_SCR1.4463": {
+  "first_unstable_BW": 10.277,
+  "published": 30.898,
+  "match": false
+ },
+ "T200us_SCR2.5942": {
+  "first_unstable_BW": 10.277,
+  "published": 72.136,
+  "match": false
+ },
+ "T200us_SCR1.4463": {
+  "first_unstable_BW": 10.277,
+  "published": 30.898,
+  "match": false
+ },
+ "T300us_SCR2.5942": {
+  "first_unstable_BW": 10.277,
+  "published": 72.136,
+  "match": false
+ },
+ "T300us_SCR1.4463": {
+  "first_unstable_BW": 10.277,
+  "published": 30.898,
+  "match": false
+ }
+}

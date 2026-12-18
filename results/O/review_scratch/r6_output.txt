@@ -1,0 +1,14 @@
+X1 X2 Xg Bc (pu on project base): 1.1877476951190145 0.6598598306216746 0.5278878644973397 ; Kp(pu) for kp 16: 33.60638521319051 ; decoupling Xc = X1+X2 = 1.847607525740689
+
+targets (Cf uF, kp): (a) authors | (b) Xc=0 | (c) Xc=0, ki=0.6 (~0)
+  Cf  4.7 kp 16: wres/ws 0.245 | a stable True rho 0.9998 | b stable True rho 0.9998 | c stable True rho 1.0000
+  Cf  9.4 kp 12: wres/ws 0.173 | a stable False rho 1.0654 | b stable False rho 1.0683 | c stable False rho 1.0690
+  Cf 14.1 kp  9: wres/ws 0.141 | a stable False rho 1.0765 | b stable False rho 1.0758 | c stable False rho 1.0764
+  Cf 13.5 kp  9: wres/ws 0.144 | a stable False rho 1.0729 | b stable False rho 1.0722 | c stable False rho 1.0728
+
+stability boundary w_res/w_s (analytical: 0.1667):
+  kp 16: (a) authors [np.float64(0.2157)] | (b) Xc=0 [np.float64(0.2193)] | (c) Xc=0, ki=0.6 (~0) [np.float64(0.2193)] | (d) Xc=0, ki~0, PLL gains x0.01 [np.float64(0.2193)]
+  kp 12: (a) authors [np.float64(0.2012)] | (b) Xc=0 [np.float64(0.2042)] | (c) Xc=0, ki=0.6 (~0) [np.float64(0.2042)] | (d) Xc=0, ki~0, PLL gains x0.01 [np.float64(0.2042)]
+  kp  9: (a) authors [np.float64(0.1944)] | (b) Xc=0 [np.float64(0.1931)] | (c) Xc=0, ki=0.6 (~0) [np.float64(0.1944)] | (d) Xc=0, ki~0, PLL gains x0.01 [np.float64(0.1944)]
+  kp  6: (a) authors [np.float64(0.1906)] | (b) Xc=0 [np.float64(0.1847)] | (c) Xc=0, ki=0.6 (~0) [np.float64(0.1858)] | (d) Xc=0, ki~0, PLL gains x0.01 [np.float64(0.1858)]
+  kp  3: (a) authors [np.float64(0.197)] | (b) Xc=0 [np.float64(0.1754)] | (c) Xc=0, ki=0.6 (~0) [np.float64(0.1773)] | (d) Xc=0, ki~0, PLL gains x0.01 [np.float64(0.1773)]

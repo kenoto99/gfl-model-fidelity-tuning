@@ -1,0 +1,93 @@
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+ALL_SSDCfree|P20|s11 192 / 192 min 0.531
+ALL_SSDCfree|P20|s22 192 / 192 min 0.578
+ALL_SSDCfree|P30A|s11 192 / 192 min 0.548
+ALL_SSDCfree|P20|s33 192 / 192 min 0.577
+ALL_SSDCfree|P30A|s22 192 / 192 min 0.558
+ALL_SSDCfree|P30A|s33 192 / 192 min 0.498
+ALL_SSDCfree|P30|s11 192 / 192 min 0.590
+ALL_SSDCfree|P30|s22 192 / 192 min 0.523
+ALL_SSDCfree|P30|s33 192 / 192 min 0.596
+ALL_SSDCfree|P45|s11 192 / 192 min 0.594
+ALL_SSDCfree|P45|s22 192 / 192 min 0.571
+ALL_SSDCfree|P45|s33 192 / 192 min 0.559
+ALL_SSDCfree|R|s11 192 / 192 min 0.587
+ALL_SSDCfree|R|s22 192 / 192 min 0.614
+ALL_SSDCfree|R|s33 192 / 192 min 0.601
+A_g|P30|s11 192 / 192 min 0.315
+A_g|P30|s22 192 / 192 min 0.320
+A_g|P30|s33 192 / 192 min 0.302
+A_g|R|s11 192 / 192 min 0.354
+A_g|R|s22 192 / 192 min 0.356
+A_g|R|s33 192 / 192 min 0.355
+B_g+PLLfilter|P30|s11 192 / 192 min 0.344
+B_g+PLLfilter|P30|s22 192 / 192 min 0.340
+B_g+PLLfilter|P30|s33 192 / 192 min 0.323
+B_g+PLLfilter|R|s11 192 / 192 min 0.377
+B_g+PLLfilter|R|s22 192 / 192 min 0.379
+B_g+PLLfilter|R|s33 192 / 192 min 0.353
+C_B4_Rff_g0.75+SSDC 192 / 192 min 0.455
+C_W_F5P_g+all_perf 192 / 192 min 0.215
+C_W_F5_g+all 192 / 192 min 0.422
+C_W_S3P_all+SSDC_sat_perf 192 / 192 min 0.523
+C_W_S3_all+SSDC_sat 192 / 192 min 0.510
+C_g+Rv|P30|s11 192 / 192 min 0.296
+C_g+Rv|P30|s22 192 / 192 min 0.269
+C_g+Rv|P30|s33 192 / 192 min 0.265
+C_g+Rv|R|s11 192 / 192 min 0.315
+C_g+Rv|R|s22 192 / 192 min 0.315
+C_g+Rv|R|s33 192 / 192 min 0.411
+D_g+pred|P30|s11 192 / 192 min 0.521
+D_g+pred|P30|s22 192 / 192 min 0.528
+D_g+pred|P30|s33 192 / 192 min 0.525
+D_g+pred|R|s11 192 / 192 min 0.567
+D_g+pred|R|s22 192 / 192 min 0.562
+D_g+pred|R|s33 192 / 192 min 0.576
+E_ALL+fixedSSDC|P30|s11 192 / 192 min 0.006
+E_ALL+fixedSSDC|P30|s22 192 / 192 min 0.184
+E_ALL+fixedSSDC|R|s11 192 / 192 min 0.689
+E_ALL+fixedSSDC|P30|s33 192 / 192 min 0.029
+E_ALL+fixedSSDC|R|s33 192 / 192 min 0.651
+E_ALL+fixedSSDC|R|s22 192 / 192 min 0.662
+F_ALL+SSDC|P20|s11 192 / 192 min 0.631
+F_ALL+SSDC|P20|s22 192 / 192 min 0.562
+F_ALL+SSDC|P20|s33 192 / 192 min 0.567
+F_ALL+SSDC|P30A|s11 192 / 192 min 0.494
+F_ALL+SSDC|P30A|s22 192 / 192 min 0.562
+F_ALL+SSDC|P30A|s33 192 / 192 min 0.583
+F_ALL+SSDC|P30|s11 192 / 192 min 0.583
+F_ALL+SSDC|P30|s22 192 / 192 min 0.625
+F_ALL+SSDC|P30|s33 192 / 192 min 0.088
+F_ALL+SSDC|P45|s11 192 / 192 min 0.647
+F_ALL+SSDC|P45|s22 192 / 192 min 0.540
+F_ALL+SSDC|P45|s33 192 / 192 min 0.134
+F_ALL+SSDC|R|s11 192 / 192 min 0.612
+F_ALL+SSDC|R|s22 192 / 192 min 0.587
+F_ALL+SSDC|R|s33 192 / 192 min 0.601
+G_ALL+schedSSDC|P30|s11 300 / 300 min 0.601
+G_ALL+schedSSDC|P30|s22 300 / 300 min 0.417
+G_ALL+schedSSDC|P30|s33 300 / 300 min 0.691
+G_ALL+schedSSDC|R|s11 300 / 300 min 0.623
+G_ALL+schedSSDC|R|s22 300 / 300 min 0.568
+G_ALL+schedSSDC|R|s33 300 / 300 min 0.595
+{'cls': 'R', 'pair': 'E_ALL+fixedSSDC vs ALL_SSDCfree', 'dJ_best': np.float64(0.018781355122920007), 'dJ_median': 0.011445970413041517, 'dJ_worst': np.float64(-0.011293774552296076), 'dhold_best': np.float64(0.07475369708694057), 'dhold_median': 0.06024472760784594, 'dhold_worst': np.float64(0.06398153686301067), 'dhold_worstSSDC_minus_bestfree': np.float64(0.036494577090260716), 'n_feasible_SSDC': 3, 'n_feasible_free': 3}
+{'cls': 'R', 'pair': 'F_ALL+SSDC vs ALL_SSDCfree', 'dJ_best': np.float64(0.055157758183214445), 'dJ_median': -0.033867515031858586, 'dJ_worst': np.float64(-0.03114905640285004), 'dhold_best': np.float64(-0.0021459774139036547), 'dhold_median': -9.14584470975699e-05, 'dhold_worst': np.float64(0.000348364959254166), 'dhold_worstSSDC_minus_bestfree': np.float64(-0.027138594813495787), 'n_feasible_SSDC': 3, 'n_feasible_free': 3}
+{'cls': 'R', 'pair': 'G_ALL+schedSSDC vs ALL_SSDCfree', 'dJ_best': np.float64(0.01565825420278677), 'dJ_median': 0.01961066255360555, 'dJ_worst': np.float64(0.02969260442953081), 'dhold_best': np.float64(0.008820171522694875), 'dhold_median': -0.006035383833173036, 'dhold_worst': np.float64(-0.018152134406231313), 'dhold_worstSSDC_minus_bestfree': np.float64(-0.045639094178981265), 'n_feasible_SSDC': 3, 'n_feasible_free': 3}
+{'cls': 'P30', 'pair': 'E_ALL+fixedSSDC vs ALL_SSDCfree', 'dJ_best': np.float64(-0.4318976196922687), 'dJ_median': -0.5262263071487856, 'dJ_worst': np.float64(-0.5233150847774718), 'dhold_best': np.float64(-0.4121753031210774), 'dhold_median': -0.5613060599926927, 'dhold_worst': np.float64(-0.5162630252580042), 'dhold_worstSSDC_minus_bestfree': np.float64(-0.5897886430175866), 'n_feasible_SSDC': 0, 'n_feasible_free': 3}
+{'cls': 'P30', 'pair': 'F_ALL+SSDC vs ALL_SSDCfree', 'dJ_best': np.float64(-0.005183798700588826), 'dJ_median': -0.021743548438789118, 'dJ_worst': np.float64(-0.5891731375962748), 'dhold_best': np.float64(0.029114163239771895), 'dhold_median': -0.007584372941232265, 'dhold_worst': np.float64(-0.43439742685376803), 'dhold_worstSSDC_minus_bestfree': np.float64(-0.5079230446133505), 'n_feasible_SSDC': 2, 'n_feasible_free': 3}
+{'cls': 'P30', 'pair': 'G_ALL+schedSSDC vs ALL_SSDCfree', 'dJ_best': np.float64(0.020372126476201013), 'dJ_median': 0.017163804924877457, 'dJ_worst': np.float64(-0.16287984173460202), 'dhold_best': np.float64(0.09490258082458769), 'dhold_median': 0.01055877809392114, 'dhold_worst': np.float64(-0.1055705469739247), 'dhold_worstSSDC_minus_bestfree': np.float64(-0.17909616473350715), 'n_feasible_SSDC': 3, 'n_feasible_free': 3}
+{'cls': 'P20', 'pair': 'F_ALL+SSDC vs ALL_SSDCfree', 'dJ_best': np.float64(0.003782386559115891), 'dJ_median': 0.020061882607277703, 'dJ_worst': np.float64(-0.005359466130281931), 'dhold_best': np.float64(0.0529414420876978), 'dhold_median': -0.009647344147271086, 'dhold_worst': np.float64(0.03081894427272014), 'dhold_worstSSDC_minus_bestfree': np.float64(-0.015551648429394715), 'n_feasible_SSDC': 3, 'n_feasible_free': 3}
+{'cls': 'P45', 'pair': 'F_ALL+SSDC vs ALL_SSDCfree', 'dJ_best': np.float64(0.005555507971105267), 'dJ_median': -0.032611116814810104, 'dJ_worst': np.float64(-0.5025399880252079), 'dhold_best': np.float64(0.053308859099998274), 'dhold_median': -0.03163082118874283, 'dhold_worst': np.float64(-0.42554113447399666), 'dhold_worstSSDC_minus_bestfree': np.float64(-0.46001539225895427), 'n_feasible_SSDC': 2, 'n_feasible_free': 3}
+{'cls': 'P30A', 'pair': 'F_ALL+SSDC vs ALL_SSDCfree', 'dJ_best': np.float64(0.0400115792682143), 'dJ_median': 0.007107302606262356, 'dJ_worst': np.float64(0.016272220865583553), 'dhold_best': np.float64(0.024581507085740473), 'dhold_median': 0.013776760564058188, 'dhold_worst': np.float64(-0.003452446090390471), 'dhold_worstSSDC_minus_bestfree': np.float64(-0.06393662186951915), 'n_feasible_SSDC': 3, 'n_feasible_free': 3}
+wall 25.509146690368652

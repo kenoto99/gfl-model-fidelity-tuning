@@ -1,0 +1,1 @@
+{'coarse_best': {'K': 0.6, 'phi': 0.0, 'm_U': -0.28659046879836625, 'worst_case': '((1.25, 1.15, 20.0, 0.75), 0.002)'}, 'n_coarse': 2035, 'n_robust_feasible': 0, 'n_nominal_feasible': 100, 't_coarse_s': 67.29527921099998}

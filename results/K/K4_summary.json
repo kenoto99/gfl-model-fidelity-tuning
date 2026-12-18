@@ -1,0 +1,1494 @@
+{
+ "consistency": [
+  {
+   "SCR": 1.25,
+   "delay_us": 0,
+   "full_maxre": -2.0000000000000773,
+   "filtered_1e5Hz_maxre": -1.9999999999989595,
+   "full_g0_maxre": 59.625323785579326,
+   "off_maxre": 59.625323785579326
+  },
+  {
+   "SCR": 1.25,
+   "delay_us": 300,
+   "full_maxre": 32.636463001386176,
+   "filtered_1e5Hz_maxre": 32.83228589618689,
+   "full_g0_maxre": 59.32509771625951,
+   "off_maxre": 59.32509771625951
+  },
+  {
+   "SCR": 2.0,
+   "delay_us": 0,
+   "full_maxre": -1.999999999999858,
+   "filtered_1e5Hz_maxre": -2.000000000000581,
+   "full_g0_maxre": 25.43478600209109,
+   "off_maxre": 25.43478600209109
+  },
+  {
+   "SCR": 2.0,
+   "delay_us": 300,
+   "full_maxre": -2.0000000000000084,
+   "filtered_1e5Hz_maxre": -2.000000000018138,
+   "full_g0_maxre": 29.977960082695084,
+   "off_maxre": 29.977960082695084
+  }
+ ],
+ "per_ff": {
+  "full_g1.0": {
+   "ORIG": {
+    "J_rob": -0.2284917194847061,
+    "n_stable": 23,
+    "J_0us": 0.042028105087453166,
+    "J_100us": -0.005879986132897117,
+    "J_150us": -0.033681337329024036,
+    "J_200us": -0.06409060171511922,
+    "J_300us": -0.13055081610936572,
+    "J_450us": -0.2284917194847061
+   },
+   "R": {
+    "J_rob": 0.3287261248156845,
+    "n_stable": 30,
+    "J_0us": 0.3559682912190204,
+    "J_100us": 0.35462186157749015,
+    "J_150us": 0.35393086915073196,
+    "J_200us": 0.353229445806508,
+    "J_300us": 0.3518004843746248,
+    "J_450us": 0.3287261248156845
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 100,
+     "fz_cl": 5,
+     "fn_pll": 8,
+     "z_pll": 0.5
+    },
+    "J_rob": 0.3287261248156845,
+    "n_stable": 30,
+    "J_0us": 0.3559682912190204,
+    "J_100us": 0.35462186157749015,
+    "J_150us": 0.35393086915073196,
+    "J_200us": 0.353229445806508,
+    "J_300us": 0.3518004843746248,
+    "J_450us": 0.3287261248156845
+   },
+   "n_designs_J_rob_positive": 292
+  },
+  "full_g0.75": {
+   "ORIG": {
+    "J_rob": -0.3374922277004522,
+    "n_stable": 11,
+    "J_0us": -0.2144328092242345,
+    "J_100us": -0.24402279534312388,
+    "J_150us": -0.25844452787974664,
+    "J_200us": -0.2725586415850888,
+    "J_300us": -0.2997265465392705,
+    "J_450us": -0.3374922277004522
+   },
+   "R": {
+    "J_rob": -0.15949880801740088,
+    "n_stable": 18,
+    "J_0us": -0.13193742945594994,
+    "J_100us": -0.13781737873957361,
+    "J_150us": -0.1408101805328632,
+    "J_200us": -0.14383810010321985,
+    "J_300us": -0.1499987677936148,
+    "J_450us": -0.15949880801740088
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 150,
+     "fz_cl": 20,
+     "fn_pll": 8,
+     "z_pll": 0.707
+    },
+    "J_rob": 0.48269222108981064,
+    "n_stable": 30,
+    "J_0us": 0.48269222108981064,
+    "J_100us": 0.49135486276017043,
+    "J_150us": 0.4957434777053125,
+    "J_200us": 0.5001466843035498,
+    "J_300us": 0.5089203344469233,
+    "J_450us": 0.5204740262429621
+   },
+   "n_designs_J_rob_positive": 258
+  },
+  "full_g0.5": {
+   "ORIG": {
+    "J_rob": -0.4290740963964383,
+    "n_stable": 6,
+    "J_0us": -0.36618580178320187,
+    "J_100us": -0.3812823673511436,
+    "J_150us": -0.3885893619622927,
+    "J_200us": -0.39573499805435647,
+    "J_300us": -0.4095443040045058,
+    "J_450us": -0.4290740963964383
+   },
+   "R": {
+    "J_rob": -0.45962606258947236,
+    "n_stable": 6,
+    "J_0us": -0.44649041079228585,
+    "J_100us": -0.44942275816810306,
+    "J_150us": -0.450886443131001,
+    "J_200us": -0.4523483047197831,
+    "J_300us": -0.45526607343069847,
+    "J_450us": -0.45962606258947236
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 300,
+     "fz_cl": 40,
+     "fn_pll": 10,
+     "z_pll": 0.707
+    },
+    "J_rob": 0.5156091711168928,
+    "n_stable": 30,
+    "J_0us": 0.5369816357152105,
+    "J_100us": 0.5386589939166665,
+    "J_150us": 0.5394873356694321,
+    "J_200us": 0.5403087551841068,
+    "J_300us": 0.5419307654212363,
+    "J_450us": 0.5156091711168928
+   },
+   "n_designs_J_rob_positive": 107
+  },
+  "full_g0.25": {
+   "ORIG": {
+    "J_rob": -0.5100372432030007,
+    "n_stable": 6,
+    "J_0us": -0.4758703172146815,
+    "J_100us": -0.48393953669822426,
+    "J_150us": -0.48786833139874125,
+    "J_200us": -0.4917281992464522,
+    "J_300us": -0.49924611066328856,
+    "J_450us": -0.5100372432030007
+   },
+   "R": {
+    "J_rob": -0.6426151281719644,
+    "n_stable": 6,
+    "J_0us": -0.6385434233431697,
+    "J_100us": -0.6394560637356007,
+    "J_150us": -0.6399107331670433,
+    "J_200us": -0.6403642908260712,
+    "J_300us": -0.6412680386591214,
+    "J_450us": -0.6426151281719644
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 300,
+     "fz_cl": 40,
+     "fn_pll": 8,
+     "z_pll": 0.707
+    },
+    "J_rob": 0.44453123104248704,
+    "n_stable": 30,
+    "J_0us": 0.5000720653003295,
+    "J_100us": 0.4890447288370293,
+    "J_150us": 0.48327599086753525,
+    "J_200us": 0.4773259062637161,
+    "J_300us": 0.46484561761593735,
+    "J_450us": 0.44453123104248704
+   },
+   "n_designs_J_rob_positive": 38
+  },
+  "filt_50Hz": {
+   "ORIG": {
+    "J_rob": -0.5649448672040019,
+    "n_stable": 0,
+    "J_0us": -0.5233079920374174,
+    "J_100us": -0.5337120796963927,
+    "J_150us": -0.5386381076237705,
+    "J_200us": -0.5433943968694509,
+    "J_300us": -0.5524358032246769,
+    "J_450us": -0.5649448672040019
+   },
+   "R": {
+    "J_rob": -0.23744274564303136,
+    "n_stable": 13,
+    "J_0us": -0.14907958870910648,
+    "J_100us": -0.17070813016301134,
+    "J_150us": -0.18106775113837234,
+    "J_200us": -0.19113673298501846,
+    "J_300us": -0.21043984495501092,
+    "J_450us": -0.23744274564303136
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 300,
+     "fz_cl": 5,
+     "fn_pll": 8,
+     "z_pll": 0.5
+    },
+    "J_rob": 0.2949142038412377,
+    "n_stable": 30,
+    "J_0us": 0.3660471964758924,
+    "J_100us": 0.3626206619195634,
+    "J_150us": 0.35276692266020826,
+    "J_200us": 0.34296761113614305,
+    "J_300us": 0.3235476563840489,
+    "J_450us": 0.2949142038412377
+   },
+   "n_designs_J_rob_positive": 26
+  },
+  "filt_100Hz": {
+   "ORIG": {
+    "J_rob": -0.5133050699052096,
+    "n_stable": 4,
+    "J_0us": -0.4432982439747607,
+    "J_100us": -0.4618157396180276,
+    "J_150us": -0.470328082487651,
+    "J_200us": -0.4783996875973163,
+    "J_300us": -0.49336386633094925,
+    "J_450us": -0.5133050699052096
+   },
+   "R": {
+    "J_rob": 0.03122740624845943,
+    "n_stable": 30,
+    "J_0us": 0.16729616347567508,
+    "J_100us": 0.1354132066463415,
+    "J_150us": 0.119934261583324,
+    "J_200us": 0.10470960239053233,
+    "J_300us": 0.07487679630781835,
+    "J_450us": 0.03122740624845943
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 300,
+     "fz_cl": 5,
+     "fn_pll": 15,
+     "z_pll": 0.5
+    },
+    "J_rob": 0.2670284819012711,
+    "n_stable": 30,
+    "J_0us": 0.28215959589315404,
+    "J_100us": 0.278669444697935,
+    "J_150us": 0.27693791282467345,
+    "J_200us": 0.27521994552458695,
+    "J_300us": 0.2718431215507513,
+    "J_450us": 0.2670284819012711
+   },
+   "n_designs_J_rob_positive": 61
+  },
+  "filt_200Hz": {
+   "ORIG": {
+    "J_rob": -0.44438100140451986,
+    "n_stable": 7,
+    "J_0us": -0.3091950015299571,
+    "J_100us": -0.34882095873667196,
+    "J_150us": -0.3659988245757665,
+    "J_200us": -0.38173552215272377,
+    "J_300us": -0.4096022017562663,
+    "J_450us": -0.44438100140451986
+   },
+   "R": {
+    "J_rob": 0.1732602273794246,
+    "n_stable": 30,
+    "J_0us": 0.33321855699972414,
+    "J_100us": 0.2901935564466533,
+    "J_150us": 0.2706780263475268,
+    "J_200us": 0.2522930446580061,
+    "J_300us": 0.21841105252531046,
+    "J_450us": 0.1732602273794246
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 250,
+     "fz_cl": 5,
+     "fn_pll": 15,
+     "z_pll": 0.5
+    },
+    "J_rob": 0.2291008228650951,
+    "n_stable": 30,
+    "J_0us": 0.2922025817259068,
+    "J_100us": 0.28761643761119643,
+    "J_150us": 0.2853005153172232,
+    "J_200us": 0.2829699543189605,
+    "J_300us": 0.2678423653851413,
+    "J_450us": 0.2291008228650951
+   },
+   "n_designs_J_rob_positive": 118
+  },
+  "filt_400Hz": {
+   "ORIG": {
+    "J_rob": -0.3708938470571008,
+    "n_stable": 15,
+    "J_0us": -0.11833734320369237,
+    "J_100us": -0.1985405563408581,
+    "J_150us": -0.23233845106450474,
+    "J_200us": -0.2622989373451951,
+    "J_300us": -0.31270614465310786,
+    "J_450us": -0.3708938470571008
+   },
+   "R": {
+    "J_rob": 0.24324809043317738,
+    "n_stable": 30,
+    "J_0us": 0.3568332703767036,
+    "J_100us": 0.3557288190207039,
+    "J_150us": 0.3551862231771897,
+    "J_200us": 0.3448552830984036,
+    "J_300us": 0.299088380207896,
+    "J_450us": 0.24324809043317738
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 100,
+     "fz_cl": 5,
+     "fn_pll": 10,
+     "z_pll": 0.5
+    },
+    "J_rob": 0.2627488319372476,
+    "n_stable": 30,
+    "J_0us": 0.3361307469882397,
+    "J_100us": 0.33184450512124014,
+    "J_150us": 0.3296648327320125,
+    "J_200us": 0.32746616273558926,
+    "J_300us": 0.3141889234287371,
+    "J_450us": 0.2627488319372476
+   },
+   "n_designs_J_rob_positive": 182
+  },
+  "filt_800Hz": {
+   "ORIG": {
+    "J_rob": -0.31072047215526,
+    "n_stable": 20,
+    "J_0us": -0.008911398146229358,
+    "J_100us": -0.0825325203995993,
+    "J_150us": -0.12206623629961809,
+    "J_200us": -0.16069674380457996,
+    "J_300us": -0.22998119579301768,
+    "J_450us": -0.31072047215526
+   },
+   "R": {
+    "J_rob": 0.2878481903674451,
+    "n_stable": 30,
+    "J_0us": 0.3562568836342262,
+    "J_100us": 0.35499185566579083,
+    "J_150us": 0.3543530016233443,
+    "J_200us": 0.35371229810903926,
+    "J_300us": 0.35243380257353807,
+    "J_450us": 0.2878481903674451
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 100,
+     "fz_cl": 5,
+     "fn_pll": 10,
+     "z_pll": 0.5
+    },
+    "J_rob": 0.29534932920115975,
+    "n_stable": 30,
+    "J_0us": 0.33881169349228935,
+    "J_100us": 0.3342926243823412,
+    "J_150us": 0.3319654896639256,
+    "J_200us": 0.32959542893415433,
+    "J_300us": 0.3247344613856712,
+    "J_450us": 0.29534932920115975
+   },
+   "n_designs_J_rob_positive": 235
+  },
+  "off": {
+   "ORIG": {
+    "J_rob": -0.5804332019120044,
+    "n_stable": 5,
+    "J_0us": -0.5618279056127047,
+    "J_100us": -0.5661470727651852,
+    "J_150us": -0.5682656478273209,
+    "J_200us": -0.5703575395385831,
+    "J_300us": -0.5744631818353191,
+    "J_450us": -0.5804332019120044
+   },
+   "R": {
+    "J_rob": -0.7710358976224952,
+    "n_stable": 0,
+    "J_0us": -0.7710358976224952,
+    "J_100us": -0.7709161330502006,
+    "J_150us": -0.7708576868628887,
+    "J_200us": -0.7708001874507305,
+    "J_300us": -0.7706879974161351,
+    "J_450us": -0.7705266176530511
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 300,
+     "fz_cl": 40,
+     "fn_pll": 8,
+     "z_pll": 0.707
+    },
+    "J_rob": 0.3516574869469718,
+    "n_stable": 30,
+    "J_0us": 0.3964794846101725,
+    "J_100us": 0.3870027341395113,
+    "J_150us": 0.38216498490380035,
+    "J_200us": 0.37725908029388394,
+    "J_300us": 0.36723709358418327,
+    "J_450us": 0.3516574869469718
+   },
+   "n_designs_J_rob_positive": 18
+  }
+ },
+ "pll_mode": {
+  "full_g1.0|ORIG|1.25|0": {
+   "f_Hz": 37.84540030023666,
+   "zeta": 0.0420281050874465,
+   "re": -10.002687035691627,
+   "pll_share": 0.664,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.664,
+    "current-PI integrator": 0.037,
+    "network current": 0.299
+   }
+  },
+  "full_g1.0|ORIG|1.25|300": {
+   "f_Hz": 39.44670863266579,
+   "zeta": -0.1305508161093355,
+   "re": 32.63646300137935,
+   "pll_share": 0.539,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.539,
+    "current-PI integrator": 0.051,
+    "inner-delay Pade": 0.087,
+    "network current": 0.323
+   }
+  },
+  "full_g1.0|ORIG|2.0|0": {
+   "f_Hz": 38.10224054214719,
+   "zeta": 0.28754633580424227,
+   "re": -71.8751021164428,
+   "pll_share": 0.764,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.764,
+    "current-PI integrator": 0.026,
+    "network current": 0.21
+   }
+  },
+  "full_g1.0|ORIG|2.0|300": {
+   "f_Hz": 41.492974448037046,
+   "zeta": 0.2555620260737476,
+   "re": -68.91557977582352,
+   "pll_share": 0.685,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.685,
+    "current-PI integrator": 0.036,
+    "inner-delay Pade": 0.046,
+    "network current": 0.232
+   }
+  },
+  "full_g1.0|R_ff|1.25|0": {
+   "f_Hz": 6.462152341698731,
+   "zeta": 0.3559682912190347,
+   "re": -15.466426503722557,
+   "pll_share": 0.913,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.913,
+    "network current": 0.074
+   }
+  },
+  "full_g1.0|R_ff|1.25|300": {
+   "f_Hz": 6.669980184902071,
+   "zeta": 0.35180048437466377,
+   "re": -15.750349499771204,
+   "pll_share": 0.887,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.887,
+    "inner-delay Pade": 0.023,
+    "network current": 0.076
+   }
+  },
+  "full_g1.0|R_ff|2.0|0": {
+   "f_Hz": 6.965959823125144,
+   "zeta": 0.43954452052250376,
+   "re": -21.418082835545295,
+   "pll_share": 0.95,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.95,
+    "network current": 0.045
+   }
+  },
+  "full_g1.0|R_ff|2.0|300": {
+   "f_Hz": 7.060927335359398,
+   "zeta": 0.4391579673146718,
+   "re": -21.68642008843116,
+   "pll_share": 0.935,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.935,
+    "network current": 0.046
+   }
+  },
+  "full_g0.75|ORIG|1.25|0": {
+   "f_Hz": 28.547608272416138,
+   "zeta": -0.21443280922423225,
+   "re": 39.37879460003689,
+   "pll_share": 0.589,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.589,
+    "current-PI integrator": 0.135,
+    "network current": 0.276
+   }
+  },
+  "full_g0.75|ORIG|1.25|300": {
+   "f_Hz": 27.0938222497975,
+   "zeta": -0.2997265465392508,
+   "re": 53.482971576755034,
+   "pll_share": 0.516,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.516,
+    "current-PI integrator": 0.147,
+    "inner-delay Pade": 0.06,
+    "network current": 0.277
+   }
+  },
+  "full_g0.75|ORIG|2.0|0": {
+   "f_Hz": 36.85994109824115,
+   "zeta": 0.11634287114909361,
+   "re": -27.128987665205816,
+   "pll_share": 0.677,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.677,
+    "current-PI integrator": 0.096,
+    "network current": 0.227
+   }
+  },
+  "full_g0.75|ORIG|2.0|300": {
+   "f_Hz": 37.83267061578323,
+   "zeta": 0.03875848353776145,
+   "re": -9.220194708122104,
+   "pll_share": 0.599,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.599,
+    "current-PI integrator": 0.104,
+    "inner-delay Pade": 0.052,
+    "network current": 0.245
+   }
+  },
+  "full_g0.75|R_ff|1.25|0": {
+   "f_Hz": 7.810731331220097,
+   "zeta": 0.4826922210897714,
+   "re": -27.048417339401684,
+   "pll_share": 0.719,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.719,
+    "current-PI integrator": 0.186,
+    "network current": 0.095
+   }
+  },
+  "full_g0.75|R_ff|1.25|300": {
+   "f_Hz": 7.700785087788104,
+   "zeta": 0.5089203344468485,
+   "re": -28.605895271275514,
+   "pll_share": 0.72,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.72,
+    "current-PI integrator": 0.18,
+    "network current": 0.091
+   }
+  },
+  "full_g0.75|R_ff|2.0|0": {
+   "f_Hz": 6.381568861030774,
+   "zeta": 0.6615811796757738,
+   "re": -35.37548758917209,
+   "pll_share": 0.877,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.877,
+    "current-PI integrator": 0.078,
+    "network current": 0.045
+   }
+  },
+  "full_g0.75|R_ff|2.0|300": {
+   "f_Hz": 6.328902527884216,
+   "zeta": 0.6650881718371008,
+   "re": -35.41633679035335,
+   "pll_share": 0.88,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.88,
+    "current-PI integrator": 0.073,
+    "network current": 0.044
+   }
+  },
+  "full_g0.5|ORIG|1.25|0": {
+   "f_Hz": 21.622286894576806,
+   "zeta": -0.3661858017832032,
+   "re": 53.46223732698498,
+   "pll_share": 0.547,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.547,
+    "current-PI integrator": 0.23,
+    "network current": 0.223
+   }
+  },
+  "full_g0.5|ORIG|1.25|300": {
+   "f_Hz": 20.525509203957363,
+   "zeta": -0.4095443040044792,
+   "re": 57.89508218705413,
+   "pll_share": 0.493,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.493,
+    "current-PI integrator": 0.24,
+    "inner-delay Pade": 0.044,
+    "network current": 0.223
+   }
+  },
+  "full_g0.5|ORIG|2.0|0": {
+   "f_Hz": 32.50459430956627,
+   "zeta": -0.004738973662888662,
+   "re": 0.9678627825186579,
+   "pll_share": 0.643,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.643,
+    "current-PI integrator": 0.166,
+    "network current": 0.191
+   }
+  },
+  "full_g0.5|ORIG|2.0|300": {
+   "f_Hz": 32.22448344193259,
+   "zeta": -0.0642742089311776,
+   "re": 13.04071801271126,
+   "pll_share": 0.579,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.579,
+    "current-PI integrator": 0.171,
+    "inner-delay Pade": 0.045,
+    "network current": 0.206
+   }
+  },
+  "full_g0.5|R_ff|1.25|0": {
+   "f_Hz": 8.734136940879932,
+   "zeta": 0.5369816357152106,
+   "re": -34.9321930242568,
+   "pll_share": 0.821,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.821,
+    "current-PI integrator": 0.088,
+    "network current": 0.092
+   }
+  },
+  "full_g0.5|R_ff|1.25|300": {
+   "f_Hz": 8.687256320958694,
+   "zeta": 0.5419307654209242,
+   "re": -35.197215868302905,
+   "pll_share": 0.821,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.821,
+    "current-PI integrator": 0.085,
+    "network current": 0.091
+   }
+  },
+  "full_g0.5|R_ff|2.0|0": {
+   "f_Hz": 7.826481248843044,
+   "zeta": 0.6617134273678467,
+   "re": -43.40061865411293,
+   "pll_share": 0.914,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.914,
+    "current-PI integrator": 0.037,
+    "network current": 0.05
+   }
+  },
+  "full_g0.5|R_ff|2.0|300": {
+   "f_Hz": 7.807296184074657,
+   "zeta": 0.6627774080831687,
+   "re": -43.41830163885649,
+   "pll_share": 0.914,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.914,
+    "current-PI integrator": 0.036,
+    "network current": 0.049
+   }
+  },
+  "full_g0.25|ORIG|1.25|0": {
+   "f_Hz": 17.115578502390736,
+   "zeta": -0.47587031721467987,
+   "re": 58.18574380173203,
+   "pll_share": 0.514,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.514,
+    "current-PI integrator": 0.306,
+    "network current": 0.181
+   }
+  },
+  "full_g0.25|ORIG|1.25|300": {
+   "f_Hz": 16.36305889844181,
+   "zeta": -0.4992461106632346,
+   "re": 59.239368632204204,
+   "pll_share": 0.471,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.471,
+    "current-PI integrator": 0.314,
+    "inner-delay Pade": 0.034,
+    "network current": 0.181
+   }
+  },
+  "full_g0.25|ORIG|2.0|0": {
+   "f_Hz": 28.472355316609494,
+   "zeta": -0.0910668923127707,
+   "re": 16.359579226708593,
+   "pll_share": 0.605,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.605,
+    "current-PI integrator": 0.222,
+    "network current": 0.173
+   }
+  },
+  "full_g0.25|ORIG|2.0|300": {
+   "f_Hz": 27.922821519886853,
+   "zeta": -0.13411699819664702,
+   "re": 23.744578045292126,
+   "pll_share": 0.554,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.554,
+    "current-PI integrator": 0.226,
+    "inner-delay Pade": 0.038,
+    "network current": 0.182
+   }
+  },
+  "full_g0.25|R_ff|1.25|0": {
+   "f_Hz": 6.832316982167555,
+   "zeta": 0.545127580175337,
+   "re": -27.91380599523599,
+   "pll_share": 0.832,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.832,
+    "current-PI integrator": 0.096,
+    "network current": 0.072
+   }
+  },
+  "full_g0.25|R_ff|1.25|300": {
+   "f_Hz": 6.809375200945046,
+   "zeta": 0.5478469400948569,
+   "re": -28.018161211788144,
+   "pll_share": 0.833,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.833,
+    "current-PI integrator": 0.094,
+    "network current": 0.072
+   }
+  },
+  "full_g0.25|R_ff|2.0|0": {
+   "f_Hz": 6.180274209999861,
+   "zeta": 0.6625898428746914,
+   "re": -34.35268993352335,
+   "pll_share": 0.923,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.923,
+    "current-PI integrator": 0.038,
+    "network current": 0.039
+   }
+  },
+  "full_g0.25|R_ff|2.0|300": {
+   "f_Hz": 6.1714733780714,
+   "zeta": 0.6631752109629769,
+   "re": -34.357850654670116,
+   "pll_share": 0.923,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.923,
+    "current-PI integrator": 0.038,
+    "network current": 0.039
+   }
+  },
+  "filt_50Hz|ORIG|1.25|0": {
+   "f_Hz": 21.815466906903318,
+   "zeta": 0.6179642637048112,
+   "re": -107.73858924940608,
+   "pll_share": 0.516,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.516,
+    "current-PI integrator": 0.193,
+    "feed-forward filter": 0.254,
+    "network current": 0.036
+   }
+  },
+  "filt_50Hz|ORIG|1.25|300": {
+   "f_Hz": 22.100196288756667,
+   "zeta": 0.6151627640416295,
+   "re": -108.34761321822145,
+   "pll_share": 0.536,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.536,
+    "current-PI integrator": 0.178,
+    "feed-forward filter": 0.244,
+    "network current": 0.034
+   }
+  },
+  "filt_50Hz|ORIG|2.0|0": {
+   "f_Hz": 22.077018785886352,
+   "zeta": 0.6478478666660725,
+   "re": -117.96946494509376,
+   "pll_share": 0.511,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.511,
+    "current-PI integrator": 0.195,
+    "feed-forward filter": 0.256,
+    "network current": 0.037
+   }
+  },
+  "filt_50Hz|ORIG|2.0|300": {
+   "f_Hz": 22.405770864786856,
+   "zeta": 0.6417185370888367,
+   "re": -117.79390599618924,
+   "pll_share": 0.533,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.533,
+    "current-PI integrator": 0.181,
+    "feed-forward filter": 0.244,
+    "network current": 0.033
+   }
+  },
+  "filt_50Hz|R_ff|1.25|0": {
+   "f_Hz": 7.134557925653384,
+   "zeta": 0.3660471964758853,
+   "re": -17.63285783984603,
+   "pll_share": 0.821,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.821,
+    "current-PI integrator": 0.045,
+    "feed-forward filter": 0.075,
+    "network current": 0.059
+   }
+  },
+  "filt_50Hz|R_ff|1.25|300": {
+   "f_Hz": 7.206820601218919,
+   "zeta": 0.3673523902835371,
+   "re": -17.884849375116406,
+   "pll_share": 0.81,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.81,
+    "current-PI integrator": 0.049,
+    "feed-forward filter": 0.076,
+    "network current": 0.059
+   }
+  },
+  "filt_50Hz|R_ff|2.0|0": {
+   "f_Hz": 7.178074677973228,
+   "zeta": 0.45184365593818493,
+   "re": -22.84356500722621,
+   "pll_share": 0.908,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.908,
+    "current-PI integrator": 0.021,
+    "feed-forward filter": 0.036,
+    "network current": 0.035
+   }
+  },
+  "filt_50Hz|R_ff|2.0|300": {
+   "f_Hz": 7.2005307219994314,
+   "zeta": 0.4527283901727805,
+   "re": -22.971451294588505,
+   "pll_share": 0.903,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.903,
+    "current-PI integrator": 0.023,
+    "feed-forward filter": 0.036,
+    "network current": 0.035
+   }
+  },
+  "filt_100Hz|ORIG|1.25|0": {
+   "f_Hz": 27.226800220369572,
+   "zeta": 0.6170936856174927,
+   "re": -134.1571182331801,
+   "pll_share": 0.558,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.558,
+    "current-PI integrator": 0.147,
+    "feed-forward filter": 0.239,
+    "network current": 0.057
+   }
+  },
+  "filt_100Hz|ORIG|1.25|300": {
+   "f_Hz": 27.308157269788104,
+   "zeta": 0.6099203973129627,
+   "re": -132.05857267877158,
+   "pll_share": 0.593,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.593,
+    "current-PI integrator": 0.136,
+    "feed-forward filter": 0.216,
+    "network current": 0.049
+   }
+  },
+  "filt_100Hz|ORIG|2.0|0": {
+   "f_Hz": 28.190130095260674,
+   "zeta": 0.6232582506004039,
+   "re": -141.16573714158173,
+   "pll_share": 0.59,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.59,
+    "current-PI integrator": 0.131,
+    "feed-forward filter": 0.216,
+    "network current": 0.063
+   }
+  },
+  "filt_100Hz|ORIG|2.0|300": {
+   "f_Hz": 28.141359501992333,
+   "zeta": 0.6152050340434446,
+   "re": -137.98005143324957,
+   "pll_share": 0.62,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.62,
+    "current-PI integrator": 0.124,
+    "feed-forward filter": 0.195,
+    "network current": 0.052
+   }
+  },
+  "filt_100Hz|R_ff|1.25|0": {
+   "f_Hz": 15.011068592256372,
+   "zeta": 0.28215959589313405,
+   "re": -27.739671218296625,
+   "pll_share": 0.751,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.751,
+    "current-PI integrator": 0.027,
+    "feed-forward filter": 0.097,
+    "network current": 0.125
+   }
+  },
+  "filt_100Hz|R_ff|1.25|300": {
+   "f_Hz": 15.605853586196769,
+   "zeta": 0.2718431215507086,
+   "re": -27.698515516677535,
+   "pll_share": 0.717,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.717,
+    "current-PI integrator": 0.033,
+    "feed-forward filter": 0.103,
+    "network current": 0.13
+   }
+  },
+  "filt_100Hz|R_ff|2.0|0": {
+   "f_Hz": 14.292214956909767,
+   "zeta": 0.42466495867617776,
+   "re": -42.12200643625295,
+   "pll_share": 0.868,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.868,
+    "feed-forward filter": 0.046,
+    "network current": 0.073
+   }
+  },
+  "filt_100Hz|R_ff|2.0|300": {
+   "f_Hz": 14.435681134167043,
+   "zeta": 0.424632512755143,
+   "re": -42.5408641943111,
+   "pll_share": 0.857,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.857,
+    "feed-forward filter": 0.048,
+    "network current": 0.074
+   }
+  },
+  "filt_200Hz|ORIG|1.25|0": {
+   "f_Hz": 35.36233353696484,
+   "zeta": 0.600835713165441,
+   "re": -167.0041648732125,
+   "pll_share": 0.533,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.533,
+    "current-PI integrator": 0.105,
+    "feed-forward filter": 0.232,
+    "network current": 0.13
+   }
+  },
+  "filt_200Hz|ORIG|1.25|300": {
+   "f_Hz": 33.55676443027057,
+   "zeta": 0.6005617088882547,
+   "re": -158.3640235127763,
+   "pll_share": 0.594,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.594,
+    "current-PI integrator": 0.103,
+    "feed-forward filter": 0.182,
+    "inner-delay Pade": 0.024,
+    "network current": 0.097
+   }
+  },
+  "filt_200Hz|ORIG|2.0|0": {
+   "f_Hz": 37.75198732849374,
+   "zeta": 0.5333657926334109,
+   "re": -149.56627390216863,
+   "pll_share": 0.599,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.599,
+    "current-PI integrator": 0.076,
+    "feed-forward filter": 0.177,
+    "network current": 0.149
+   }
+  },
+  "filt_200Hz|ORIG|2.0|300": {
+   "f_Hz": 35.09554992868005,
+   "zeta": 0.5629764097965461,
+   "re": -150.20813905085302,
+   "pll_share": 0.636,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.636,
+    "current-PI integrator": 0.082,
+    "feed-forward filter": 0.146,
+    "inner-delay Pade": 0.023,
+    "network current": 0.112
+   }
+  },
+  "filt_200Hz|R_ff|1.25|0": {
+   "f_Hz": 14.103648347957698,
+   "zeta": 0.29220258172591235,
+   "re": -27.07544472572304,
+   "pll_share": 0.81,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.81,
+    "feed-forward filter": 0.052,
+    "network current": 0.125
+   }
+  },
+  "filt_200Hz|R_ff|1.25|300": {
+   "f_Hz": 14.609916026507065,
+   "zeta": 0.2782674729780455,
+   "re": -26.594450665938595,
+   "pll_share": 0.777,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.777,
+    "feed-forward filter": 0.055,
+    "network current": 0.129
+   }
+  },
+  "filt_200Hz|R_ff|2.0|0": {
+   "f_Hz": 14.057946448372821,
+   "zeta": 0.4195712808821009,
+   "re": -40.82765703248361,
+   "pll_share": 0.894,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.894,
+    "feed-forward filter": 0.025,
+    "network current": 0.075
+   }
+  },
+  "filt_200Hz|R_ff|2.0|300": {
+   "f_Hz": 14.230075268558942,
+   "zeta": 0.41762280014527137,
+   "re": -41.09497682330384,
+   "pll_share": 0.881,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.881,
+    "feed-forward filter": 0.026,
+    "network current": 0.076
+   }
+  },
+  "filt_400Hz|ORIG|1.25|0": {
+   "f_Hz": 43.19153637383824,
+   "zeta": -0.11833734320368514,
+   "re": 32.34168918083814,
+   "pll_share": 0.533,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.533,
+    "current-PI integrator": 0.042,
+    "feed-forward filter": 0.104,
+    "network current": 0.321
+   }
+  },
+  "filt_400Hz|ORIG|1.25|300": {
+   "f_Hz": 41.30240976089341,
+   "zeta": 0.5830947554332719,
+   "re": -186.26114154086278,
+   "pll_share": 0.558,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.558,
+    "current-PI integrator": 0.079,
+    "feed-forward filter": 0.139,
+    "inner-delay Pade": 0.057,
+    "network current": 0.167
+   }
+  },
+  "filt_400Hz|ORIG|2.0|0": {
+   "f_Hz": 41.25133989685164,
+   "zeta": 0.3300871077841433,
+   "re": -90.63527994711839,
+   "pll_share": 0.692,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.692,
+    "current-PI integrator": 0.024,
+    "feed-forward filter": 0.076,
+    "network current": 0.208
+   }
+  },
+  "filt_400Hz|ORIG|2.0|300": {
+   "f_Hz": 43.6548620338804,
+   "zeta": 0.4479374175682039,
+   "re": -137.42342818508317,
+   "pll_share": 0.598,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.598,
+    "current-PI integrator": 0.057,
+    "feed-forward filter": 0.098,
+    "inner-delay Pade": 0.049,
+    "network current": 0.199
+   }
+  },
+  "filt_400Hz|R_ff|1.25|0": {
+   "f_Hz": 8.622552923394291,
+   "zeta": 0.33613074698824214,
+   "re": -19.335625290518024,
+   "pll_share": 0.86,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.86,
+    "feed-forward filter": 0.039,
+    "network current": 0.089
+   }
+  },
+  "filt_400Hz|R_ff|1.25|300": {
+   "f_Hz": 9.059374396385337,
+   "zeta": 0.32303233344867716,
+   "re": -19.429198212238603,
+   "pll_share": 0.806,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.806,
+    "current-PI integrator": 0.03,
+    "feed-forward filter": 0.041,
+    "inner-delay Pade": 0.03,
+    "network current": 0.093
+   }
+  },
+  "filt_400Hz|R_ff|2.0|0": {
+   "f_Hz": 8.974262795164746,
+   "zeta": 0.43383099554568616,
+   "re": -27.15046059768832,
+   "pll_share": 0.922,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.922,
+    "network current": 0.054
+   }
+  },
+  "filt_400Hz|R_ff|2.0|300": {
+   "f_Hz": 9.145909383533997,
+   "zeta": 0.4317759597084294,
+   "re": -27.508561828501076,
+   "pll_share": 0.897,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.897,
+    "network current": 0.056
+   }
+  },
+  "filt_800Hz|ORIG|1.25|0": {
+   "f_Hz": 40.88765035310845,
+   "zeta": -0.008911398146227592,
+   "re": 2.289470832951362,
+   "pll_share": 0.614,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.614,
+    "current-PI integrator": 0.028,
+    "feed-forward filter": 0.049,
+    "network current": 0.31
+   }
+  },
+  "filt_800Hz|ORIG|1.25|300": {
+   "f_Hz": 49.643241744251725,
+   "zeta": 0.5729959672658582,
+   "re": -218.0779592336107,
+   "pll_share": 0.511,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.511,
+    "current-PI integrator": 0.066,
+    "feed-forward filter": 0.097,
+    "inner-delay Pade": 0.098,
+    "network current": 0.228
+   }
+  },
+  "filt_800Hz|ORIG|2.0|0": {
+   "f_Hz": 39.411919407086735,
+   "zeta": 0.3021935228466421,
+   "re": -78.50319678931585,
+   "pll_share": 0.741,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.741,
+    "feed-forward filter": 0.032,
+    "network current": 0.209
+   }
+  },
+  "filt_800Hz|ORIG|2.0|300": {
+   "f_Hz": 44.62629013016061,
+   "zeta": 0.2890642985613836,
+   "re": -84.66670476561899,
+   "pll_share": 0.625,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.625,
+    "current-PI integrator": 0.042,
+    "feed-forward filter": 0.042,
+    "inner-delay Pade": 0.054,
+    "network current": 0.236
+   }
+  },
+  "filt_800Hz|R_ff|1.25|0": {
+   "f_Hz": 8.411993916586097,
+   "zeta": 0.3388116934922897,
+   "re": -19.03333443012812,
+   "pll_share": 0.886,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.886,
+    "network current": 0.09
+   }
+  },
+  "filt_800Hz|R_ff|1.25|300": {
+   "f_Hz": 8.816789054251473,
+   "zeta": 0.32473446138559325,
+   "re": -19.020283566642032,
+   "pll_share": 0.831,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.831,
+    "current-PI integrator": 0.024,
+    "feed-forward filter": 0.02,
+    "inner-delay Pade": 0.031,
+    "network current": 0.094
+   }
+  },
+  "filt_800Hz|R_ff|2.0|0": {
+   "f_Hz": 8.898946771271836,
+   "zeta": 0.4325538234094782,
+   "re": -26.8250673776543,
+   "pll_share": 0.933,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.933,
+    "network current": 0.055
+   }
+  },
+  "filt_800Hz|R_ff|2.0|300": {
+   "f_Hz": 9.072737489106443,
+   "zeta": 0.4295685905385048,
+   "re": -27.11730451795872,
+   "pll_share": 0.908,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.908,
+    "network current": 0.058
+   }
+  },
+  "off|ORIG|1.25|0": {
+   "f_Hz": 13.972899080937811,
+   "zeta": -0.5618279056127057,
+   "re": 59.625323785579546,
+   "pll_share": 0.486,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.486,
+    "current-PI integrator": 0.364,
+    "network current": 0.15
+   }
+  },
+  "off|ORIG|1.25|300": {
+   "f_Hz": 8.918498077201589,
+   "zeta": 0.8744642679967107,
+   "re": -101.0162859634423,
+   "pll_share": 0.451,
+   "dominant": "current-PI integrator",
+   "shares": {
+    "PLL": 0.451,
+    "current-PI integrator": 0.455,
+    "inner-delay Pade": 0.02,
+    "network current": 0.073
+   }
+  },
+  "off|ORIG|2.0|0": {
+   "f_Hz": 25.215704365053764,
+   "zeta": -0.15850815786570513,
+   "re": 25.434786002091034,
+   "pll_share": 0.565,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.565,
+    "current-PI integrator": 0.262,
+    "network current": 0.173
+   }
+  },
+  "off|ORIG|2.0|300": {
+   "f_Hz": 24.64595271206617,
+   "zeta": -0.1900586188388836,
+   "re": 29.97796008269522,
+   "pll_share": 0.525,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.525,
+    "current-PI integrator": 0.266,
+    "inner-delay Pade": 0.032,
+    "network current": 0.177
+   }
+  },
+  "off|R_ff|1.25|0": {
+   "f_Hz": 7.145539849989367,
+   "zeta": 0.5564130636369815,
+   "re": -30.06494573786075,
+   "pll_share": 0.789,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.789,
+    "current-PI integrator": 0.139,
+    "network current": 0.073
+   }
+  },
+  "off|R_ff|1.25|300": {
+   "f_Hz": 7.109272475937099,
+   "zeta": 0.5594414839160681,
+   "re": -30.1490306568422,
+   "pll_share": 0.79,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.79,
+    "current-PI integrator": 0.136,
+    "network current": 0.072
+   }
+  },
+  "off|R_ff|2.0|0": {
+   "f_Hz": 6.214623142122783,
+   "zeta": 0.6682224999418516,
+   "re": -35.072385714087105,
+   "pll_share": 0.909,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.909,
+    "current-PI integrator": 0.053,
+    "network current": 0.038
+   }
+  },
+  "off|R_ff|2.0|300": {
+   "f_Hz": 6.205395419491366,
+   "zeta": 0.6687341714588598,
+   "re": -35.0688032664073,
+   "pll_share": 0.909,
+   "dominant": "PLL",
+   "shares": {
+    "PLL": 0.909,
+    "current-PI integrator": 0.052,
+    "network current": 0.038
+   }
+  }
+ },
+ "R_ff_designs": {
+  "full_g1.0": {
+   "fc_cl": 100,
+   "fz_cl": 5,
+   "fn_pll": 8,
+   "z_pll": 0.5
+  },
+  "full_g0.75": {
+   "fc_cl": 150,
+   "fz_cl": 20,
+   "fn_pll": 8,
+   "z_pll": 0.707
+  },
+  "full_g0.5": {
+   "fc_cl": 300,
+   "fz_cl": 40,
+   "fn_pll": 10,
+   "z_pll": 0.707
+  },
+  "full_g0.25": {
+   "fc_cl": 300,
+   "fz_cl": 40,
+   "fn_pll": 8,
+   "z_pll": 0.707
+  },
+  "filt_50Hz": {
+   "fc_cl": 300,
+   "fz_cl": 5,
+   "fn_pll": 8,
+   "z_pll": 0.5
+  },
+  "filt_100Hz": {
+   "fc_cl": 300,
+   "fz_cl": 5,
+   "fn_pll": 15,
+   "z_pll": 0.5
+  },
+  "filt_200Hz": {
+   "fc_cl": 250,
+   "fz_cl": 5,
+   "fn_pll": 15,
+   "z_pll": 0.5
+  },
+  "filt_400Hz": {
+   "fc_cl": 100,
+   "fz_cl": 5,
+   "fn_pll": 10,
+   "z_pll": 0.5
+  },
+  "filt_800Hz": {
+   "fc_cl": 100,
+   "fz_cl": 5,
+   "fn_pll": 10,
+   "z_pll": 0.5
+  },
+  "off": {
+   "fc_cl": 300,
+   "fz_cl": 40,
+   "fn_pll": 8,
+   "z_pll": 0.707
+  }
+ },
+ "exact_Rff_consistent": {
+  "n": 300,
+  "consistent": 300
+ },
+ "wall_s": 1673.03649020195
+}

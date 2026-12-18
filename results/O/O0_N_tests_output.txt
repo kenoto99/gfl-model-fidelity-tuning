@@ -1,0 +1,29 @@
+PASS synthetic: mode above Nyquist excluded from zeta, real pole no zeta {'zeta': 0.09999999999999999, 'alpha': -6.283185307179586}
+PASS synthetic: unstable real pole -> zeta -1, alpha 5 {'zeta': -1.0, 'alpha': 5.0}
+PASS synthetic: stable 500 Hz mode zeta 0.05 IS counted {'zeta': 0.05000000000000001, 'alpha': -31.41592653589793}
+PASS D11 closed form vs numerical G[3] (10 cases) max err 1.74e-09
+PASS rho(D11) supremum on [1.1, 5] at an end point (A) grid max 0.4315 endpoints 0.4315
+PASS rho(D11) supremum on [1.1, 5] at an end point (B) grid max 0.5310 endpoints 0.5310
+PASS every returned root makes M(s) singular (sigma_min/sigma_max < 1e-8) max 4.0e-17 over 14 roots
+PASS argument-principle completeness (SCR 5.0, 500 us): no metric-changing miss newton 14 AP 14 missed 0
+PASS argument-principle completeness (SCR 1.25, 450 us): no metric-changing miss newton 18 AP 18 missed 0
+PASS ill-posed Phase-M EXP winner at SCR 5: rho > 1 and RHP roots exist rho 1.149 n_rhp 24
+PASS N2 'L' plant identical to CutM (Jacobian) 
+PASS N2 C: KCL/KVL/power balance at a random state {'KCL_capacitor_node': '2.9e-17', 'KVL_converter_loop': '1.4e-17', 'KVL_grid_loop': '0.0e+00', 'P_balance': '2.8e-16'}
+PASS N2 C: resonance formula with grid inductance = network eigenfrequency {'textbook': None, 'with_grid': 629.4005528797531, 'eigen': 629.400552879753}
+PASS N2 C: equilibrium residual < 1e-8 and |i1| = 1 pu reference current res 3.4e-13
+PASS N2 LCL: KCL/KVL/power balance at a random state {'KCL_capacitor_node': '2.9e-17', 'KVL_converter_loop': '6.9e-18', 'KVL_grid_loop': '6.9e-18', 'P_balance': '0.0e+00'}
+PASS N2 LCL: resonance formula with grid inductance = network eigenfrequency {'textbook': np.float64(1224.744871391589), 'with_grid': 747.7296145196055, 'eigen': 747.7296145196058}
+PASS N2 LCL: equilibrium residual < 1e-8 and |i1| = 1 pu reference current res 3.7e-13
+PASS sampled-data model vs exact roots (integer delay): worst damping within 0.05 exact 0.961 discrete 0.945
+PASS objective returns f = -5 with failed/ill-posed flag for an absurd design {'J': -1.0, 'J_mean': -1.0, 'alpha_all_max': inf, 'alpha_omega_max': nan, 'n_stable': 0, 'u_gain': None, 'violation': 27004513.026706588, 'rho_sup': 2700451.320914508, 'rho_stiff': 6283185.307137913, 'sigma_min_rd': -2700450.320914508, 'wellposed': False, 'f_worst_Hz': nan, 'pll_bw_meas_Hz': 3.5473154701736167, 'pll_peak': 1.5025283528835536, 'iq_rise_REF_ms': 0.5, 'iq_settle5_REF_ms': 29.25, 'iq_settle2_REF_ms': 29.25, 'id_bw_REF_Hz': 159.0652375619451, 'iq_rise_WEAK_ms': 0.25, 'iq_settle5_WEAK_ms': 29.25, 'iq_settle2_WEAK_ms': 29.25, 'id_bw_WEAK_Hz': 158.61982530624184}
+19/19 passed
+/home/claude/pkgO/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgO/src/N2_model.py:94: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=20000); r = np.linalg.norm(res(z))
+/home/claude/pkgO/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))

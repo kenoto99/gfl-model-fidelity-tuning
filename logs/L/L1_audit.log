@@ -1,0 +1,28 @@
+PASS A1 hold-out summary regenerated from raw rows (71 designs) :: mismatches: []
+PASS A2 statistical comparison regenerated from opt runs + hold-out (22 rows) :: mismatches: []
+PASS A3 TD settled counts in K4_Results_Comparison regenerated from S4_td_runs.csv :: mismatches: []; total rows 2325; outcome classes ['diverged', 'settled', 'wrong_equilibrium']
+PASS A4 K4.6 Pade-5 max error and AP consistency regenerated :: max err 5.17e-08, AP all consistent True, cases 156
+PASS A5 wrong_equilibrium rows = 30 (all class-R V5) :: 30 rows
+/home/claude/pkgL/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgL/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+A_g                R    s11 best 0.5820 J 0.5820 viol 0.000 fail 0 infeas 0 35s
+PASS B1 DE run A_g|R seed 11 reproduces best objective bit-for-bit :: stored 0.582017 rerun 0.582017
+PASS B2 training J / effort / class-P metrics of 4 winners reproduced by a fresh evaluate() :: mismatches []
+PASS B3 six random hold-out zetas reproduced :: mismatches []
+  chunk ['ALL_SSDCfree|P30A', 'ALL_SSDCfree|R'] seed 7: 1 not settled of 50
+PASS B4 nonlinear runs (seed 7) reproduce outcome and peak dP bit-for-bit :: mismatches []
+PASS B5 exact-delay Newton root vs Pade-5 (F|P30A, SCR 1.25, 450 us) :: pade5 0.76363602 exact 0.76363602 rhp 0
+PASS C1 config bounds == code BOUNDS; architectures == code ARCH :: ['ALL_SSDCfree', 'A_g', 'B_g+PLLfilter', 'C_g+Rv', 'D_g+pred', 'E_ALL+fixedSSDC', 'F_ALL+SSDC', 'G_ALL+schedSSDC']
+PASS C2 config training cases == code CASES (25) :: 
+PASS C3 class P30A absent from the declared config (post-declaration class, disclosed in K4.2) :: declared classes ['R', 'P30', 'P20', 'P45']
+PASS C4 scenario list: 25 scenarios, V10 and V5 present; noise seeds [7, 11, 23]; strict classes + wrong_equilibrium rule in code :: 
+PASS C5 comparator prefix collision fixed ('|' test) and Stage-2 K4_td_runs.csv untouched (size 24860) :: 
+PASS D1 equilibrium initialisation: no-event run drifts < 1e-10 pu over 0.6 s :: drift 3.33e-16
+PASS D2 30 % sag: limits flagged consistently (voltage limit fraction > 0 implies peak_vconv <= 1.25+1e-9; current ref limit never exceeds 1.1) :: frac_vlim 0.0000 peak_vconv 1.0602 frac_ilim 0.0000 peak_i 1.100
+PASS D3 power computed from the true PCC voltage and current; back-calculation on the voltage limit; reactive-priority current limit :: 
+PASS D4 loss-of-synchronism test relative to the moving grid phase :: 
+PASS 19 FAIL 0 wall 130.46467113494873

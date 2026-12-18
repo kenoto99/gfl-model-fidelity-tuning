@@ -1,0 +1,123 @@
+[
+{
+"K": 0.25,
+"phi": -70.0,
+"original_fd_raw_tf2ss": 4.597762017092288,
+"fd_time_scaled": 4.513718856200181,
+"analytic_assembly": 4.5137188520488145
+},
+{
+"K": 1.0,
+"phi": 0.0,
+"original_fd_raw_tf2ss": 12.91925057771869,
+"fd_time_scaled": 4.451668298684846,
+"analytic_assembly": 4.4516582903109505
+},
+{
+"K": 4.0,
+"phi": -40.0,
+"original_fd_raw_tf2ss": 9.203781736015857,
+"fd_time_scaled": 1.8261933063915252,
+"analytic_assembly": 1.8261866198474117
+},
+{
+"K": 2.0,
+"phi": 20.0,
+"original_fd_raw_tf2ss": 46.08081721629438,
+"fd_time_scaled": 5.33893455346092,
+"analytic_assembly": 5.338441977820803
+}
+]
+{
+ "lead_lag_centre_Hz": 4.989434888313607,
+ "open_loop_critical": [
+  4.650115920548103,
+  31.349543981381274
+ ],
+ "uncertainty_set": {
+  "pll_Hz": [
+   10.0,
+   11.0,
+   12.0,
+   14.0,
+   16.0
+  ],
+  "E": [
+   1.0,
+   1.02,
+   1.05
+  ],
+  "SCR": [
+   1.1,
+   1.25,
+   1.5
+  ]
+ },
+ "open_loop_unstable_cases": 9,
+ "open_loop_cases": 45,
+ "coarse_best": {
+  "K": 6.0,
+  "phi": -50.0,
+  "zmin": -0.04236123837452382,
+  "all_stable": false,
+  "worst": "(10.0, 1.0, 1.1)"
+ },
+ "refined_best": {
+  "K": 6.25,
+  "phi": -52.0,
+  "zmin": -0.038123525514191674,
+  "all_stable": false,
+  "worst": "(10.0, 1.0, 1.1)"
+ },
+ "n_coarse": 325,
+ "n_coarse_all_stable": 0,
+ "nonlinear_step_tests": {
+  "P0=0.99": {
+   "no_ssdc": {
+    "status": 1,
+    "end_s": 3.02,
+    "lost_sync": true
+   },
+   "ssdc": {
+    "status": 0,
+    "end_s": 4.999,
+    "lost_sync": false
+   }
+  },
+  "P0=0.97": {
+   "no_ssdc": {
+    "status": 1,
+    "end_s": 2.813,
+    "lost_sync": true
+   },
+   "ssdc": {
+    "status": 1,
+    "end_s": 3.86,
+    "lost_sync": true
+   }
+  },
+  "P0=0.9": {
+   "no_ssdc": {
+    "status": 1,
+    "end_s": 2.602,
+    "lost_sync": true
+   },
+   "ssdc": {
+    "status": 1,
+    "end_s": 2.644,
+    "lost_sync": true
+   }
+  }
+ }
+}
+{
+ "n": 216,
+ "n_stable": 8,
+ "best": {
+  "centre_Hz": 8.0,
+  "K": 16,
+  "phi": -60.0,
+  "max_re": -1.9759740670447936,
+  "zeta_min": 0.1216860951438638
+ }
+}

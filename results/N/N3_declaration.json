@@ -1,0 +1,89 @@
+{
+ "declared": "2026-10-12 14:20",
+ "cases": {
+  "L1": {
+   "filt": [
+    "L"
+   ],
+   "scr": 1.25,
+   "event": [
+    "phase",
+    2.0
+   ]
+  },
+  "L2": {
+   "filt": [
+    "L"
+   ],
+   "scr": 3.0,
+   "event": [
+    "phase",
+    2.0
+   ]
+  },
+  "L3": {
+   "filt": [
+    "L"
+   ],
+   "scr": 3.0,
+   "event": [
+    "scr",
+    1.25
+   ]
+  },
+  "L4": {
+   "filt": [
+    "L"
+   ],
+   "scr": 1.25,
+   "event": [
+    "sag",
+    0.3,
+    0.15
+   ]
+  },
+  "C1": {
+   "filt": [
+    "C",
+    0.05
+   ],
+   "scr": 3.0,
+   "event": [
+    "phase",
+    2.0
+   ]
+  },
+  "X1": {
+   "filt": [
+    "LCL",
+    0.1,
+    0.05,
+    0.05,
+    0.3
+   ],
+   "scr": 3.0,
+   "event": [
+    "phase",
+    2.0
+   ]
+  }
+ },
+ "tolerances": {
+  "P": 0.02,
+  "Q": 0.02,
+  "V": 0.02,
+  "I": 0.03,
+  "f_rel": 0.15,
+  "zeta": 0.1,
+  "dP": 0.1
+ },
+ "Ts": 0.0002,
+ "dt": "Ts/100",
+ "t_event": 1.0,
+ "T": 2.0,
+ "designs": [
+  "N1_A_SF_ALL_DE",
+  "N1_B_SSDC_F_DE"
+ ],
+ "mode_rule": "(declared after the pilot on the Phase-M reference designs, before any N1-winner EMT run): every phase-jump case is run twice,\n(i) switching (equilibrium, peaks, limits, classification from the one-cycle fundamental P1: |P1 oscillation| in the last 0.3 s <= 0.02 pu\nand no voltage-limit activity > 20 %) and (ii) a ripple-free twin with the period-averaged converter voltage (switching=False; everything\nelse identical).  The linear prediction of the same experiment is the Pade-9 closed-loop response of the exact linearised model to the\n2-degree grid-phase step (K4_model.lin_step, inputs 'theta' -> outputs 'dw', 'P').  Both responses (EMT twin at 1 kHz, linear at 1 kHz)\nare processed identically: NRMSE and peak error of d(omega_PLL) and dP over t_e ... t_e + 0.5 s, and the matrix-pencil dominant component\n(order 8, window t_e + 0.03 ... t_e + 0.8 s) of d(omega_PLL) of EACH response; pass if the two dominant components agree within 15 % in\nfrequency and 0.10 in damping.  The 5 kHz dq-command record of the twin is fitted (order 12, t_e ... t_e + 40 ms) to look for the linear\nleast-damped mode (within 15 % of its frequency; damping reported, no pass/fail because near-Nyquist components are not resolvable in 40 ms).\nOver-damped responses (pilot finding: the Phase-M designs have no oscillatory component in the 2-degree response, dominant amplitudes\n1e-5 .. 1e-10): the mode comparison applies only when the linear response has a resolvable oscillatory component (amplitude >= 5 % of the\nresponse peak); otherwise it is N/A and the WAVEFORM criterion decides: NRMSE of d(omega_PLL) <= 0.25 over t_e .. t_e + 0.5 s and the peak\nof d(omega_PLL) within 10 %.\n    python3 -I src/N3_run.py designs.json [pilot]   -> results/N/N3_EMT_cases.csv, N3_EMT_sensitivity.csv, N3_EMT_timeseries.npz"
+}

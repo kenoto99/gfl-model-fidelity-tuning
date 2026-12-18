@@ -1,0 +1,37 @@
+{
+ "rule": "POST-HOC design rule added after the coarse grid showed that no constant (K, phi) is robustly feasible:\ntheta_A2 = argmax m_nom (nominal plants, Td = 1 ms) subject to robust STABILITY over the full design set (all closed loops max Re <= -1)\nand peak effort <= 0.05 pu.  Same coarse grid and the same local refinement budget as rule A.",
+ "coarse": {
+  "K": 1.2,
+  "phi_deg": -17.5,
+  "m_nom": 0.020282038655586643
+ },
+ "refined": {
+  "K": 1.22,
+  "phi_deg": -18.5,
+  "m_nom": 0.020391862728590615,
+  "m_U": -0.5360564981385021,
+  "zlow_U": 0.013943501861497922,
+  "zall_U": 0.00296017205045445,
+  "maxre_U": -1.7200545726173573,
+  "worst_case_U": "((1.25, 1.15, 20.0, 0.75), 0.002)",
+  "metrics": {
+   "K": 1.22,
+   "phi_deg": -18.5,
+   "worst_peak_dP": 0.07130064023461116,
+   "mean_IAE": 0.00413118840240681,
+   "worst_settle_abs": 0.014999999999999986,
+   "peak_effort": 0.024294779636442627,
+   "worst_rms_effort": 0.0021238919579562965,
+   "min_delay_margin_ms": 3.0928515625000004,
+   "peak_dP_SCR1.25": 0.07130064023461116,
+   "peak_dP_SCR1.4": 0.06066287296844973,
+   "peak_dP_SCR1.6": 0.05268203673580875,
+   "peak_dP_SCR2.0": 0.044774474420007315,
+   "peak_dP_SCR3.0": 0.03786082731953305,
+   "settle_SCR1.25": 0.014999999999999986,
+   "settle_SCR1.4": 0.014000000000000012,
+   "settle_SCR1.6": 0.013399999999999995,
+   "settle_SCR2.0": 0.012800000000000006,
+   "settle_SCR3.0": 0.011800000000000005,
+   "delay_margin_ms_SCR1.25": 3.0928515625000004,
+   "delay_margin_ms_SCR1.

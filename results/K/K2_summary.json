@@ -1,0 +1,415 @@
+{
+ "exact_boundary_table": {
+  "none": {
+   "0": 1.1899315537176591,
+   "50": 1.2228727218758917,
+   "100": 1.258135934491767,
+   "150": 1.2958432769280612,
+   "200": 1.3361718207598157,
+   "250": 1.3793111054376788,
+   "300": 1.4255996501906945,
+   "350": 1.4752807931076912,
+   "400": 1.528865275945348,
+   "450": 1.5869945478939766
+  },
+  "PhaseB_fixed_original": {
+   "0": 1.05,
+   "50": 1.05,
+   "100": 1.05,
+   "150": 1.220095929671193,
+   "200": 1.4429111185756043,
+   "250": 1.6637145544246834,
+   "300": 1.8894528928938081,
+   "350": 2.1250793605393308,
+   "400": 2.375229101296789,
+   "450": 2.6446528965950864
+  },
+  "F_robust_fixed": {
+   "0": 1.05,
+   "50": 1.05,
+   "100": 1.064313318823908,
+   "150": 1.2876523959843242,
+   "200": 1.5020664439587712,
+   "250": 1.7169373704798199,
+   "300": 1.9374783163384066,
+   "350": 2.1676290048099105,
+   "400": 2.411199768034882,
+   "450": 2.6721821862327815
+  },
+  "J2A_robust_fixed": {
+   "0": 1.05,
+   "50": 1.05,
+   "100": 1.05,
+   "150": 1.05,
+   "200": 1.05,
+   "250": 1.05,
+   "300": 1.05,
+   "350": 1.5310222816997805,
+   "400": 1.7837411765051332,
+   "450": 2.0364780284665693
+  },
+  "J2A2_fixed_POSTHOC": {
+   "0": 1.05,
+   "50": 1.05,
+   "100": 1.05,
+   "150": 1.0741809082439489,
+   "200": 1.2957416177431231,
+   "250": 1.5059719570341739,
+   "300": 1.7176975528548224,
+   "350": 1.936899112483042,
+   "400": 2.1680701934041475,
+   "450": 2.41545419592157
+  },
+  "J2B_schedule": {
+   "0": 1.05,
+   "50": 1.05,
+   "100": 1.05,
+   "150": 1.05,
+   "200": 1.05,
+   "250": 1.2153897779242009,
+   "300": 1.4477537117243415,
+   "350": 1.8123655471932525,
+   "400": 2.39733149362792,
+   "450": 2.922015270998964
+  },
+  "Classical_adaptive_offline_table": {
+   "0": 1.05,
+   "50": 1.05,
+   "100": 1.109387155765497,
+   "150": 1.9329723417727689,
+   "200": null,
+   "250": null,
+   "300": null,
+   "350": null,
+   "400": null,
+   "450": null
+  },
+  "J4_Rstab_M4_POSTHOC": {
+   "0": 1.05,
+   "50": 1.05,
+   "100": 1.05,
+   "150": 1.0508488053549006,
+   "200": 1.073584138621181,
+   "250": 1.098098676688466,
+   "300": 1.1244969693002822,
+   "350": 1.1529264787331575,
+   "400": 1.1835347527646998,
+   "450": 1.2165907647978562
+  }
+ },
+ "boundary_notes": {
+  "Classical_adaptive_offline_table|0": "stable over whole grid (boundary below grid)",
+  "Classical_adaptive_offline_table|50": "stable over whole grid (boundary below grid)",
+  "Classical_adaptive_offline_table|200": "unstable at SCR 3.0",
+  "Classical_adaptive_offline_table|250": "unstable at SCR 3.0",
+  "Classical_adaptive_offline_table|300": "unstable at SCR 3.0",
+  "Classical_adaptive_offline_table|350": "unstable at SCR 3.0",
+  "Classical_adaptive_offline_table|400": "unstable at SCR 3.0",
+  "Classical_adaptive_offline_table|450": "unstable at SCR 3.0",
+  "F_robust_fixed|0": "stable over whole grid (boundary below grid)",
+  "F_robust_fixed|50": "stable over whole grid (boundary below grid)",
+  "J2A2_fixed_POSTHOC|0": "stable over whole grid (boundary below grid)",
+  "J2A2_fixed_POSTHOC|50": "stable over whole grid (boundary below grid)",
+  "J2A2_fixed_POSTHOC|100": "stable over whole grid (boundary below grid)",
+  "J2A_robust_fixed|0": "stable over whole grid (boundary below grid)",
+  "J2A_robust_fixed|50": "stable over whole grid (boundary below grid)",
+  "J2A_robust_fixed|100": "stable over whole grid (boundary below grid)",
+  "J2A_robust_fixed|150": "stable over whole grid (boundary below grid)",
+  "J2A_robust_fixed|200": "stable over whole grid (boundary below grid)",
+  "J2A_robust_fixed|250": "stable over whole grid (boundary below grid)",
+  "J2A_robust_fixed|300": "stable over whole grid (boundary below grid)",
+  "J2A_robust_fixed|350": "non-monotone (stable island below boundary)",
+  "J2A_robust_fixed|400": "non-monotone (stable island below boundary)",
+  "J2A_robust_fixed|450": "non-monotone (stable island below boundary)",
+  "J2B_schedule|0": "stable over whole grid (boundary below grid)",
+  "J2B_schedule|50": "stable over whole grid (boundary below grid)",
+  "J2B_schedule|100": "stable over whole grid (boundary below grid)",
+  "J2B_schedule|150": "stable over whole grid (boundary below grid)",
+  "J2B_schedule|200": "stable over whole grid (boundary below grid)",
+  "J4_Rstab_M4_POSTHOC|0": "stable over whole grid (boundary below grid)",
+  "J4_Rstab_M4_POSTHOC|50": "stable over whole grid (boundary below grid)",
+  "J4_Rstab_M4_POSTHOC|100": "stable over whole grid (boundary below grid)",
+  "PhaseB_fixed_original|0": "stable over whole grid (boundary below grid)",
+  "PhaseB_fixed_original|50": "stable over whole grid (boundary below grid)",
+  "PhaseB_fixed_original|100": "stable over whole grid (boundary below grid)"
+ },
+ "pade_convergence_vs_exact": {
+  "3": {
+   "max_abs_dmaxre": 0.000398831772685071,
+   "flips": 0,
+   "inband_unmatched": 0,
+   "n": 3200
+  },
+  "5": {
+   "max_abs_dmaxre": 4.477278991998901e-09,
+   "flips": 0,
+   "inband_unmatched": 0,
+   "n": 3200
+  },
+  "7": {
+   "max_abs_dmaxre": 3.354472255523433e-11,
+   "flips": 0,
+   "inband_unmatched": 0,
+   "n": 3200
+  },
+  "9": {
+   "max_abs_dmaxre": 1.4848211549178814e-10,
+   "flips": 0,
+   "inband_unmatched": 0,
+   "n": 3200
+  }
+ },
+ "argument_principle": {
+  "n": 480,
+  "max_residual": 2.2617277734851675e-15,
+  "mismatch_vs_exact_found": 0
+ },
+ "boundary_ap_checks": {
+  "n": 49,
+  "consistent": 49
+ },
+ "timedomain_boundary_checks": {
+  "n": 18,
+  "agree": 18
+ },
+ "pll_mode_no_ssdc": {
+  "1.25|0": [
+   37.84540030023666,
+   0.0420281050874465,
+   {
+    "PLL": 0.664,
+    "current-PI integrator": 0.037,
+    "network current": 0.299
+   }
+  ],
+  "1.25|100": [
+   38.78352440061371,
+   -0.005879986132917393,
+   {
+    "PLL": 0.63,
+    "current-PI integrator": 0.034,
+    "inner-delay Pade": 0.026,
+    "network current": 0.31
+   }
+  ],
+  "1.25|150": [
+   39.16448025883902,
+   -0.033681337329073385,
+   {
+    "PLL": 0.61,
+    "current-PI integrator": 0.035,
+    "inner-delay Pade": 0.04,
+    "network current": 0.315
+   }
+  ],
+  "1.25|200": [
+   39.4315078808485,
+   -0.06409060171507268,
+   {
+    "PLL": 0.587,
+    "current-PI integrator": 0.04,
+    "inner-delay Pade": 0.055,
+    "network current": 0.318
+   }
+  ],
+  "1.25|300": [
+   39.44670863266579,
+   -0.1305508161093355,
+   {
+    "PLL": 0.539,
+    "current-PI integrator": 0.051,
+    "inner-delay Pade": 0.087,
+    "network current": 0.323
+   }
+  ],
+  "1.25|450": [
+   38.042166156123436,
+   -0.22849171948470284,
+   {
+    "PLL": 0.473,
+    "current-PI integrator": 0.069,
+    "inner-delay Pade": 0.134,
+    "network current": 0.324
+   }
+  ],
+  "1.6|0": [
+   38.855727682064206,
+   0.19810301487500975,
+   {
+    "PLL": 0.719,
+    "current-PI integrator": 0.031,
+    "network current": 0.249
+   }
+  ],
+  "1.6|100": [
+   40.09165734745893,
+   0.174573068525468,
+   {
+    "PLL": 0.693,
+    "current-PI integrator": 0.029,
+    "network current": 0.26
+   }
+  ],
+  "1.6|150": [
+   40.79697808288495,
+   0.16087921747265407,
+   {
+    "PLL": 0.675,
+    "current-PI integrator": 0.031,
+    "inner-delay Pade": 0.029,
+    "network current": 0.265
+   }
+  ],
+  "1.6|200": [
+   41.57067173491995,
+   0.14531804983021,
+   {
+    "PLL": 0.654,
+    "current-PI integrator": 0.035,
+    "inner-delay Pade": 0.041,
+    "network current": 0.27
+   }
+  ],
+  "1.6|300": [
+   43.32757193030006,
+   0.10554461806938245,
+   {
+    "PLL": 0.606,
+    "current-PI integrator": 0.045,
+    "inner-delay Pade": 0.069,
+    "network current": 0.281
+   }
+  ],
+  "1.6|450": [
+   45.74575131121217,
+   0.008612909496863577,
+   {
+    "PLL": 0.515,
+    "current-PI integrator": 0.062,
+    "inner-delay Pade": 0.124,
+    "network current": 0.299
+   }
+  ],
+  "2.0|0": [
+   38.10224054214719,
+   0.28754633580424227,
+   {
+    "PLL": 0.764,
+    "current-PI integrator": 0.026,
+    "network current": 0.21
+   }
+  ],
+  "2.0|100": [
+   39.02136837095663,
+   0.2773965870145404,
+   {
+    "PLL": 0.745,
+    "current-PI integrator": 0.024,
+    "network current": 0.218
+   }
+  ],
+  "2.0|150": [
+   39.54417216671682,
+   0.2721642310864358,
+   {
+    "PLL": 0.732,
+    "current-PI integrator": 0.027,
+    "inner-delay Pade": 0.02,
+    "network current": 0.221
+   }
+  ],
+  "2.0|200": [
+   40.12090763523369,
+   0.26680216543745616,
+   {
+    "PLL": 0.718,
+    "current-PI integrator": 0.03,
+    "inner-delay Pade": 0.028,
+    "network current": 0.225
+   }
+  ],
+  "2.0|300": [
+   41.492974448037046,
+   0.2555620260737476,
+   {
+    "PLL": 0.685,
+    "current-PI integrator": 0.036,
+    "inner-delay Pade": 0.046,
+    "network current": 0.232
+   }
+  ],
+  "2.0|450": [
+   44.56363605544559,
+   0.23612145304144197,
+   {
+    "PLL": 0.621,
+    "current-PI integrator": 0.048,
+    "inner-delay Pade": 0.082,
+    "network current": 0.248
+   }
+  ],
+  "3.0|0": [
+   35.93415919954479,
+   0.381662968297038,
+   {
+    "PLL": 0.832,
+    "network current": 0.15
+   }
+  ],
+  "3.0|100": [
+   36.32639088169131,
+   0.3799935230755782,
+   {
+    "PLL": 0.822,
+    "network current": 0.153
+   }
+  ],
+  "3.0|150": [
+   36.53188744531587,
+   0.37942983551868503,
+   {
+    "PLL": 0.815,
+    "network current": 0.154
+   }
+  ],
+  "3.0|200": [
+   36.743585508388506,
+   0.3790842992090309,
+   {
+    "PLL": 0.809,
+    "current-PI integrator": 0.021,
+    "network current": 0.156
+   }
+  ],
+  "3.0|300": [
+   37.18449624157982,
+   0.37919112191099796,
+   {
+    "PLL": 0.795,
+    "current-PI integrator": 0.025,
+    "inner-delay Pade": 0.021,
+    "network current": 0.159
+   }
+  ],
+  "3.0|450": [
+   37.87757969796659,
+   0.3820625740992316,
+   {
+    "PLL": 0.775,
+    "current-PI integrator": 0.029,
+    "inner-delay Pade": 0.034,
+    "network current": 0.162
+   }
+  ]
+ },
+ "unstable_case_dominant_class": {
+  "none|PLL": 68,
+  "PhaseB_fixed_original|network current": 123,
+  "F_robust_fixed|network current": 132,
+  "J2A_robust_fixed|network current": 42,
+  "J2A2_fixed_POSTHOC|network current": 99,
+  "J2B_schedule|network current": 93,
+  "Classical_adaptive_offline_table|network current": 260,
+  "J4_Rstab_M4_POSTHOC|PLL": 15
+ }
+}

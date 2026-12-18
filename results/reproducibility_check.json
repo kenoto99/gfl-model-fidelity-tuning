@@ -1,0 +1,265 @@
+{
+ "other_run": "/home/claude/prev_session_results/",
+ "tolerance": {
+  "rtol": 1e-09,
+  "atol": 1e-12
+ },
+ "files": {
+  "phaseA.json": {
+   "n_compared": 296,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseA_linearity_scaling.json": {
+   "n_compared": 5,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseA_scan.csv": {
+   "n_compared": 711,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseB.json": {
+   "n_compared": 246,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseB_channels.json": {
+   "n_compared": 198,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseC.json": {
+   "n_compared": 1084,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseC_konly.json": {
+   "n_compared": 51,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseC_td.json": {
+   "n_compared": 60,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseD_config.json": {
+   "n_compared": 34,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 1,
+   "match": true,
+   "expected_documented_differences": [
+    [
+     "/deviations_and_post_hoc_changes[2]",
+     "An earlier development launch was interr",
+     "221 already-computed COBYLA sampler rows",
+     "change-log text updated for the clean run"
+    ],
+    [
+     "/deviations_and_post_hoc_changes[3]",
+     "Local-minimum counter of the cost landsc",
+     "The binomial shot ladder was extended fr",
+     "change-log text updated for the clean run"
+    ],
+    [
+     "/deviations_and_post_hoc_changes[4]",
+     "The binomial shot ladder was extended fr",
+     "The direct-estimator diagnostic and the ",
+     "change-log text updated for the clean run"
+    ]
+   ]
+  },
+  "phaseD_convergence_traces.json": {
+   "n_compared": 26666,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseD_diagnostic_direct_estimator.csv": {
+   "n_compared": 11880,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseD_optimizer_sensitivity.csv": {
+   "n_compared": 23760,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseD_seed_runs.csv": {
+   "n_compared": 123750,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseD_seed_statistics.csv": {
+   "n_compared": 6528,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseD_setup.json": {
+   "n_compared": 986,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": [
+    [
+     "/cost_landscape_and_circuit_vs_numpy[7]/n_local_minima_on_period",
+     "1",
+     "2",
+     "local-minimum counter fixed (periodic end point was double counted)"
+    ]
+   ]
+  },
+  "phaseD_solver_accuracy.csv": {
+   "n_compared": 11220,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseD_systems.csv": {
+   "n_compared": 513,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseE_controller_comparison.csv": {
+   "n_compared": 1040,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseE_main.json": {
+   "n_compared": 121,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseE_sequences_case2_case3.json": {
+   "n_compared": 1507,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseE_solver_error_propagation.csv": {
+   "n_compared": 36960,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseF_modal_analysis.csv": {
+   "n_compared": 6468,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseF_modal_summary.json": {
+   "n_compared": 147,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseF_time_domain_metrics.csv": {
+   "n_compared": 421,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseF_timedomain_reproduction_check.json": {
+   "n_compared": 53,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  }
+ },
+ "n_files_compared": 25,
+ "n_values_compared": 254705,
+ "max_rel_diff": 0.0,
+ "all_match": true,
+ "wall_time_note": "see logs/run_all.out for stage wall times"
+}

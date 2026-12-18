@@ -1,0 +1,72 @@
+/home/claude/pkgN/src/N2_model.py:94: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=20000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/N2_model.py:94: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=20000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/N2_model.py:94: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=20000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/N2_model.py:94: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=20000); r = np.linalg.norm(res(z))
+[17:52:40] PhaseM_BASE_SF_ALL     C01          hold min zeta  -1.000 stable   0/192 wellposed   6 boundary300 nan 4s
+[17:52:43] PhaseM_BASE_SF_ALL     C02          hold min zeta  -1.000 stable   0/192 wellposed   6 boundary300 nan 3s
+[17:52:45] PhaseM_BASE_SF_ALL     C05          hold min zeta  -1.000 stable   0/192 wellposed   6 boundary300 nan 2s
+[17:52:46] PhaseM_BASE_SF_ALL     L            hold min zeta   0.118 stable 192/192 wellposed 192 boundary300 1.0 9s
+[17:52:48] PhaseM_BASE_SF_ALL     LCL_p0       hold min zeta  -1.000 stable   0/192 wellposed   6 boundary300 nan 3s
+[17:52:49] PhaseM_BASE_SF_ALL     LCL_p        hold min zeta  -1.000 stable   0/192 wellposed   6 boundary300 nan 3s
+[17:52:51] PhaseM_BASE_SF_ALL     LCL_p_Bc-30  hold min zeta  -1.000 stable   0/192 wellposed   6 boundary300 nan 3s
+[17:52:51] PhaseM_BASE_SF_ALL     LCL_p_Bc+30  hold min zeta  -1.000 stable   0/192 wellposed   6 boundary300 nan 3s
+[17:52:53] PhaseM_BASE_SF_ALL     LCL_p_X2-30  hold min zeta  -1.000 stable   0/192 wellposed   6 boundary300 nan 2s
+[17:52:54] PhaseM_BASE_SF_ALL     LCL_p_X2+30  hold min zeta  -1.000 stable   0/192 wellposed   6 boundary300 nan 3s
+[17:53:01] PhaseM_BASE_SSDC_F     L            hold min zeta   0.096 stable 192/192 wellposed 192 boundary300 1.0 8s
+[17:53:04] PhaseM_BASE_SSDC_F     C01          hold min zeta  -1.000 stable   9/192 wellposed 162 boundary300 nan 10s
+[17:53:10] PhaseM_BASE_SSDC_F     C02          hold min zeta  -1.000 stable   9/192 wellposed 162 boundary300 nan 10s
+[17:53:13] PhaseM_BASE_SSDC_F     C05          hold min zeta  -1.000 stable  24/192 wellposed 162 boundary300 nan 10s
+[17:53:20] PhaseM_BASE_SSDC_F     LCL_p0       hold min zeta  -1.000 stable  18/192 wellposed 162 boundary300 nan 10s
+[17:53:23] PhaseM_BASE_SSDC_F     LCL_p        hold min zeta  -1.000 stable  24/192 wellposed 162 boundary300 nan 10s
+[17:53:31] PhaseM_BASE_SSDC_F     LCL_p_Bc-30  hold min zeta  -1.000 stable  18/192 wellposed 162 boundary300 nan 11s
+[17:53:34] PhaseM_BASE_SSDC_F     LCL_p_Bc+30  hold min zeta  -1.000 stable  24/192 wellposed 162 boundary300 nan 11s
+[17:53:41] PhaseM_BASE_SSDC_F     LCL_p_X2-30  hold min zeta  -1.000 stable  24/192 wellposed 162 boundary300 nan 10s
+[17:53:44] PhaseM_BASE_SSDC_F     LCL_p_X2+30  hold min zeta  -1.000 stable  24/192 wellposed 162 boundary300 nan 10s
+[17:53:46] PhaseM_M2c_SF_ALL      C01          hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 2s
+[17:53:48] PhaseM_M2c_SF_ALL      C02          hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 2s
+[17:53:50] PhaseM_M2c_SF_ALL      L            hold min zeta   0.120 stable 192/192 wellposed 192 boundary300 1.0 8s
+[17:53:50] PhaseM_M2c_SF_ALL      C05          hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 2s
+[17:53:52] PhaseM_M2c_SF_ALL      LCL_p0       hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 3s
+[17:53:53] PhaseM_M2c_SF_ALL      LCL_p        hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 2s
+[17:53:55] PhaseM_M2c_SF_ALL      LCL_p_Bc-30  hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 2s
+[17:53:55] PhaseM_M2c_SF_ALL      LCL_p_Bc+30  hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 2s
+[17:53:58] PhaseM_M2c_SF_ALL      LCL_p_X2-30  hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 3s
+[17:53:58] PhaseM_M2c_SF_ALL      LCL_p_X2+30  hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 3s
+[17:54:00] PhaseM_M2c_SSDC_F      C01          hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 2s
+[17:54:02] PhaseM_M2c_SSDC_F      C02          hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 2s
+[17:54:04] PhaseM_M2c_SSDC_F      C05          hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 2s
+[17:54:06] PhaseM_M2c_SSDC_F      L            hold min zeta   0.126 stable 192/192 wellposed 192 boundary300 1.0 8s
+[17:54:07] PhaseM_M2c_SSDC_F      LCL_p0       hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 3s
+[17:54:09] PhaseM_M2c_SSDC_F      LCL_p        hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 3s
+[17:54:10] PhaseM_M2c_SSDC_F      LCL_p_Bc-30  hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 3s
+[17:54:11] PhaseM_M2c_SSDC_F      LCL_p_Bc+30  hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 3s
+[17:54:12] PhaseM_M2c_SSDC_F      LCL_p_X2-30  hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 2s
+[17:54:14] PhaseM_M2c_SSDC_F      LCL_p_X2+30  hold min zeta  -1.000 stable   0/192 wellposed   0 boundary300 nan 3s
+[17:54:21] N1_A_SF_ALL_DE         L            hold min zeta   0.133 stable 192/192 wellposed 192 boundary300 1.0 8s
+[17:54:24] N1_A_SF_ALL_DE         C01          hold min zeta  -1.000 stable   9/192 wellposed 162 boundary300 nan 10s
+[17:54:31] N1_A_SF_ALL_DE         C02          hold min zeta  -1.000 stable   9/192 wellposed 162 boundary300 nan 10s
+[17:54:34] N1_A_SF_ALL_DE         LCL_p0       hold min zeta  -1.000 stable   0/192 wellposed  30 boundary300 nan 3s
+[17:54:34] N1_A_SF_ALL_DE         C05          hold min zeta  -1.000 stable  18/192 wellposed 162 boundary300 nan 10s
+[17:54:37] N1_A_SF_ALL_DE         LCL_p        hold min zeta  -1.000 stable   0/192 wellposed  30 boundary300 nan 3s
+[17:54:37] N1_A_SF_ALL_DE         LCL_p_Bc-30  hold min zeta  -1.000 stable   0/192 wellposed  30 boundary300 nan 3s
+[17:54:41] N1_A_SF_ALL_DE         LCL_p_Bc+30  hold min zeta  -1.000 stable   3/192 wellposed  30 boundary300 nan 3s
+[17:54:41] N1_A_SF_ALL_DE         LCL_p_X2-30  hold min zeta  -1.000 stable   0/192 wellposed  30 boundary300 nan 3s
+[17:54:44] N1_A_SF_ALL_DE         LCL_p_X2+30  hold min zeta  -1.000 stable   0/192 wellposed  30 boundary300 nan 3s
+[17:54:49] N1_B_SSDC_F_DE         L            hold min zeta   0.132 stable 192/192 wellposed 192 boundary300 1.0 8s
+[17:54:54] N1_B_SSDC_F_DE         C01          hold min zeta  -1.000 stable   9/192 wellposed 162 boundary300 nan 10s
+[17:55:00] N1_B_SSDC_F_DE         C02          hold min zeta  -1.000 stable   9/192 wellposed 162 boundary300 nan 11s
+[17:55:03] N1_B_SSDC_F_DE         LCL_p0       hold min zeta  -1.000 stable   0/192 wellposed  30 boundary300 nan 3s
+[17:55:05] N1_B_SSDC_F_DE         C05          hold min zeta  -1.000 stable  18/192 wellposed 162 boundary300 nan 11s
+[17:55:07] N1_B_SSDC_F_DE         LCL_p        hold min zeta  -1.000 stable   0/192 wellposed  30 boundary300 nan 4s
+[17:55:08] N1_B_SSDC_F_DE         LCL_p_Bc-30  hold min zeta  -1.000 stable   0/192 wellposed  30 boundary300 nan 4s
+[17:55:10] N1_B_SSDC_F_DE         LCL_p_Bc+30  hold min zeta  -1.000 stable   3/192 wellposed  30 boundary300 nan 3s
+[17:55:12] N1_B_SSDC_F_DE         LCL_p_X2-30  hold min zeta  -1.000 stable   0/192 wellposed  30 boundary300 nan 3s
+[17:55:13] N1_B_SSDC_F_DE         LCL_p_X2+30  hold min zeta  -1.000 stable   0/192 wellposed  30 boundary300 nan 2s

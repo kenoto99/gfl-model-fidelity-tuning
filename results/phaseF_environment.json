@@ -1,0 +1,12 @@
+{
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.80GHz",
+ "logical_cores": 2,
+ "ram_GB": 7.84,
+ "python": "3.13.16",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "qiskit": "2.5.2",
+ "os": "Linux-6.18.44-fc-v80-x86_64-with-glibc2.39",
+ "simulator_backends": "qiskit.quantum_info.Statevector (exact), qiskit.primitives.StatevectorSampler (shots), numpy binomial emulation (>=65536 shots)",
+ "note": "cloud container shared with no other jobs during the timing stage; single process"
+}

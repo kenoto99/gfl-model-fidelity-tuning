@@ -1,0 +1,205 @@
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+{
+ "C0_ORIG": {
+  "config": {
+   "design": {
+    "fc_cl": 200.0,
+    "fz_cl": 20.0,
+    "fn_pll": 35.0,
+    "z_pll": 0.5
+   }
+  },
+  "designset_exact_stable": 23,
+  "designset_n": 30,
+  "designset_exact_J": -0.22849171948470268,
+  "ap_consistent": 30,
+  "max_abs_pade5_vs_exact": 1.2205347843519121e-11,
+  "oos_n": 540,
+  "oos_stable": 499,
+  "oos_J": -0.2284917194847061,
+  "oos_frac_zeta_ge_0p3": 0.3888888888888889,
+  "oos_frac_zeta_ge_0p2": 0.7037037037037037
+ },
+ "C1_ORIG+SSDC*": {
+  "config": {
+   "design": {
+    "fc_cl": 200.0,
+    "fz_cl": 20.0,
+    "fn_pll": 35.0,
+    "z_pll": 0.5
+   },
+   "K": 0.3,
+   "phi": 10,
+   "fll": 38.0
+  },
+  "designset_exact_stable": 30,
+  "designset_n": 30,
+  "designset_exact_J": 0.07916727974763914,
+  "ap_consistent": 30,
+  "max_abs_pade5_vs_exact": 1.7770673821360106e-11,
+  "oos_n": 1620,
+  "oos_stable": 1605,
+  "oos_J": -0.03383319809944111,
+  "oos_frac_zeta_ge_0p3": 0.4425925925925926,
+  "oos_frac_zeta_ge_0p2": 0.6611111111111111
+ },
+ "C2_PLLonly": {
+  "config": {
+   "design": {
+    "fc_cl": 200,
+    "fz_cl": 20,
+    "fn_pll": 20,
+    "z_pll": 0.5
+   }
+  },
+  "designset_exact_stable": 30,
+  "designset_n": 30,
+  "designset_exact_J": 0.1547144626708085,
+  "ap_consistent": 30,
+  "max_abs_pade5_vs_exact": 2.3927526626721374e-12,
+  "oos_n": 540,
+  "oos_stable": 540,
+  "oos_J": 0.1403749378627338,
+  "oos_frac_zeta_ge_0p3": 0.6759259259259259,
+  "oos_frac_zeta_ge_0p2": 0.9222222222222223
+ },
+ "C3_PIonly": {
+  "config": {
+   "design": {
+    "fc_cl": 300,
+    "fz_cl": 5,
+    "fn_pll": 35,
+    "z_pll": 0.5
+   }
+  },
+  "designset_exact_stable": 28,
+  "designset_n": 30,
+  "designset_exact_J": -0.10769236594492938,
+  "ap_consistent": 30,
+  "max_abs_pade5_vs_exact": 3.5917935292673064e-12,
+  "oos_n": 540,
+  "oos_stable": 528,
+  "oos_J": -0.10868581092889824,
+  "oos_frac_zeta_ge_0p3": 0.37407407407407406,
+  "oos_frac_zeta_ge_0p2": 0.6648148148148149
+ },
+ "C4_R": {
+  "config": {
+   "design": {
+    "fc_cl": 100,
+    "fz_cl": 5,
+    "fn_pll": 8,
+    "z_pll": 0.5
+   }
+  },
+  "designset_exact_stable": 30,
+  "designset_n": 30,
+  "designset_exact_J": 0.32872612481568414,
+  "ap_consistent": 30,
+  "max_abs_pade5_vs_exact": 2.2368773500147654e-12,
+  "oos_n": 540,
+  "oos_stable": 540,
+  "oos_J": 0.31305463815722756,
+  "oos_frac_zeta_ge_0p3": 1.0,
+  "oos_frac_zeta_ge_0p2": 1.0
+ },
+ "C5_R+SSDC*": {
+  "config": {
+   "design": {
+    "fc_cl": 100,
+    "fz_cl": 5,
+    "fn_pll": 8,
+    "z_pll": 0.5
+   },
+   "K": 0.3,
+   "phi": 40,
+   "fll": 38.0
+  },
+  "designset_exact_stable": 30,
+  "designset_n": 30,
+  "designset_exact_J": 0.3624044265000379,
+  "ap_consistent": 30,
+  "max_abs_pade5_vs_exact": 1.3145484700771704e-11,
+  "oos_n": 1620,
+  "oos_stable": 1620,
+  "oos_J": 0.3115846198911432,
+  "oos_frac_zeta_ge_0p3": 1.0,
+  "oos_frac_zeta_ge_0p2": 1.0
+ },
+ "C6_R+pred": {
+  "config": {
+   "design": {
+    "fc_cl": 100,
+    "fz_cl": 5,
+    "fn_pll": 8,
+    "z_pll": 0.5
+   },
+   "pred": true,
+   "Tp": 0.0003
+  },
+  "designset_exact_stable": 30,
+  "designset_n": 30,
+  "designset_exact_J": 0.3506816945794996,
+  "ap_consistent": 30,
+  "max_abs_pade5_vs_exact": 5.7838178690872155e-12,
+  "oos_n": 540,
+  "oos_stable": 540,
+  "oos_J": 0.3499361074522591,
+  "oos_frac_zeta_ge_0p3": 1.0,
+  "oos_frac_zeta_ge_0p2": 1.0
+ },
+ "C7_P300": {
+  "config": {
+   "design": {
+    "fc_cl": 100,
+    "fz_cl": 5,
+    "fn_pll": 8,
+    "z_pll": 0.707
+   }
+  },
+  "designset_exact_stable": 30,
+  "designset_n": 30,
+  "designset_exact_J": 0.32788222900494246,
+  "ap_consistent": 30,
+  "max_abs_pade5_vs_exact": 2.9873881146613712e-12,
+  "oos_n": 540,
+  "oos_stable": 540,
+  "oos_J": 0.3116721210976964,
+  "oos_frac_zeta_ge_0p3": 1.0,
+  "oos_frac_zeta_ge_0p2": 1.0
+ },
+ "C8_R+PhaseB_SSDC": {
+  "config": {
+   "design": {
+    "fc_cl": 100,
+    "fz_cl": 5,
+    "fn_pll": 8,
+    "z_pll": 0.5
+   },
+   "K": 0.825,
+   "phi": 0.0,
+   "fll": 38.0
+  },
+  "designset_exact_stable": 30,
+  "designset_n": 30,
+  "designset_exact_J": 0.2845864287077728,
+  "ap_consistent": 30,
+  "max_abs_pade5_vs_exact": 2.69562150378988e-12,
+  "oos_n": 1620,
+  "oos_stable": 1620,
+  "oos_J": 0.2481388814727518,
+  "oos_frac_zeta_ge_0p3": 0.9753086419753086,
+  "oos_frac_zeta_ge_0p2": 1.0
+ }
+}

@@ -1,0 +1,1 @@
+figures: ['fig01_vqls_solution_error_vs_shots', 'fig02_vqls_convergence_30_seeds', 'fig03_eigenvalue_loci', 'fig04_damping_vs_scr', 'fig05_time_domain_sag', 'fig06_adaptive_trajectories', 'fig07_fixed_vs_adaptive_vs_scheduled', 'fig08_computational_timing', 'fig09_robustness_scr125', 'fig10_solver_error_vs_model_uncertainty']

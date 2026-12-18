@@ -1,0 +1,12 @@
+[
+ {
+  "figure": "figM4_survival.png",
+  "data": "results/M/M4_All_Scenarios.csv",
+  "script": "src/M4_analyze.py"
+ },
+ {
+  "figure": "figM4_emt_vs_dq.png",
+  "data": "results/M/M4_emt_timeseries.npz",
+  "script": "src/M4_analyze.py"
+ }
+]

@@ -1,0 +1,47 @@
+# O — Final scientific review (Phase O, final planned phase)
+
+Read with `O_IEEE_ACCESS_GO_NO_GO.md`, `O_UNRESOLVED_ISSUES.md`, `O_CONTRIBUTION_CLAIM_MATRIX.md`, `O_REPRODUCIBILITY_REPORT.md` and the independent review `results/O/review_scratch/O4_Independent_Review.md` (unchanged after delivery; its corrections are applied in the docs and marked).
+
+## 1. Executive scientific findings (verified numbers only)
+
+1. **Baseline (O0).** All nine Phase-N findings were checked against the records; recomputed values are identical to the stored ones (hold-out minima, training objectives, HL +0.000338 [−0.0062, +0.0286], the N4 sampled re-score, 19/19 tests). Three findings are only partially reproduced and are logged as discrepancies (#2 "ranking reversal" overstated; #4 averaging hypothesis untested in N; #7 EMT ring-down flags False).
+2. **Sampled-data model (O1.1–O1.2).** A linearised discrete-time one-sample map of the averaged digital converter — exact ZOH plant integration with fractional delay, period-averaged PCC measurement, the implemented discrete controller — agrees with the independent averaged EMT twin to NRMSE ≤ 0.044 (40 L cases, 300–700 µs incl. the fractional 600 µs), 37/37 lightly damped modes within 5 % / 0.03, and converges per mode to the continuous exact-delay roots as T_s → 0 (median |Δs|/|s| 0.026 → 0.0073). ρ(A_d) < 1 agreed with every EMT case that reached its equilibrium (L: 56/56; LCL: 14/18 reached). The reviewer's own checks on cases the authors had not run (incl. the active-damping path and a K_ad sign flip) confirm the model.
+3. **Near-Nyquist mechanism and the SCR 5 / 600 µs discrepancy (O1.3).** The least-damped mode of the Phase-N designs at SCR 5 is the continuation of a continuous chain root (2.85–2.92 kHz): the discrete controller pulls it to ≈ 2 467 Hz with ζ 0.089 (twin 0.088; `N1_discrete` 0.153; continuous 0.139 at a folded frequency), pins it at the Nyquist line near 525 µs and re-emerges below 2 kHz. At 600 µs the continuous model's worst root (2.41 kHz, ζ 0.133) corresponds to a well-damped sampled pair (1.96–1.97 kHz, 0.20), and the actual worst mode is a different branch (479 Hz, 0.168 vs 0.242 continuous; twin 0.160). Measurement averaging is irrelevant at 500 µs (0.0889 vs 0.0887) and worth +0.13 at 600 µs (0.168 vs 0.035; twin 0.160 vs 0.032). Per-mode T_s → 0 convergence holds; the global ζ_min does not converge (the chain re-appears at each Nyquist frequency).
+4. **Matched optimisation on the sampled objective (O1.4).** 40/40 DE runs (A, B, C, D × 10 seeds × 4 000), no failed evaluation, all winners stable in 192/192 hold-out cases. The sampled objective removes the predictor (T_p at the 50 µs bound in 20/20 A/B runs); hold-out min ζ 0.30 (basin 1) vs 0.065–0.19 for every Phase-N design under the same metric. SSDC: HL(B − A) −0.0022 [−0.131, +0.0016]; low-frequency band −0.0044 [−0.013, +0.005]; within the training delay envelope −0.0088 [−0.021, +0.002]; K < 0.06 in 7/10 B winners; the training-selected B has K = 0. Convergence gate unmet for A (5/10) and C (3/10); CMA arm not run.
+5. **Ranking comparison (O1.5).** Over 94 designs the sampled and corrected-continuous hold-out rankings agree (τ 0.91; 0 meaningful reversals within the Phase-N set), the original Padé objective disagrees with both (τ −0.20; 2 069 meaningful reversals of 4 371 pairs). Between design sets the order reverses: N ≫ O under the original objective (0.44 vs 0.27), O ≫ N under the sampled one (0.25 vs 0.088). **The independent review showed this between-set reversal to be confounded with the Phase-N ≤ 2.5 kHz cut.** The post-hoc arm declared in response (A on the continuous exact-delay objective *without* the cut, 5 seeds × 4 000, `runs/O4nocut_*`) gives: T_p at its bound in **5/5** runs (the no-cut continuous objective also removes the predictor), training 0.27–0.32 (vs the sampled 0.39 for comparable designs: over-pessimistic), and hold-out min ζ under the sampled metric 0.14–0.22 — between the Phase-N (0.09) and Phase-O (0.30) design sets; worst cases at SCR 5 / 500 µs near-Nyquist or 400 Hz. **Restated finding:** the continuous exact-delay objective is over-optimistic with the Nyquist cut (0.52 for a design whose EMT-validated damping is 0.09) and over-pessimistic without it (0.19–0.27 for designs validated at 0.39), and in both forms yields designs that are worse on unseen delays than those from the sampled map; only the sampled map is consistent with the EMT in both directions.
+6. **Model fidelity (O2).** No feasible undamped design exists on the LCL or C05 plants in the bounded space (25/25 A-type runs unstable in 5–10/28 training cases; passive R_d 0.3 extends the stable delay to 400 µs only). Capacitor-current active damping (converter-side B1, grid-side B2; K_ad −0.7 … −1.05) yields 28/28 stable training cases in 9/10 runs and ρ < 1 up to 450–550 µs in the sampled model; all B designs fail at 550–600 µs. EMT confirmation: at 300 µs (all SCR) and at 500 µs for SCR 3 and 5; at SCR 1.25 / 500 µs the EMT does not reach the B2 equilibrium (open disagreement). Attribution order: filter capacitance/resonance ≫ delay > feed-forward (removing it destabilises every C/LCL design) > measurement averaging > sensor location (with AD only); SSDC not a factor. The ±30 % B_c / X_2 variations do not change these conclusions. SSDC arms on LCL were not run (stop rule 2).
+7. **Switching EMT (O3.1).** 10° phase steps: equilibria within 0.0034 pu (L), classification 56/56, switching-vs-twin i_q NRMSE 0.04–0.09, converging toward the twin with the time step (0.078 → 0.052 → 0.022 for nsub 50/100/200), consistent at 10 kHz, 0.3 pu sag survived by all six designs. Damping values are **not** identifiable from the switching records (stationary, operating-point-dependent 300–600 Hz content that does not decay; ripple cancellation fails). No hardware.
+8. **External benchmarks (O3.2).** Wu et al.: not completed (unpublished u_g). Burgos-Mellado: T1 15/15, T2 0/2 (unchanged). New: Wang/Blaabjerg/Loh 2014 (grid-current LCL, 10 kHz): classification 4/4 and, with the paper's loop structure (decoupling term removed — a correction found by the review), the analytical ω_s/6 boundary reproduced (0.1665 vs 0.1667). No benchmark exists for the PLL–predictor–feed-forward near-Nyquist mechanism.
+9. **Literature (O3.3).** 93 verified entries (32 new; focused search, 11 of the new against Crossref). The modelling is established (O01, O06); so are the LCL/AD, feed-forward and model-class findings. New: the quantified near-Nyquist mechanism (3), the objective-model dependence of the optimum and of the design sets (5, restated), and — modestly — the use of a verified sampled-data map as the robust-tuning objective with a pre-registered verification chain. Own-model corrections are not contributions.
+
+## 2. Sampled-data gate — **PASS** (with stated limits)
+
+Model classified honestly (linearised discrete-time, exact for the averaged system); criterion ρ(A_d) < 1 with the deadbeat exclusion applied to damping only; verified against an independent averaged EMT, by T_s continuation and by one external benchmark; the ranking conclusions are hold-out-based. Limits: averaged-level damping validation only; convergence gate unmet; the between-set reversal must be stated in its restated form.
+
+## 3. Model-fidelity gate — **PASS** (with the delay-envelope limitation)
+
+One physically feasible LCL/AD architecture (B1, B2) verified in the sampled model, the averaged twin and the switching EMT inside the training envelope; conclusions survive the filter-parameter variations. Not robust beyond 450–550 µs; one EMT reachability disagreement at SCR 1.25 / 500 µs.
+
+## 4. Independent validation gate — **INCOMPLETE**
+
+Independent EMT: yes, for stability, equilibria and transients; damping at the switching level: no. External benchmark: one quantitative reproduction for the LCL/delay/sampling part; none for the claimed near-Nyquist mechanism; two legacy benchmarks incomplete. Hardware: none. Stop rule 4: no claim of full physical validation.
+
+## 5. Novelty gate — **INCOMPLETE**
+
+Verified literature does not show the restated contribution to be established (stop rule 5 not triggered), but the search is focused, not systematic; O05/O06 not read in full.
+
+## 6. SSDC attribution verdict — **C** (SSDC incremental benefit not supported)
+
+On the global worst-case damping, under a third, verified objective model, with the gain collapsing and the training-selected B being an A design. Boundary: says nothing about a band-targeted SSDC design (never optimised for its band; U-N-8 unexecuted). The independent reviewer concurs.
+
+## 7. IEEE Access decision — **CONDITIONAL GO** (candidate A in its narrow, restated form; NO-GO for any SSDC- or LCL-AD-centred paper)
+
+Rationale and conditions: `O_IEEE_ACCESS_GO_NO_GO.md`. The reviewer's independent recommendation is the same.
+
+## 8. Essential remaining limitations
+
+`O_UNRESOLVED_ISSUES.md` (U-O-1 … U-O-14). The five that bound any manuscript: averaged-level damping validation only (U-O-5); the confound and its restatement (U-O-1); training envelope not covering the deciding hold-out delays (U-O-4); LCL/AD reachability at SCR 1.25 / 500 µs (U-O-2); focused literature search (U-O-7).
+
+## 9. Reproducibility package
+
+`O_REPRODUCIBILITY_REPORT.md`; one package split into ≤ 30 MB archives; `O_SHA256_MANIFEST.txt`; `run_phaseO.sh`; figures with `figO_manifest.json`; 16/16 Phase-O tests and 19/19 Phase-N tests pass.

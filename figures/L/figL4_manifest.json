@@ -1,0 +1,17 @@
+[
+ {
+  "figure": "figL4_01_survival.png",
+  "data": "results/L/L4_runs.csv",
+  "script": "src/L4_analyze.py"
+ },
+ {
+  "figure": "figL4_02_amplitude.png",
+  "data": "results/L/L4_runs.csv",
+  "script": "src/L4_analyze.py"
+ },
+ {
+  "figure": "figL4_03_traces.png",
+  "data": "results/L/L4_timeseries_ds10.npz (seed 7)",
+  "script": "src/L4_analyze.py"
+ }
+]

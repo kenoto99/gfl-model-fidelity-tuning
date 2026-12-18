@@ -1,0 +1,10 @@
+# O0 — Unresolved discrepancies (carried into O1–O4)
+
+| id | discrepancy | evidence | status at the end of Phase O |
+|---|---|---|---|
+| D-O-1 | Phase N reports "dominant 7–10 Hz modes within 3 % in the EMT". In `N3_EMT_cases.csv` the per-case ring-down flags `mode_pass` and `worst_pass` are **False** in every L row. The EMT ring-down picks switching-sideband components (100–400 Hz, ζ ≈ 0) as "dominant". Only the response-based comparison (`resp_mode_pass`, L1/L2: 4 of 12 rows) supports the claim. | `results/N/N3_EMT_cases.csv` | The claim is narrowed to "4/12 response comparisons pass". O1 replaces the ring-down test with the averaged-twin comparison plus the ripple-cancelled switching comparison (O1/O3). |
+| D-O-2 | Finding #2, "sampled evaluation could reverse rankings", rests on `N1_discrete`, which keeps the controller continuous. The sign change it produced is not significant. | `O0_claims.json` C2; `O1_alias_meas.csv` | Superseded: O1 re-scores everything with the verified sampled model (`O1_Controller_Ranking.csv`). |
+| D-O-3 | Finding #4 (averaging as the cause of the near-Nyquist discrepancy) was a hypothesis, never tested in Phase N. | — | Tested in O1.3: **rejected** at 500 µs (averaged and instantaneous sampling give ζ 0.0889 vs 0.0887); **confirmed as a large effect** at 600 µs (0.168 vs 0.035). The Phase-N discrepancy at 500 µs is caused by the continuous-controller representation in `N1_discrete`. |
+| D-O-4 | The hold-out contains T_di = 50 µs cases, which a 5 kHz single-update converter cannot realise (< T_s/2). | `K_s3_validate.holdout_cases` | Under the sampled metric they are evaluated at 100 µs and flagged (9 of 192 cases). The continuous metrics keep 50 µs. Declared in the protocol. |
+| D-O-5 | Burgos-Mellado T2 (crossing statements, 0/2) remains unexplained. Wu et al. remains unreproducible without the authors' data. | N3 | Unchanged; see `O3_External_Benchmark.md`. |
+| D-O-6 | The Phase-N sampled re-score skipped 6 hold-out cases (T_d = 0.5 ms is not an integer number of samples in `N1_discrete`). | `r7_output.txt` | In `O_sampled`, T_d = 0.5 ms is rounded to N_d = 2 samples, as in the EMT. Declared. |

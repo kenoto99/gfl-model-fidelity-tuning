@@ -1,0 +1,20 @@
+{
+  "_declared": "2026-10-09, before L4_validate.py was run on the L3 designs (a 4-scenario smoke test on the Stage-4 ALL|P30A design was run to check the code path; its results are not used).",
+  "model": "K_sim4 nonlinear averaged dq model with exact delays, current limit 1.1 pu (reactive priority), voltage-command limit 1.25 pu with back-calculation anti-windup, SSDC clip +-0.10, PLL-input noise sigma_vq (0.002 default) and SSDC-input noise 1e-3, 3 noise seeds (7, 11, 23); T = 3 s; event at 0.2 s.",
+  "designs": "best re-verified DE run per architecture (ALL, D, E, F, G) and class (R, P30A) from L3, plus the Stage-4 comparators F5 and S3 (Stage-2/3 designs)",
+  "scenario_families": "F1-F10 as listed in src/L4_validate.py (38 scenarios); F8 adds noise amplitudes 0.002/0.01/0.02; F1/F2/F4 give the amplitude sweeps",
+  "outcome_classes": ["settled", "sustained_oscillation", "growing", "clipped_at_end", "wrong_equilibrium (|P_final - P_eq| > 0.05 pu: synchronism lost to a spurious equilibrium)", "diverged (|dw| > 0.2 pu for > 20 ms, |i| > 5 pu, or angle runaway)"],
+  "finite_horizon_rule": "'settled' within 3 s is a finite-window observation; it is reported together with the post-event linearised minimum damping zeta_min_post, and only the pair (settled AND zeta_min_post > 0) is called 'stable (asymptotic, linearised)'.",
+  "engineering_thresholds": {
+    "peak_current_pu": {"limit": 1.1, "note": "the limiter bound; a peak above 1.1 + 0.02 indicates limiter overshoot (reported, not a failure)"},
+    "settle1pct_s": {"acceptable": 1.0, "note": "1 % common band on P; informational"},
+    "peak_dP_practical_difference_pu": 0.02,
+    "IAE_practical_difference_pu_s": 0.005,
+    "survival_difference_practical": "a design is called MORE ROBUST in a family only if it survives (not lost) in every seed of at least one scenario where the comparator loses synchronism in every seed"
+  },
+  "grid_code_interpretation": {
+    "sources": "IEEE Std 2800-2022 (verified bibliographic record, L23); SDLWindV 2009 reactive-current response 30/60 ms as cited by Feltes et al. (L24, PARTIAL verification); VDE-AR-N 4120 (L25, NOT VERIFIED); NERC PRC-029-1 phase jump 25 deg and ROCOF 5 Hz/s (secondary summary, Stage 4)",
+    "rule": "the model has NO fault-ride-through logic (no LVRT current injection profile, no PLL freeze, no reference re-dispatch, no protection); therefore compliance with any ride-through requirement is NOT ASSESSED. Only the dynamic behaviour of the control loops under the disturbance is reported. 'Survives' never means 'compliant'."
+  },
+  "statistics": "per design x scenario: outcome counts over seeds; per design x family: survival fraction, median peak_dP, median IAE; paired comparison ALL vs F / E / G per class on the scenarios where both survive in all seeds (median paired difference, with the practical thresholds above)."
+}

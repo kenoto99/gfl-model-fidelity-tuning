@@ -1,0 +1,6 @@
+kp 2: (c) Xc=0, ki~0 [np.float64(0.1744)] | (a) authors' mapping [np.float64(0.2073)]
+kp 1.5: (c) Xc=0, ki~0 [np.float64(0.1726)] | (a) authors' mapping []
+kp 1: (c) Xc=0, ki~0 [np.float64(0.1708)] | (a) authors' mapping []
+kp 0.7: (c) Xc=0, ki~0 [np.float64(0.169)] | (a) authors' mapping []
+kp 0.5: (c) Xc=0, ki~0 [np.float64(0.1665)] | (a) authors' mapping []
+kp 0.3: (c) Xc=0, ki~0 [np.float64(0.1626)] | (a) authors' mapping []

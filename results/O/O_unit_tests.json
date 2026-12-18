@@ -1,0 +1,82 @@
+[
+ {
+  "test": "modes: deadbeat states excluded from damping, counted",
+  "passed": true,
+  "detail": "2"
+ },
+ {
+  "test": "modes: rho uses the full set",
+  "passed": true,
+  "detail": "0.98"
+ },
+ {
+  "test": "modes: negative real z counted as Nyquist mode with the right zeta",
+  "passed": true,
+  "detail": "(0.03351844910567637, np.float64(0.03351844910567637))"
+ },
+ {
+  "test": "modes: rho >= 1 detected",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "protocol sha256 matches O0_protocol.sha256",
+  "passed": true,
+  "detail": "8ba08eb9d66c"
+ },
+ {
+  "test": "frozen copy of O_sampled.py matches the protocol hash",
+  "passed": true,
+  "detail": "b9442a32a4fe"
+ },
+ {
+  "test": "frozen copy of O_objective.py matches the protocol hash",
+  "passed": true,
+  "detail": "5f289c2a881e"
+ },
+ {
+  "test": "frozen copy of O_emt.py matches the protocol hash",
+  "passed": true,
+  "detail": "aa8b5f6bda3a"
+ },
+ {
+  "test": "shipped objective regression N1_SF_ALL_P30A_DE_s3005",
+  "passed": false,
+  "detail": "(0.157, 0.0889962143404607)"
+ },
+ {
+  "test": "shipped objective regression N1_SSDC_F_P30A_DE_s3007",
+  "passed": false,
+  "detail": "(0.1563, 0.08828053212821294)"
+ },
+ {
+  "test": "shipped objective regression N1_SSDC_F_P30A_CMA_s4009",
+  "passed": false,
+  "detail": "(0.245, 0.1859151726364219)"
+ },
+ {
+  "test": "equilibrium residual <= 1e-9 at T_di 100 us (m = 0)",
+  "passed": true,
+  "detail": "1.3126255755775138e-15"
+ },
+ {
+  "test": "fractional delay (600 us -> m 2, f 0.5)",
+  "passed": true,
+  "detail": "(2, 0.49999999999999956, 3.0522806504507116e-13)"
+ },
+ {
+  "test": "T_di < T_s/2 flagged and evaluated at 100 us",
+  "passed": true,
+  "detail": "['T_di 50 us < T_s/2 not realisable; evaluated at 100 us']"
+ },
+ {
+  "test": "linear map vs nonlinear map (0.5 deg step) within 1 % of peak",
+  "passed": true,
+  "detail": "0.0014225476571514933"
+ },
+ {
+  "test": "active damping: sign flip destabilises (B2 winner, SCR 3 / 300 us)",
+  "passed": true,
+  "detail": "(0.9996803042586294, 1.1113432522731161)"
+ }
+]

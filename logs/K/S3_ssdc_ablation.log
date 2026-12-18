@@ -1,0 +1,38 @@
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+B4_Rff_g0.75+SSDC                        K=2.700 trainJ 0.483->0.637 hold 0.257->0.455  stable 192->192
+S1_g+SSDC|s11|B1200                      K=3.000 trainJ 0.178->0.672 hold 0.017->0.454  stable 192->192
+S1_g+SSDC|s22|B1200                      K=1.850 trainJ 0.270->0.673 hold 0.102->0.410  stable 192->192
+S1_g+SSDC|s33|B1200                      K=2.659 trainJ 0.129->0.667 hold -0.049->0.478  stable 188->192
+S2P_g+SSDC_sat_perf_zwide|s11|B1200      K=0.307 trainJ 0.418->0.562 hold 0.038->0.163  stable 192->192
+S2P_g+SSDC_sat_perf_zwide|s22|B1200      K=0.122 trainJ 0.492->0.561 hold 0.054->0.114  stable 192->192
+S2P_g+SSDC_sat_perf_zwide|s33|B1200      K=0.543 trainJ 0.395->0.588 hold 0.014->0.198  stable 192->192
+S2P_g+SSDC_sat_perf|s11|B1200            K=0.016 trainJ 0.371->0.442 hold 0.188->0.179  stable 192->192
+S2P_g+SSDC_sat_perf|s22|B1200            K=0.502 trainJ 0.276->0.518 hold 0.038->0.201  stable 192->192
+S2P_g+SSDC_sat_perf|s33|B1200            K=0.680 trainJ 0.294->0.496 hold 0.023->0.254  stable 192->192
+S2_g+SSDC_sat|s11|B1200                  K=0.364 trainJ 0.594->0.626 hold 0.277->0.356  stable 192->192
+S2_g+SSDC_sat|s22|B1200                  K=0.730 trainJ 0.573->0.633 hold 0.258->0.378  stable 192->192
+S2_g+SSDC_sat|s33|B1200                  K=0.962 trainJ 0.457->0.627 hold 0.198->0.385  stable 192->192
+S3P_all+SSDC_sat_perf_zwide|s11|B1200    K=0.616 trainJ 0.591->0.757 hold 0.281->0.429  stable 192->192
+S3P_all+SSDC_sat_perf_zwide|s22|B1200    K=0.534 trainJ 0.607->0.767 hold 0.316->0.502  stable 192->192
+S3P_all+SSDC_sat_perf_zwide|s33|B1200    K=1.709 trainJ 0.466->0.766 hold 0.214->0.519  stable 192->192
+S3P_all+SSDC_sat_perf|s11|B1200          K=1.124 trainJ 0.422->0.797 hold 0.187->0.519  stable 192->192
+S3P_all+SSDC_sat_perf|s22|B1200          K=0.946 trainJ 0.428->0.770 hold 0.192->0.482  stable 192->192
+S3P_all+SSDC_sat_perf|s33|B1200          K=1.275 trainJ 0.424->0.766 hold 0.190->0.524  stable 192->192
+S3_all+SSDC_sat_zwide|s11|B1200          K=0.588 trainJ 0.689->0.829 hold 0.361->0.493  stable 192->192
+S3_all+SSDC_sat_zwide|s22|B1200          K=0.006 trainJ 0.818->0.818 hold 0.460->0.462  stable 192->192
+S3_all+SSDC_sat_zwide|s33|B1200          K=2.167 trainJ 0.479->0.812 hold 0.226->0.558  stable 192->192
+S3_all+SSDC_sat|s11|B1200                K=1.529 trainJ 0.466->0.811 hold 0.328->0.653  stable 192->192
+S3_all+SSDC_sat|s22|B1200                K=1.393 trainJ 0.687->0.808 hold 0.584->0.585  stable 192->192
+S3_all+SSDC_sat|s33|B1200                K=1.708 trainJ 0.648->0.798 hold 0.561->0.611  stable 192->192
+S3_all+SSDC_sat|s44|B2400                K=0.136 trainJ 0.761->0.813 hold 0.549->0.587  stable 192->192

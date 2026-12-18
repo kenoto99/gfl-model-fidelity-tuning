@@ -1,0 +1,31 @@
+A_DE_s3005 SCR 5 T_di 480: rho 0.99960 zeta_min 0.1103 @ 2471 Hz; light modes [(619.0, 0.261), (2471.0, 0.11)]; n_deadbeat 14
+    negative-real z: [-0.1596] -> zeta [np.float64(0.5044)]
+A_DE_s3005 SCR 5 T_di 500: rho 0.99960 zeta_min 0.0890 @ 2467 Hz; light modes [(517.0, 0.31), (601.0, 0.234), (2467.0, 0.089)]; n_deadbeat 17
+    negative-real z: [-0.1636] -> zeta [np.float64(0.4993)]
+A_DE_s3005 SCR 5 T_di 520: rho 0.99960 zeta_min 0.1212 @ 2458 Hz; light modes [(489.0, 0.309), (566.0, 0.233), (2458.0, 0.121)]; n_deadbeat 14
+A_DE_s3005 SCR 5 T_di 550: rho 0.99960 zeta_min 0.2158 @ 526 Hz; light modes [(454.0, 0.297), (526.0, 0.216), (2301.0, 0.318), (2323.0, 0.231)]; n_deadbeat 14
+A_DE_s3005 SCR 5 T_di 600: rho 0.99960 zeta_min 0.1677 @ 479 Hz; light modes [(411.0, 0.254), (479.0, 0.168), (1963.0, 0.195), (1974.0, 0.204)]; n_deadbeat 14
+A_DE_s3005 SCR 5 T_di 700: rho 0.99960 zeta_min 0.0629 @ 424 Hz; light modes [(358.0, 0.139), (424.0, 0.063), (1812.0, 0.089), (1862.0, 0.085)]; n_deadbeat 17
+
+--- measurement averaging ablation (meas='inst') ---
+A_DE_s3005 T_di 500 meas avg: zeta_min 0.0890 @ 2467 Hz; light [(601.0, 0.234), (2467.0, 0.089)]
+A_DE_s3005 T_di 500 meas inst: zeta_min 0.0888 @ 2479 Hz; light [(596.0, 0.217), (2479.0, 0.089)]
+A_DE_s3005 T_di 600 meas avg: zeta_min 0.1677 @ 479 Hz; light [(411.0, 0.254), (479.0, 0.168), (1963.0, 0.195), (1974.0, 0.204)]
+A_DE_s3005 T_di 600 meas inst: zeta_min 0.0350 @ 479 Hz; light [(418.0, 0.092), (479.0, 0.035), (1833.0, 0.051), (1866.0, 0.052)]
+A_DE_s3005 T_di 700 meas avg: zeta_min 0.0629 @ 424 Hz; light [(358.0, 0.139), (424.0, 0.063), (1812.0, 0.089), (1862.0, 0.085)]
+A_DE_s3005 T_di 700 meas inst: zeta_min 0.0501 @ 423 Hz; light [(357.0, 0.158), (423.0, 0.05), (1822.0, 0.09), (1853.0, 0.085)]
+B_CMA_s4009 T_di 600 meas avg: zeta_min 0.2807 @ 345 Hz; light [(345.0, 0.281), (1895.0, 0.285), (1927.0, 0.281)]
+B_CMA_s4009 T_di 600 meas inst: zeta_min 0.2088 @ 1897 Hz; light [(354.0, 0.264), (1849.0, 0.216), (1897.0, 0.209)]
+
+--- T_s continuation at T_di 600, A s3005 (nearest to continuous 480 Hz zeta 0.242 and 2411 Hz zeta 0.132) ---
+T_s 200 us: nstate 37 near-480: 479 Hz z 0.168; near-2411: 1974 Hz z 0.204; zeta_min 0.168 @ 479
+T_s 100 us: nstate 51 near-480: 484 Hz z 0.197; near-2411: 2237 Hz z 0.138; zeta_min 0.122 @ 3720
+T_s 50 us: nstate 79 near-480: 483 Hz z 0.217; near-2411: 2325 Hz z 0.126; zeta_min 0.068 @ 7117
+T_s 25 us: nstate 135 near-480: 481 Hz z 0.228; near-2411: 2368 Hz z 0.127; zeta_min 0.036 @ 13821
+
+--- T_di < 100 us flag ---
+flags: ['T_di 50 us < T_s/2 not realisable; evaluated at 100 us'] m 0 f 0.0 T_di 0.0001
+zeta_min at 50 (flagged) vs 100: 0.311174768483496 0.31117476871640265
+
+--- rho includes deadbeat? count eigenvalues ---
+nstate 37 n |z|<1e-8: 8 Nd 5 L 4 max|z| 0.9995997718014801

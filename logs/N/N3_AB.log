@@ -1,0 +1,36 @@
+/home/claude/pkgN/src/N2_model.py:94: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=20000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/N2_model.py:94: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=20000); r = np.linalg.norm(res(z))
+EMT batch 12 runs 102 s
+EMT ripple-free twins 8 109 s
+N1_A_SF_ALL_DE L1 stable lin stable True eq True resp-mode True peak True nrmse dw/P 0.06218882969779783 0.15177197252348426
+N1_A_SF_ALL_DE L2 stable lin stable True eq True resp-mode True peak True nrmse dw/P 0.07095948820336796 0.17695354853655473
+N1_A_SF_ALL_DE L3 stable lin stable True eq True resp-mode None peak None nrmse dw/P None None
+N1_A_SF_ALL_DE L4 lost lin stable True eq True resp-mode None peak None nrmse dw/P None None
+/home/claude/pkgN/src/K4_model.py:171: RuntimeWarning: overflow encountered in matmul
+  y[k] = C[i] @ x + D[i, j]; x = Ad @ x + Bd
+/home/claude/pkgN/src/K4_model.py:171: RuntimeWarning: invalid value encountered in matmul
+  y[k] = C[i] @ x + D[i, j]; x = Ad @ x + Bd
+/home/claude/pkgN/src/N3_run.py:111: RuntimeWarning: overflow encountered in square
+  out = dict(nrmse_dw=float(np.sqrt(np.mean((e_dw - l_dw) ** 2)) / max(1e-9, np.sqrt(np.mean(l_dw ** 2)))), nrmse_P=float(np.sqrt(np.mean((e_P - l_P) ** 2)) / max(1e-9, np.sqrt(np.mean(l_P ** 2)))),
+/home/claude/pkgN/src/N3_run.py:111: RuntimeWarning: invalid value encountered in scalar divide
+  out = dict(nrmse_dw=float(np.sqrt(np.mean((e_dw - l_dw) ** 2)) / max(1e-9, np.sqrt(np.mean(l_dw ** 2)))), nrmse_P=float(np.sqrt(np.mean((e_P - l_P) ** 2)) / max(1e-9, np.sqrt(np.mean(l_P ** 2)))),
+N1_A_SF_ALL_DE C1 unstable lin stable False eq False resp-mode None peak False nrmse dw/P nan nan
+N1_A_SF_ALL_DE X1 unstable lin stable False eq False resp-mode None peak False nrmse dw/P nan nan
+N1_B_SSDC_F_DE L1 stable lin stable True eq True resp-mode True peak True nrmse dw/P 0.06355563392444527 0.1533874063389371
+N1_B_SSDC_F_DE L2 stable lin stable True eq True resp-mode True peak True nrmse dw/P 0.07327235875900974 0.17820638873016628
+N1_B_SSDC_F_DE L3 stable lin stable True eq True resp-mode None peak None nrmse dw/P None None
+N1_B_SSDC_F_DE L4 lost lin stable True eq True resp-mode None peak None nrmse dw/P None None
+N1_B_SSDC_F_DE C1 unstable lin stable False eq False resp-mode None peak False nrmse dw/P nan nan
+N1_B_SSDC_F_DE X1 unstable lin stable False eq False resp-mode None peak False nrmse dw/P nan nan
+sens N1_A_SF_ALL_DE 50 avg stable 299.9597216014137 0.0004101142159098984
+sens N1_A_SF_ALL_DE 100 avg stable 99.94732938732072 0.0005302976081782543
+sens N1_A_SF_ALL_DE 200 avg stable 299.7770203465261 0.0006966372169169212
+sens N1_A_SF_ALL_DE 100 inst unstable 149.98322144148838 5.52091566286628e-05
+sens N1_B_SSDC_F_DE 50 avg stable 82.07857688599236 0.005606689065377345
+sens N1_B_SSDC_F_DE 100 avg stable 159.58039898050941 0.03214303719068197
+sens N1_B_SSDC_F_DE 200 avg stable 199.98061937050278 -0.0002741717579495154
+sens N1_B_SSDC_F_DE 100 inst unstable 150.00905784826887 1.8476296589553976e-05

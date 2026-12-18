@@ -1,0 +1,33 @@
+{
+ "rows": [
+  {
+   "K": 0.25,
+   "phi": -70.0,
+   "original_fd_raw_tf2ss": 4.597762017092288,
+   "fd_time_scaled": 4.513718856200181,
+   "analytic_assembly": 4.5137188520488145
+  },
+  {
+   "K": 1.0,
+   "phi": 0.0,
+   "original_fd_raw_tf2ss": 12.91925057771869,
+   "fd_time_scaled": 4.451668298684846,
+   "analytic_assembly": 4.4516582903109505
+  },
+  {
+   "K": 4.0,
+   "phi": -40.0,
+   "original_fd_raw_tf2ss": 9.203781736015857,
+   "fd_time_scaled": 1.8261933063915252,
+   "analytic_assembly": 1.8261866198474117
+  },
+  {
+   "K": 2.0,
+   "phi": 20.0,
+   "original_fd_raw_tf2ss": 46.08081721629438,
+   "fd_time_scaled": 5.33893455346092,
+   "analytic_assembly": 5.338441977820803
+  }
+ ],
+ "note": "max Re of the nominal benchmark closed loop (PLL 11 Hz, E = 1, SCR 1.1)"
+}

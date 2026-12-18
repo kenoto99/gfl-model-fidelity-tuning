@@ -1,0 +1,32 @@
+(a) frozen vs shipped O_sampled on O1 winners, 6 cases each (rho, zeta_min, f_worst):
+   max |difference| over 24 design-cases (rho, zeta_min, f_worst, equilibrium state): 0.0
+   O1_A_s6003: shipped obj 0.3938206807 frozen obj 0.3938206807 identical True
+   O1_B_s6003: shipped obj 0.3906243533 frozen obj 0.3906243533 identical True
+   O1_C_s6004: shipped obj 0.3766015429 frozen obj 0.3766015429 identical True
+   O1_D_s6005: shipped obj 0.3142787524 frozen obj 0.3142787524 identical True
+
+(b) hold-out recomputed from per-case CSVs:
+   40 runs checked, mismatches 0; hold-out rows 192, validation rows 24; flagged (T_di 50 us) rows per run: 9
+   limiting case: ('SF_ALL', 'H1_scr_delay', '1.1', '600', 2500) 6
+   limiting case: ('SF_ALL', 'H1_scr_delay', '5.0', '500', 2400) 1
+   limiting case: ('SF_ALL', 'H1_scr_delay', '5.0', '600', 300) 1
+   limiting case: ('SF_ALL', 'H1_scr_delay', '5.0', '600', 400) 2
+   limiting case: ('SF_DFF', 'H1_scr_delay', '1.1', '600', 100) 2
+   limiting case: ('SF_DFF', 'H1_scr_delay', '5.0', '500', 2400) 1
+   limiting case: ('SF_DFF', 'H1_scr_delay', '5.0', '500', 2500) 2
+   limiting case: ('SF_DFF', 'H2_param_uncert', '1.3', '400', 0) 1
+   limiting case: ('SF_DFF', 'H4_op', '1.3', '400', 0) 4
+   limiting case: ('SF_PLEAD', 'H1_scr_delay', '5.0', '500', 2400) 1
+   limiting case: ('SF_PLEAD', 'H1_scr_delay', '5.0', '600', 300) 6
+   limiting case: ('SF_PLEAD', 'H1_scr_delay', '5.0', '600', 400) 3
+   limiting case: ('SSDC_F', 'H1_scr_delay', '1.1', '600', 2500) 4
+   limiting case: ('SSDC_F', 'H1_scr_delay', '5.0', '500', 2400) 1
+   limiting case: ('SSDC_F', 'H1_scr_delay', '5.0', '600', 300) 1
+   limiting case: ('SSDC_F', 'H1_scr_delay', '5.0', '600', 400) 4
+
+(c)/(d) set overlap:
+   training 28 hold-out 192 validation 24 | train∩hold 0 train∩val 0 hold∩val 0
+   training SCR set [1.25, 1.6, 2.0, 3.0, 4.5] delays [100, 200, 300, 450]
+   hold-out SCR set [1.1, 1.15, 1.2, 1.3, 1.5, 1.8, 2.5, 4.0, 5.0] delays [50, 250, 350, 400, 500, 600] groups Counter({'H1_scr_delay': 54, 'H2_param_uncert': 48, 'H3_XR': 36, 'H4_op': 30, 'H5_ssdc_delay': 12, 'H5_pred_err': 12})
+   hold-out cases with T_di 50: 9
+   training over-keys: Counter({(): 19, ('m_cl', 'm_pll'): 8, ('op',): 1})

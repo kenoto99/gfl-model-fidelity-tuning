@@ -1,0 +1,12 @@
+[
+ {
+  "figure": "figN1_seeds.png",
+  "data": "results/N/N1_All_Runs.csv",
+  "description": "per-seed training objective and hold-out min zeta (corrected metric), medians as bars"
+ },
+ {
+  "figure": "figN1_convergence.png",
+  "data": "results/N/runs/N1_*.json (trace)",
+  "description": "DE convergence traces, 10 seeds per architecture"
+ }
+]

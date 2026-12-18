@@ -1,0 +1,44 @@
+N2 rho(D11) median by plant (N1 A/B/C/D):
+   N1_A_SF_ALL_DE_s3005     L      rho 0.0467 wellposed 192/192 stable 192/192
+   N1_A_SF_ALL_DE_s3005     C01    rho 0.9078 wellposed 162/192 stable   9/192
+   N1_A_SF_ALL_DE_s3005     C05    rho 0.9078 wellposed 162/192 stable  18/192
+   N1_A_SF_ALL_DE_s3005     LCL_p  rho 1.0190 wellposed  30/192 stable   0/192
+   N1_B_SSDC_F_DE_s3007     L      rho 0.0495 wellposed 192/192 stable 192/192
+   N1_B_SSDC_F_DE_s3007     C01    rho 0.9075 wellposed 162/192 stable   9/192
+   N1_B_SSDC_F_DE_s3007     C05    rho 0.9075 wellposed 162/192 stable  18/192
+   N1_B_SSDC_F_DE_s3007     LCL_p  rho 1.0201 wellposed  30/192 stable   0/192
+   N1_C_SF_PLEAD_DE_s3005   L      rho 0.0498 wellposed 192/192 stable 192/192
+   N1_C_SF_PLEAD_DE_s3005   C01    rho 0.9102 wellposed 162/192 stable   9/192
+   N1_C_SF_PLEAD_DE_s3005   C05    rho 0.9102 wellposed 162/192 stable  18/192
+   N1_C_SF_PLEAD_DE_s3005   LCL_p  rho 1.0233 wellposed  30/192 stable   0/192
+   N1_D_SF_PLUS_DE_s3008    L      rho 0.0351 wellposed 192/192 stable 192/192
+   N1_D_SF_PLUS_DE_s3008    C01    rho 0.7187 wellposed 192/192 stable   9/192
+   N1_D_SF_PLUS_DE_s3008    C05    rho 0.7187 wellposed 192/192 stable  72/192
+   N1_D_SF_PLUS_DE_s3008    LCL_p  rho 0.8090 wellposed 186/192 stable  18/192
+stiff-limit ill-posed: audit file 7/39; all runs 15/62; max rho_sup feasible 0.3856
+EMT coded flags: [('F_ALL_DE', 'L3', 'stable', 'class_pass=True', 'peak_dP=0.586'), ('F_ALL_DE', 'L4', 'lost', 'class_pass=False', 'peak_dP=2.245'), ('SDC_F_DE', 'L3', 'stable', 'class_pass=True', 'peak_dP=0.589'), ('SDC_F_DE', 'L4', 'lost', 'class_pass=False', 'peak_dP=2.261')]
+dq large-signal: [('F_ALL_DE', 'L3', 'True', '0.554'), ('F_ALL_DE', 'L4', 'False', '1.669'), ('SDC_F_DE', 'L3', 'True', '0.555'), ('SDC_F_DE', 'L4', 'False', '1.671')]
+timestamps (Bangkok mtime):
+   N0_Frozen_Protocol.json                                 10-11 20:14:50
+   runs/N1_SF_ALL_P30A_DE_s3001.json                       10-11 20:39:30
+   N3_declaration.json                                     10-12 21:20:19
+   N3_EMT_cases.csv                                        10-12 21:24:14
+   N3_dq_largesignal.csv                                   10-12 21:27:34
+   N3ssdc_EMT_cases.csv                                    10-12 21:33:13
+   N2partial_Model_Fidelity_Results.csv                    10-12 00:55:13
+   N2probe_Model_Fidelity_Results.csv                      10-12 23:02:36
+   runs/N1PH_SF_ALL_P30A_NM-fromCMA_SSDCbest_K0_s0.json    10-13 02:07:49
+   N1_posthoc_band_tests.json                              10-13 02:16:01
+   N1_primary_endpoint.json                                10-13 02:13:32
+   src/N0_pilot.py                                         10-11 20:17:16
+   src/N1_analyze.py                                       10-11 20:41:06
+   src/N1_run.py                                           10-11 20:07:22
+   src/N1_objective.py                                     10-11 20:14:50
+   src/N3_run.py                                           10-11 21:21:59
+   src/N3_dq_largesignal.py                                10-12 21:26:04
+   src/N1_posthoc_band.py                                  10-13 02:13:50
+   src/N1_nm.py                                            10-13 01:23:31
+   src/N1_verify.py                                        10-12 21:20:40
+first run start (end - wall): 10-11 20:14:52
+literature matrix: 61 Counter({'M (or earlier)': 48, 'N': 13}) Counter({'VERIFIED': 54, 'VERIFIED-NO-DOI': 3, 'VERIFIED (ISBN 0-387': 1, 'VERIFIED (citation d': 1, 'VERIFIED (DOI and au': 1, 'PARTIALLY VERIFIED (': 1})
+N2probe mentioned in docs: False | N3ssdc in change log: False

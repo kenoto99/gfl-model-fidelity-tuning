@@ -1,0 +1,11 @@
+[23:09:08] O1_SF_ALL_P30A_DE_s6001.json train 0.3866 J 0.3866 viol 0.000 hold 0.2978 lf 0.3794 stable 192/192 K 0.000 wall 876s
+[23:09:25] O1_SSDC_F_P30A_DE_s6001.json train 0.3888 J 0.3888 viol 0.000 hold 0.2991 lf 0.3599 stable 192/192 K 0.018 wall 892s
+[23:19:59] O1_SF_PLEAD_P30A_DE_s6001.json train 0.3606 J 0.3606 viol 0.000 hold 0.1939 lf 0.3554 stable 192/192 K 0.000 wall 650s
+[23:20:27] O1_SF_DFF_P30A_DE_s6001.json train 0.2966 J 0.2966 viol 0.000 hold 0.2454 lf 0.2454 stable 192/192 K 0.000 wall 661s
+[23:30:13] O1_SF_ALL_P30A_DE_s6002.json train 0.3925 J 0.3925 viol 0.000 hold 0.3006 lf 0.3574 stable 192/192 K 0.000 wall 613s
+[23:30:51] O1_SSDC_F_P30A_DE_s6002.json train 0.3681 J 0.3681 viol 0.000 hold 0.2409 lf 0.3485 stable 192/192 K 0.032 wall 623s
+[23:46:49] O1_SF_PLEAD_P30A_DE_s6002.json train 0.3355 J 0.3355 viol 0.000 hold 0.1261 lf 0.3382 stable 192/192 K 0.000 wall 992s
+[23:49:21] O1_SF_DFF_P30A_DE_s6002.json train 0.2892 J 0.2892 viol 0.000 hold 0.2380 lf 0.2424 stable 192/192 K 0.000 wall 1106s
+[00:19:25] O1_SF_ALL_P30A_DE_s6003.json train 0.3938 J 0.3938 viol 0.000 hold 0.3014 lf 0.3598 stable 192/192 K 0.000 wall 1954s
+[00:21:23] O1_SSDC_F_P30A_DE_s6003.json train 0.3906 J 0.3906 viol 0.000 hold 0.2996 lf 0.3785 stable 192/192 K 0.000 wall 1920s
+done 0 s

@@ -1,0 +1,48 @@
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+[14:16:39] N1_SF_PLEAD_P30A_DE_s3010.json train 0.4302 J 0.4302 hold 0.1137 K 0.000 rho 0.338 wall 1423s
+[14:17:14] N1_SF_PLUS_P30A_DE_s3009.json train 0.5007 J 0.5007 hold 0.1316 K 0.000 rho 0.284 wall 1660s
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+[14:58:13] N1_SF_ALL_P30A_CMA_s4001.json train 0.4911 J 0.4912 hold 0.1351 K 0.000 rho 0.279 wall 2456s
+[15:02:52] N1_SF_PLUS_P30A_DE_s3010.json train 0.4221 J 0.4221 hold 0.1174 K 0.000 rho 0.327 wall 2770s
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+[15:27:31] N1_SF_ALL_P30A_CMA_s4002.json train 0.4061 J 0.4061 hold 0.1089 K 0.000 rho 0.350 wall 1475s
+[15:27:38] N1_SSDC_F_P30A_CMA_s4001.json train 0.5469 J 0.5469 hold 0.2481 K 0.317 rho 0.079 wall 1762s
+[15:49:38] N1_SF_ALL_P30A_CMA_s4003.json train 0.4053 J 0.4053 hold 0.1088 K 0.000 rho 0.350 wall 1316s
+[15:54:12] N1_SSDC_F_P30A_CMA_s4002.json train 0.5489 J 0.5489 hold 0.2405 K 0.216 rho 0.083 wall 1597s
+[16:17:13] N1_SSDC_F_P30A_CMA_s4003.json train 0.5001 J 0.5001 hold 0.1333 K 0.103 rho 0.283 wall 1652s
+[16:17:29] N1_SF_ALL_P30A_CMA_s4004.json train 0.5213 J 0.5213 hold 0.1321 K 0.000 rho 0.285 wall 1394s
+[16:39:30] N1_SF_ALL_P30A_CMA_s4005.json train 0.4053 J 0.4053 hold 0.1092 K 0.000 rho 0.349 wall 1318s
+[16:44:19] N1_SSDC_F_P30A_CMA_s4004.json train -21.0000 J -1.0000 hold -1.0000 K 0.685 rho 0.184 wall 1623s
+[17:06:34] N1_SSDC_F_P30A_CMA_s4005.json train -4.1630 J 0.1594 hold 0.0652 K 1.720 rho 0.562 wall 1622s
+[17:06:51] N1_SF_ALL_P30A_CMA_s4006.json train 0.5213 J 0.5213 hold 0.1321 K 0.000 rho 0.285 wall 1349s
+[17:28:13] N1_SF_ALL_P30A_CMA_s4007.json train -21.0000 J -1.0000 hold -1.0000 K 0.000 rho 0.307 wall 1279s
+[17:32:57] N1_SSDC_F_P30A_CMA_s4006.json train 0.5437 J 0.5437 hold 0.2210 K 0.043 rho 0.113 wall 1579s
+[17:54:54] N1_SF_ALL_P30A_CMA_s4008.json train 0.4904 J 0.4904 hold 0.1358 K 0.000 rho 0.278 wall 1315s
+[17:55:21] N1_SSDC_F_P30A_CMA_s4007.json train -21.0000 J -1.0000 hold -1.0000 K 5.853 rho 0.104 wall 1626s
+[18:17:28] N1_SF_ALL_P30A_CMA_s4009.json train 0.5212 J 0.5212 hold 0.1321 K 0.000 rho 0.285 wall 1324s
+[18:21:57] N1_SSDC_F_P30A_CMA_s4008.json train 0.4162 J 0.4162 hold 0.1080 K 0.202 rho 0.356 wall 1620s
+[18:43:44] N1_SF_ALL_P30A_CMA_s4010.json train 0.5212 J 0.5212 hold 0.1321 K 0.000 rho 0.285 wall 1304s
+[18:43:45] N1_SSDC_F_P30A_CMA_s4009.json train 0.5515 J 0.5515 hold 0.2608 K 0.594 rho 0.072 wall 1574s
+[19:07:20] N1_SSDC_F_P30A_CMA_s4010.json train 0.3848 J 0.3848 hold 0.0995 K 0.000 rho 0.386 wall 1413s
+plan done 17666.41181564331

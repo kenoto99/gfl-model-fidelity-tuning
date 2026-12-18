@@ -1,0 +1,35 @@
+ solution is possible.
+ improvement from the last ten iterations.
+manifest {'entries': 215, 'ok': 214, 'mismatch': ['CHANGELOG_M.md'], 'missing': []}
+P30A_BASE_DE:train_obj {'median_SSDC': 0.7805, 'median_SF': 0.747, 'diff_of_medians': 0.0335, 'train_selected_diff': 0.0563, 'HL': 0.0336, 'CI95': [-2.1224983811629627e-05, 0.053373072471614234], 'p_MWU': 0.064}
+P30A_BASE_DE:hold_min_zeta {'median_SSDC': 0.5996, 'median_SF': 0.5944, 'diff_of_medians': 0.0052, 'train_selected_diff': 0.01, 'HL': 0.0051, 'CI95': [-0.013940427134116196, 0.014347128704555512], 'p_MWU': 0.3847}
+R_BASE_DE:train_obj {'median_SSDC': 0.8825, 'median_SF': 0.8691, 'diff_of_medians': 0.0134, 'train_selected_diff': 0.0272, 'HL': 0.0134, 'CI95': [0.005937565151903629, 0.027236194944888603], 'p_MWU': 0.0211}
+R_BASE_DE:hold_min_zeta {'median_SSDC': 0.7306, 'median_SF': 0.6182, 'diff_of_medians': 0.1124, 'train_selected_diff': 0.0555, 'HL': 0.107, 'CI95': [-6.576062495877721e-06, 0.11248699074250756], 'p_MWU': 0.064}
+P30A_EXP_DE_prereg:train_obj {'median_SSDC': 0.9981, 'median_SF': 1.0, 'diff_of_medians': -0.0019, 'train_selected_diff': 0.0, 'HL': -0.0008, 'CI95': [-0.011138952794432777, 0.0], 'p_MWU': 0.191}
+P30A_EXP_DE_prereg:hold_min_zeta {'median_SSDC': -1.0, 'median_SF': -1.0, 'diff_of_medians': 0.0, 'train_selected_diff': 0.0, 'HL': 0.0, 'CI95': [0.0, 0.0], 'p_MWU': nan}
+ckpt matched 100 mismatch []
+A: only in-band stable osc mode 10 Hz z0.1 -> 0.1 OK
+B: stable osc mode 500 Hz z0.05 (ABOVE window) + in-band z0.5 -> 0.5 OK
+C: ONLY a stable osc mode 500 Hz z0.05 (above window) -> 1.0 OK
+D: UNSTABLE osc mode 500 Hz (above window) + in-band z0.5 -> -1.0 OK
+E: unstable REAL pole + in-band z0.5 -> -1.0 OK
+F: stable real pole -1e-3 only (no osc) -> 1.0 OK
+G: unstable in-band osc mode 10 Hz -> -0.0159 OK
+H: stable osc mode exactly at 400 Hz boundary z0.05 -> 0.05 OK
+M2_SF_ALL {'1.25': 0.11, '2.0': 0.247, '3.0': 0.608, '4.0': 0.904, '5.0': 1.149, '10.0': 1.934, '1000000000.0': 3.76}
+M2_SSDC_F {'1.25': 0.117, '2.0': 0.236, '3.0': 0.594, '4.0': 0.887, '5.0': 1.13, '10.0': 1.908, '1000000000.0': 3.718}
+M1_SF_ALL {'1.25': 0.418, '2.0': 0.271, '3.0': 0.12, '4.0': 0.076, '5.0': 0.159, '10.0': 0.499, '1000000000.0': 1.312}
+M1_SSDC_F {'1.25': 0.505, '2.0': 0.39, '3.0': 0.266, '4.0': 0.171, '5.0': 0.106, '10.0': 0.232, '1000000000.0': 0.861}
+M2c_SF_ALL {'1.25': 0.39, '2.0': 0.212, '3.0': 0.097, '4.0': 0.208, '5.0': 0.337, '10.0': 0.772, '1000000000.0': 1.8}
+M2c_SSDC_F {'1.25': 0.371, '2.0': 0.198, '3.0': 0.089, '4.0': 0.202, '5.0': 0.328, '10.0': 0.749, '1000000000.0': 1.742}
+Pade 5 2-D |s|T limit (err 1e-2) by zeta: {'0.0': 5.76, '0.05': 5.76, '0.1': 5.75, '0.2': 5.71, '0.3': 5.65, '0.4': 5.58, '0.5': 5.5, '0.7': 5.34, '0.9': 5.15}
+Pade 7 2-D |s|T limit (err 1e-2) by zeta: {'0.0': 8.96, '0.05': 8.96, '0.1': 8.94, '0.2': 8.86, '0.3': 8.73, '0.4': 8.59, '0.5': 8.45, '0.7': 8.11, '0.9': 7.79}
+Pade 9 2-D |s|T limit (err 1e-2) by zeta: {'0.0': 12.31, '0.05': 12.3, '0.1': 12.27, '0.2': 12.12, '0.3': 11.92, '0.4': 11.71, '0.5': 11.47, '0.7': 10.96, '0.9': 10.47}
+Pade 5 {'artefact_pole_min_wT': 7.3, 'wT_err_1em3': 4.5, 'wT_err_1em2': 5.8, 'wT_err_1em1': 7.5, 'f_err1e-2_Hz_T450us': 2036.1, 'f_artefact_Hz_T450us': 2579.5}
+Pade 7 {'artefact_pole_min_wT': 9.9, 'wT_err_1em3': 7.4, 'wT_err_1em2': 9.0, 'wT_err_1em1': 11.1, 'f_err1e-2_Hz_T450us': 3169.3, 'f_artefact_Hz_T450us': 3516.8}
+Pade 9 {'artefact_pole_min_wT': 12.6, 'wT_err_1em3': 10.6, 'wT_err_1em2': 12.3, 'wT_err_1em1': 14.7, 'f_err1e-2_Hz_T450us': 4353.8, 'f_artefact_Hz_T450us': 4454.2}
+Pade 11 {'artefact_pole_min_wT': 15.2, 'wT_err_1em3': 13.8, 'wT_err_1em2': 15.8, 'wT_err_1em1': 18.4, 'f_err1e-2_Hz_T450us': 5571.8, 'f_artefact_Hz_T450us': 5391.7}
+Pade region_2d {}
+SF_ALL {'evaluate_pade5_s_mean': 0.061540842056274414, 'evaluate_pade7_s_mean': 0.0675351619720459, 'evaluate_pade9_s_mean': 0.07618242502212524, 'exact_eval_one_case_s': 0.0014261901378631592, 'n_failed_of_24': 0}
+SSDC_F {'evaluate_pade5_s_mean': 0.11892762780189514, 'evaluate_pade7_s_mean': 0.1286431849002838, 'evaluate_pade9_s_mean': 0.1461157500743866, 'exact_eval_one_case_s': 0.0018434226512908936, 'n_failed_of_24': 0}
+done 27.633577346801758

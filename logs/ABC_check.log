@@ -1,0 +1,43 @@
+{
+ "phaseA.json": [
+  296,
+  0.0,
+  0
+ ],
+ "phaseA_linearity_scaling.json": [
+  5,
+  0.0,
+  0
+ ],
+ "phaseA_scan.csv": [
+  711,
+  0.0,
+  0
+ ],
+ "phaseB.json": [
+  296,
+  0.0,
+  0
+ ],
+ "phaseB_channels.json": [
+  198,
+  0.0,
+  0
+ ],
+ "phaseC.json": [
+  1109,
+  0.0,
+  0
+ ],
+ "phaseC_konly.json": [
+  51,
+  0.0,
+  0
+ ],
+ "phaseC_td.json": [
+  60,
+  0.0,
+  0
+ ]
+}
+ALL OK

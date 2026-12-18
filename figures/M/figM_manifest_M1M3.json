@@ -1,0 +1,17 @@
+[
+ {
+  "figure": "figM1_convergence_P30A.png",
+  "data": "results/M/runs/M1|M2|M3_*_P30A_DE_*.json (trace)",
+  "script": "src/M_analyze.py"
+ },
+ {
+  "figure": "figM3_holdout_by_architecture.png",
+  "data": "results/M/M1_All_Runs.csv (hold_min_zeta, train_obj)",
+  "script": "src/M_analyze.py"
+ },
+ {
+  "figure": "figM2c_wideband.png",
+  "data": "results/M/M2c_summary.csv, M2c_reeval.csv",
+  "script": "src/M2c_figure.py"
+ }
+]

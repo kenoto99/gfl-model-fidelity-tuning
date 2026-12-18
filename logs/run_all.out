@@ -1,0 +1,45 @@
+[19:27:06] start A
+[19:27:17] done  A (11 s)
+[19:27:17] start A_scale
+[19:27:34] done  A_scale (17 s)
+[19:27:34] start B
+[19:28:43] done  B (69 s)
+[19:28:43] start B_chan
+[19:28:44] done  B_chan (1 s)
+[19:28:44] start C
+[19:28:49] done  C (5 s)
+[19:28:49] start C_konly
+[19:29:00] done  C_konly (11 s)
+[19:29:00] start C_td
+[19:29:22] done  C_td (22 s)
+[19:29:22] start ABC_check
+[19:29:22] done  ABC_check (0 s)
+[19:29:22] start D_setup
+[19:29:52] done  D_setup (30 s)
+[19:29:52] start D_study
+[19:56:52] done  D_study (1620 s)
+[19:56:52] start D_summarise
+[19:56:55] done  D_summarise (3 s)
+[19:56:55] start D_traces
+[19:58:10] done  D_traces (75 s)
+[19:58:10] start D_diag
+[19:58:26] done  D_diag (16 s)
+[19:58:26] start D_tuning
+[20:18:31] done  D_tuning (1205 s)
+[20:18:31] start D_config
+[20:18:34] done  D_config (3 s)
+[20:18:34] start E_main
+[20:18:55] done  E_main (21 s)
+[20:18:55] start E_propagation
+[20:23:30] done  E_propagation (275 s)
+[20:23:30] start E_sequences
+[20:33:11] done  E_sequences (581 s)
+[20:33:11] start E_uncertainty
+[20:33:23] done  E_uncertainty (12 s)
+[20:33:23] start E_summarise
+[20:33:25] done  E_summarise (2 s)
+[20:33:25] start F_modal
+[20:33:48] done  F_modal (23 s)
+[20:33:48] start F_timedomain
+[20:34:31] done  F_timedomain (43 s)
+[20:34:31] start F_robustness

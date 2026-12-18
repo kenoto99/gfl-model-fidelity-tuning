@@ -1,0 +1,13 @@
+rule,design,SCR,event,order_emt,order_dq,peaks_emt,peaks_dq,passed,effect_emt,effect_dq
+delay_sensitivity,ALL_SSDCfree|P30A,1.25,sag10,"[np.int64(2), np.int64(0), np.int64(1)]","[np.int64(0), np.int64(1), np.int64(2)]","[0.2196, 0.2274, 0.2158]","[0.1848, 0.1861, 0.1893]",False,,
+delay_sensitivity,ALL_SSDCfree|P30A,1.25,phase10,"[np.int64(0), np.int64(1), np.int64(2)]","[np.int64(0), np.int64(1), np.int64(2)]","[0.068, 0.0721, 0.0832]","[0.0504, 0.0544, 0.0701]",True,,
+delay_sensitivity,ALL_SSDCfree|P30A,3.0,sag10,"[np.int64(2), np.int64(1), np.int64(0)]","[np.int64(0), np.int64(1), np.int64(2)]","[0.1337, 0.1289, 0.1191]","[0.1056, 0.1056, 0.1057]",False,,
+delay_sensitivity,ALL_SSDCfree|P30A,3.0,phase10,"[np.int64(1), np.int64(0), np.int64(2)]","[np.int64(1), np.int64(0), np.int64(2)]","[0.0436, 0.0404, 0.0453]","[0.0255, 0.0227, 0.0306]",True,,
+delay_sensitivity,F_ALL+SSDC|P30A,1.25,sag10,"[np.int64(2), np.int64(1), np.int64(0)]","[np.int64(0), np.int64(1), np.int64(2)]","[0.2181, 0.2085, 0.1976]","[0.1749, 0.1756, 0.1773]",False,,
+delay_sensitivity,F_ALL+SSDC|P30A,1.25,phase10,"[np.int64(1), np.int64(0), np.int64(2)]","[np.int64(0), np.int64(1), np.int64(2)]","[0.0669, 0.0656, 0.0871]","[0.0481, 0.0507, 0.0643]",False,,
+delay_sensitivity,F_ALL+SSDC|P30A,3.0,sag10,"[np.int64(2), np.int64(1), np.int64(0)]","[np.int64(0), np.int64(1), np.int64(2)]","[0.1355, 0.1278, 0.1162]","[0.1053, 0.1054, 0.1054]",False,,
+delay_sensitivity,F_ALL+SSDC|P30A,3.0,phase10,"[np.int64(2), np.int64(1), np.int64(0)]","[np.int64(1), np.int64(0), np.int64(2)]","[0.049, 0.0464, 0.0372]","[0.0254, 0.0227, 0.0284]",False,,
+ssdc_effect,F_ALL+SSDC|P30A,1.25,sag10,,,,,True,-0.007813379432839773,-0.011038412261523356
+ssdc_effect,F_ALL+SSDC|P30A,1.25,phase10,,,,,True,-0.016617149753052174,-0.001840915553462219
+ssdc_effect,F_ALL+SSDC|P30A,3.0,sag10,,,,,True,-0.0007378825923531895,-0.00019229405486043127
+ssdc_effect,F_ALL+SSDC|P30A,3.0,phase10,,,,,False,0.004620683009972426,0.0

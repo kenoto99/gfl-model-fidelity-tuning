@@ -1,0 +1,25 @@
+{
+ "figO1_delay_continuation.png": [
+  "results/O/O1_Sampled_Data_Roots.csv",
+  "results/O/O1_alias_continuation.csv",
+  "results/O/O1_alias_emt.csv"
+ ],
+ "figO2_holdout_by_arch.png": [
+  "results/O/O1_All_Runs.csv",
+  "results/O/O1_rescore_N.csv"
+ ],
+ "figO3_cross_model.png": [
+  "results/O/O1_rescore_N.csv",
+  "results/O/O1_rescore_O.csv"
+ ],
+ "figO4_switching_vs_twin.png": [
+  "results/O/O3_band_decay.npz",
+  "results/O/O3_band_decay.csv"
+ ],
+ "figO5_O2_architectures.png": [
+  "results/O/O2_Architecture_Comparison.csv"
+ ],
+ "figO6_wang_benchmark.png": [
+  "results/O/O3_benchmark_wang_v2.json"
+ ]
+}

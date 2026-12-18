@@ -1,0 +1,46 @@
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/K4_model.py:171: RuntimeWarning: overflow encountered in matmul
+  y[k] = C[i] @ x + D[i, j]; x = Ad @ x + Bd
+/home/claude/pkgM/src/K4_model.py:171: RuntimeWarning: invalid value encountered in matmul
+  y[k] = C[i] @ x + D[i, j]; x = Ad @ x + Bd
+M2b SSDC_F s3001 best 0.9984 at_bound ['fc_cl', 'pf', 'phi'] K 1.853 812s
+M2b SSDC_F s3002 best 0.9906 at_bound ['pf', 'Tp_us'] K 0.158 827s
+/home/claude/pkgM/src/K4_model.py:171: RuntimeWarning: overflow encountered in matmul
+  y[k] = C[i] @ x + D[i, j]; x = Ad @ x + Bd
+/home/claude/pkgM/src/K4_model.py:171: RuntimeWarning: invalid value encountered in matmul
+  y[k] = C[i] @ x + D[i, j]; x = Ad @ x + Bd
+M2b SSDC_F s3004 best 0.9907 at_bound ['fc_cl', 'K'] K 0.000 564s
+M2b SSDC_F s3003 best 0.9985 at_bound ['phi'] K 0.677 802s
+M2b SF_ALL s3001 best 0.8709 at_bound [] K 0.000 549s
+M2b SSDC_F s3005 best 0.9872 at_bound ['fc_cl'] K 0.158 820s
+M2b SF_ALL s3002 best 0.9952 at_bound [] K 0.000 552s
+M2b SF_ALL s3003 best 0.9978 at_bound ['fc_cl', 'fz_cl', 'Tp_us'] K 0.000 559s
+M2b SF_ALL s3004 best 0.9975 at_bound ['fc_cl', 'fz_cl', 'Tp_us'] K 0.000 557s
+M2b SF_ALL s3005 best 0.9880 at_bound ['fc_cl', 'fz_cl', 'Rv', 'Tp_us'] K 0.000 528s
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+{'arch': 'SSDC_F', 'seed': 3001, 'train_obj_29': 0.9984332836211539, 'K': 1.853065594563474, 'hold_min_zeta': -1.0, 'hold_unstable': 5, 'hold_min_zeta_SCR_lt4': 0.7255970408354143, 'hold_unstable_SCR_lt4': 0, 'val_min_zeta': 0.873678918858402, 'at_bound': 'fc_cl;pf;phi', 'plateaued': True}
+{'arch': 'SSDC_F', 'seed': 3002, 'train_obj_29': 0.9906350981668821, 'K': 0.15789433005822762, 'hold_min_zeta': -1.0, 'hold_unstable': 5, 'hold_min_zeta_SCR_lt4': 0.7379945961513179, 'hold_unstable_SCR_lt4': 0, 'val_min_zeta': 0.8833103322120106, 'at_bound': 'pf;Tp_us', 'plateaued': True}
+{'arch': 'SSDC_F', 'seed': 3003, 'train_obj_29': 0.9985303959322173, 'K': 0.6765434284092314, 'hold_min_zeta': -1.0, 'hold_unstable': 6, 'hold_min_zeta_SCR_lt4': 0.7181755795975711, 'hold_unstable_SCR_lt4': 0, 'val_min_zeta': 0.8639372671876496, 'at_bound': 'phi', 'plateaued': True}
+{'arch': 'SSDC_F', 'seed': 3004, 'train_obj_29': 0.9906637237737745, 'K': 0.0, 'hold_min_zeta': -1.0, 'hold_unstable': 6, 'hold_min_zeta_SCR_lt4': 0.7162392307724144, 'hold_unstable_SCR_lt4': 0, 'val_min_zeta': 0.8629742487257605, 'at_bound': 'fc_cl;K', 'plateaued': True}
+{'arch': 'SSDC_F', 'seed': 3005, 'train_obj_29': 0.9871819328371285, 'K': 0.15807963286488952, 'hold_min_zeta': -1.0, 'hold_unstable': 1, 'hold_min_zeta_SCR_lt4': 0.7385112384941281, 'hold_unstable_SCR_lt4': 0, 'val_min_zeta': 0.8750915567184998, 'at_bound': 'fc_cl', 'plateaued': True}
+{'arch': 'SF_ALL', 'seed': 3001, 'train_obj_29': 0.8709300255857088, 'K': 0.0, 'hold_min_zeta': -1.0, 'hold_unstable': 6, 'hold_min_zeta_SCR_lt4': 0.6127116835112849, 'hold_unstable_SCR_lt4': 0, 'val_min_zeta': 0.7629798701640226, 'at_bound': '', 'plateaued': False}
+{'arch': 'SF_ALL', 'seed': 3002, 'train_obj_29': 0.9951957077754746, 'K': 0.0, 'hold_min_zeta': -1.0, 'hold_unstable': 6, 'hold_min_zeta_SCR_lt4': 0.7242414619309303, 'hold_unstable_SCR_lt4': 0, 'val_min_zeta': 0.8210835827549526, 'at_bound': '', 'plateaued': True}
+{'arch': 'SF_ALL', 'seed': 3003, 'train_obj_29': 0.9977685360345466, 'K': 0.0, 'hold_min_zeta': -1.0, 'hold_unstable': 6, 'hold_min_zeta_SCR_lt4': 0.7300785646385497, 'hold_unstable_SCR_lt4': 0, 'val_min_zeta': 0.8198628623853282, 'at_bound': 'fc_cl;fz_cl;Tp_us', 'plateaued': True}
+{'arch': 'SF_ALL', 'seed': 3004, 'train_obj_29': 0.997472211420011, 'K': 0.0, 'hold_min_zeta': -1.0, 'hold_unstable': 6, 'hold_min_zeta_SCR_lt4': 0.7296013284854146, 'hold_unstable_SCR_lt4': 0, 'val_min_zeta': 0.8199676499774762, 'at_bound': 'fc_cl;fz_cl;Tp_us', 'plateaued': True}
+{'arch': 'SF_ALL', 'seed': 3005, 'train_obj_29': 0.9879808826573241, 'K': 0.0, 'hold_min_zeta': -1.0, 'hold_unstable': 1, 'hold_min_zeta_SCR_lt4': 0.7286267698841943, 'hold_unstable_SCR_lt4': 0, 'val_min_zeta': 0.8246222287937841, 'at_bound': 'fc_cl;fz_cl;Rv;Tp_us', 'plateaued': True}

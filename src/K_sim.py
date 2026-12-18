@@ -1,0 +1,103 @@
+"""
+Phase K time-domain simulator: J4 vectorised fixed-step RK4 with EXACT delay buffers (J4_model.simulate), generalised to the K3/K4 options:
+per-run inner-control design (current PI, PLL), PCC-voltage feed-forward architecture (full with gain g / first-order filtered / off),
+residual angle rotation of the delayed voltage, first-order current predictor, SSDC lead-lag centre, and an i_d* reference step.
+Plant, limits (|i*| <= 1.1 pu reactive priority; |v_cmd| <= 1.25 pu with back-calculation anti-windup), delay buffers, divergence rules and
+SSDC structure are those of J4 (voltage-support operating point, no AC-voltage loop = variant M3).
+Predictor: first-order derivative extrapolation in the control frame (frame-rotation term over the horizon omitted, ideal filter model).
+Initial state: the exact steady state of the same configuration (K3_model.CutK.equilibrium), so every run starts in equilibrium.
+"""
+import os, sys
+_HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, _HERE)
+import numpy as np
+from J4_model import grid, lead_lag_vec, XF, RF, WB, TW, FC_LP, I_MAX, V_MAX
+from J_common import LIM
+from K3_model import CutK, design_gains, ORIG
+
+
+def simulate(runs, T, dt=25e-6, rec_dt=2e-4, limits=True, stop_dw=0.2, persist=0.0):
+    """runs: dict(scr or scr_t/scr_v, design, ff, rot, pred, Tp, Tdi, Td, K, phi, fll, sag=(t1,t2,depth)|None, dref=(t, amp)|None, xr)."""
+    N = len(runs); ns = int(round(T / dt)); th = np.arange(2 * ns + 1) * dt / 2; tk = np.arange(ns) * dt
+    G = [design_gains(r.get("design", ORIG)) for r in runs]
+    Kpi, Kii, Kpp, Kip = (np.array([g[k] for g in G]) for k in ("Kpi", "Kii", "Kpp", "Kip"))
+    xr = np.array([r.get("xr", 10.0) for r in runs])
+    SCR = np.array([np.interp(th, r["scr_t"], r["scr_v"]) if "scr_v" in r else np.full(len(th), float(r["scr"])) for r in runs])
+    Rg, Xg = grid(SCR, xr[:, None])
+    Eh = np.ones((N, 2 * ns + 1)); Dref = np.zeros((N, 2 * ns + 1))
+    for i, r in enumerate(runs):
+        if r.get("sag"): t1, t2, dep = r["sag"]; Eh[i, (th >= t1) & (th < t2)] = 1 - dep
+        if r.get("dref"): t1, amp = r["dref"]; Dref[i, th >= t1] = amp
+    K = np.array([r.get("K", 0.0) for r in runs]); T1, T2 = lead_lag_vec(np.array([r.get("phi", 0.0) for r in runs]), wc=2 * np.pi * np.array([r.get("fll", 38.0) for r in runs]))
+    R12 = T1 / T2
+    ffm = np.array([{"full": 0, "filtered": 1, "off": 2}[r.get("ff", ("full", 1.0))[0]] for r in runs])
+    ffg = np.array([r.get("ff", ("full", 1.0))[1] if r.get("ff", ("full", 1.0))[0] == "full" else 0.0 for r in runs])
+    wf = np.array([2 * np.pi * r["ff"][1] if r.get("ff", ("full",))[0] == "filtered" else 1.0 for r in runs])
+    rot = np.exp(1j * np.array([r.get("rot", 0.0) for r in runs])); pred = np.array([bool(r.get("pred", False)) for r in runs])
+    Tp = np.array([r.get("Tp", r["Tdi"]) if r.get("pred", False) else 0.0 for r in runs])
+    for r in runs:
+        if r["Tdi"] < dt or r["Td"] < dt: raise ValueError("K_sim needs delays >= dt (a zero delay would silently become one step); use the linear model for zero delay")
+    Ni = np.array([max(1, int(round(r["Tdi"] / dt))) for r in runs]); Ns = np.array([max(1, int(round(r["Td"] / dt))) for r in runs])
+    for r, a, b in zip(runs, Ni, Ns):
+        assert abs(a * dt - max(r["Tdi"], dt)) < 1e-12 and abs(b * dt - max(r["Td"], dt)) < 1e-12, "delays must be multiples of dt"
+    L = int(max(Ni.max(), Ns.max()) + 2); rows = np.arange(N)
+    X = np.zeros((N, 6)); Cs = np.zeros((N, 3)); VF = np.zeros(N, complex); id0 = np.zeros(N); iq0 = np.zeros(N); v0 = np.zeros(N, complex)
+    for i, r in enumerate(runs):
+        c = CutK(SCR[i, 0], design=r.get("design", ORIG), K=0.0, Tdi=r["Tdi"], ff=r.get("ff", ("full", 1.0)), rot=r.get("rot", 0.0),
+                 pred=r.get("pred", False), Tp=r.get("Tp"), xr=xr[i]); x0, u0 = c.equilibrium()
+        X[i] = x0[:6]; id0[i], iq0[i] = c.id0, c.iq0; v0[i] = u0[0] + 1j * u0[1]
+        if ffm[i] == 1: VF[i] = x0[9] + 1j * x0[10]
+    d0 = X[:, 2].copy(); Hv = np.repeat(v0[:, None], L, axis=1); Hf = np.zeros((N, L))
+    alive = np.ones(N, bool); t_div = np.full(N, np.nan); over = np.zeros(N)
+    nrec = int(round(rec_dt / dt)); REC = {k: [] for k in ("t", "P", "Q", "V", "dw", "u", "i", "idc", "iqc", "vc")}
+    cnt = dict(uclip=np.zeros(N), ilim=np.zeros(N), vlim=np.zeros(N)); imax = np.zeros(N); vmax = np.zeros(N)
+
+    def stage(X, Cs, VF, vact, yd, ih, k, first=False):
+        ig = X[:, 0] + 1j * X[:, 1]; dl = X[:, 2]; xp = X[:, 3]; gam = X[:, 4] + 1j * X[:, 5]
+        xg, rg, E = Xg[:, ih], Rg[:, ih], Eh[:, ih]; Xt = XF + xg; Rt = RF + rg; a = xg / Xt; rc = rg - a * Rt
+        vp = a * vact + (1 - a) * E + rc * ig; emj = np.exp(-1j * dl); vpc = vp * emj; vq = vpc.imag; dw = Kpp * vq + xp
+        xw, xf, xl = Cs[:, 0], Cs[:, 1], Cs[:, 2]; yw = dw - xw
+        yl = R12 * yd + (1 - R12) * xl; uu = -K * yl; u = np.clip(uu, -LIM, LIM)
+        idr = id0 + u + Dref[:, ih]; iqs = iq0
+        if limits:
+            iql = np.clip(iqs, -I_MAX, I_MAX); idm = np.sqrt(I_MAX ** 2 - iql ** 2); idl = np.clip(idr, -idm, idm)
+        else: iql, idl = iqs, idr
+        iref = idl + 1j * iql; ic = ig * emj
+        ifb = np.where(pred, ic + Tp * (WB / XF) * (vact * emj - vpc - RF * ic - 1j * XF * ic), ic)
+        vff = np.where(ffm == 0, ffg * vpc, np.where(ffm == 1, VF, 0.0))
+        upi = Kpi * (iref - ifb) + Kii * gam; vcmd = upi + vff + 1j * XF * ifb; mag = np.abs(vcmd)
+        vsat = vcmd * np.minimum(1.0, V_MAX / mag) if limits else vcmd
+        dgam = iref - ifb + (vsat - vcmd) / Kpi
+        dig = (WB / Xt) * (vact - E - Rt * ig - 1j * Xt * ig)
+        dVF = np.where(ffm == 1, wf * (vpc - VF), 0.0)
+        dX = np.stack([dig.real, dig.imag, WB * dw, Kip * vq, dgam.real, dgam.imag], 1)
+        dC = np.stack([(dw - xw) / TW, (yw - xf) * (2 * np.pi * FC_LP), (yd - xl) / T2], 1)
+        m = alive[:, None]; dX = dX * m; dC = dC * m; dVF = dVF * alive
+        if not first: return dX, dC, dVF
+        info = dict(vsat_g=vsat / emj * rot, u=u, uu=uu, dw=dw, P=(vp * np.conj(ig)).real, Q=(vp * np.conj(ig)).imag, V=np.abs(vp), i=np.abs(ig),
+                    idc=ic.real, iqc=ic.imag, vc=np.abs(vsat), ilim=np.abs(idr + 1j * iqs) > I_MAX + 1e-12, vlim=mag > V_MAX)
+        return dX, dC, dVF, info
+
+    for k in range(ns):
+        Hf[:, k % L] = Cs[:, 1]
+        vA = Hv[rows, (k - Ni) % L]; fA = Hf[rows, (k - Ns) % L]
+        d1X, d1C, d1V, inf = stage(X, Cs, VF, vA, fA, 2 * k, k, first=True)
+        Hv[:, k % L] = np.where(alive, inf["vsat_g"], Hv[:, (k - 1) % L])
+        vB = Hv[rows, (k - Ni + 1) % L]; fB = Hf[rows, (k - Ns + 1) % L]; vM, fM = 0.5 * (vA + vB), 0.5 * (fA + fB)
+        cnt["uclip"] += alive & (np.abs(inf["uu"]) >= LIM) & (K > 0); cnt["ilim"] += alive & inf["ilim"]; cnt["vlim"] += alive & inf["vlim"]
+        imax = np.maximum(imax, np.where(alive, inf["i"], 0)); vmax = np.maximum(vmax, np.where(alive, inf["vc"], 0))
+        if k % nrec == 0:
+            REC["t"].append(tk[k])
+            for key in ("P", "Q", "V", "dw", "u", "i", "idc", "iqc", "vc"): REC[key].append(np.where(alive, inf[key], np.nan))
+        h = dt
+        d2X, d2C, d2V = stage(X + 0.5 * h * d1X, Cs + 0.5 * h * d1C, VF + 0.5 * h * d1V, vM, fM, 2 * k + 1, k)
+        d3X, d3C, d3V = stage(X + 0.5 * h * d2X, Cs + 0.5 * h * d2C, VF + 0.5 * h * d2V, vM, fM, 2 * k + 1, k)
+        d4X, d4C, d4V = stage(X + h * d3X, Cs + h * d3C, VF + h * d3V, vB, fB, 2 * k + 2, k)
+        X = X + h / 6 * (d1X + 2 * d2X + 2 * d3X + d4X); Cs = Cs + h / 6 * (d1C + 2 * d2C + 2 * d3C + d4C); VF = VF + h / 6 * (d1V + 2 * d2V + 2 * d3V + d4V)
+        over = np.where(np.abs(inf["dw"]) > stop_dw, over + 1, 0)
+        bad = alive & (~np.isfinite(X).all(1) | (over * dt > persist) | (np.hypot(X[:, 0], X[:, 1]) > 5) | (np.abs(X[:, 2] - d0) > 2 * np.pi))
+        if bad.any():
+            t_div[bad] = tk[k]; alive &= ~bad; X[bad] = np.nan_to_num(X[bad]); Cs[bad] = np.nan_to_num(Cs[bad]); VF[bad] = 0
+    out = {k: np.array(v) for k, v in REC.items()}
+    out.update(alive=alive, t_div=t_div, frac_uclip=cnt["uclip"] / ns, frac_ilim=cnt["ilim"] / ns, frac_vlim=cnt["vlim"] / ns,
+               peak_current=imax, peak_vconv=vmax, id0=id0, iq0=iq0, dt=dt)
+    return out

@@ -1,0 +1,27 @@
+[
+ {
+  "figure": "figN1_seeds.png",
+  "data": "results/N/N1_All_Runs.csv",
+  "description": "per-seed training objective and hold-out min zeta (corrected metric), medians as bars"
+ },
+ {
+  "figure": "figN1_convergence.png",
+  "data": "results/N/runs/N1_*.json (trace)",
+  "description": "DE convergence traces, 10 seeds per architecture"
+ },
+ {
+  "figure": "figN3_emt_vs_linear.png",
+  "data": "results/N/N3_EMT_timeseries.npz (keys *|L1|twin_dw, *|L1|lin_dw, t, t_lin)",
+  "description": "case L1 (SCR 1.25, 300 us): PLL frequency deviation, EMT vs linear, N1 DE winners A and B"
+ },
+ {
+  "figure": "figN2_fidelity.png",
+  "data": "results/N/N2_Model_Fidelity_Results.csv (hold_n_stable)",
+  "description": "stable hold-out conditions of the N1 DE winners under the L, L+C and LCL plant models (no retuning)"
+ },
+ {
+  "figure": "figN3_near_nyquist.png",
+  "data": "results/N/N3_delay_check.csv (SCR 5, first component per design/delay)",
+  "description": "damping of the near-Nyquist mode: EMT vs sampled-data vs continuous model; continuous value at 500 us is the root above 2.5 kHz excluded by the frozen rule"
+ }
+]

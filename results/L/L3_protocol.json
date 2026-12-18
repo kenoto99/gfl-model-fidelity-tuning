@@ -1,0 +1,78 @@
+{
+ "_declared": "2026-10-09, before any Phase-L optimisation run. Objective, training set, bounds, constraints, architectures and classes are IDENTICAL to Stage 4 (results/K/K4_config.json); nothing in the problem definition is changed. Only the optimisation budget, the number of seeds and the second optimiser are new.",
+ "architectures": [
+  "A_g",
+  "B_g+PLLfilter",
+  "C_g+Rv",
+  "D_g+pred",
+  "ALL_SSDCfree",
+  "E_ALL+fixedSSDC",
+  "F_ALL+SSDC",
+  "G_ALL+schedSSDC"
+ ],
+ "classes_full": {
+  "R": "all 8 architectures",
+  "P30A": "all 8 architectures",
+  "P30": "NOT re-optimised in Phase L (compute budget: 2 CPUs); the Stage-4 P30 runs (1000 evals x 3 seeds) are reported as-is. P30A (= P30 + the actuator-bandwidth requirement P4) is the performance class carried forward."
+ },
+ "optimiser_1": {
+  "method": "differential evolution rand/1/bin F=0.7 CR=0.9, population 24 (POP in K4_2_optimize.py; the value 20 written here before the run was a transcription error, corrected after review L6-8) (Stage-4 code de_run, unchanged)",
+  "budget_evals": 2000,
+  "seeds": [
+   11,
+   22,
+   33,
+   44,
+   55
+  ],
+  "note": "seeds 11/22/33 are the Stage-4 seeds re-run at double budget (the Stage-4 runs at 1000 evals are kept and compared as the objective-vs-budget check); 44/55 are new."
+ },
+ "optimiser_2": {
+  "method": "Nelder-Mead on the unit hypercube (scipy, adaptive), boundary handled by clipping + penalty 1 per unit of excursion",
+  "budget_evals_per_start": 250,
+  "starts": "the 5 DE winners (polish) + 3 random starts (seeds 101, 102, 103)",
+  "purpose": "complementary local search: does polishing move the DE optimum by more than the resolution? do random local starts find the same basin?"
+ },
+ "convergence_criteria": {
+  "plateau": "a run is PLATEAUED if its best-so-far objective improves by < 0.01 over the last 25 % of its budget",
+  "resolution": "the optimiser resolution for an architecture/class is the best-minus-worst spread over the 5 DE seeds; the Stage-4 figure was ~0.05",
+  "budget_sensitivity": "best objective at 1000 evals (Stage 4) vs 2000 evals (Phase L) per seed; a gain > 0.05 means the Stage-4 budget was insufficient"
+ },
+ "solver_tolerance_sensitivity": {
+  "what": "re-evaluate every DE/NM winner with Pade order n in {3, 5, 7, 9} and with the exact-delay root finder (K4_6 branch method) at the 25 training cases",
+  "pass": "J changes by < 0.005 between n = 5 and n = 7/9 and the exact-delay minimum damping differs by < 0.01 from the Pade-5 value"
+ },
+ "objective_noise": {
+  "what": "J at 20 random points within +-1 % of each winner (all design variables jointly)",
+  "report": "std and range of J; the 'noise' of the objective landscape at the optimum, to be compared with the resolution"
+ },
+ "independent_constraint_reverification": {
+  "what": "for every winner: limits inactive at all 25 training points (re-checked by the linearised operating point), effort <= 0.5 at all 25 cases, Class-P metrics recomputed with the nonlinear time-domain model (K_sim4 i_q* step at REF and WEAK: rise <= 30 ms, settling 5 % <= 60 ms) and the exact-delay PLL bandwidth",
+  "pass": "every declared constraint holds; a winner that fails any re-verified constraint is marked INFEASIBLE (post-verification) and excluded from the comparison"
+ },
+ "comparison": {
+  "pairing": "by seed (same seed -> same initial population draw structure) for each architecture pair within a class",
+  "primary_pairs": [
+   [
+    "F_ALL+SSDC",
+    "ALL_SSDCfree"
+   ],
+   [
+    "E_ALL+fixedSSDC",
+    "ALL_SSDCfree"
+   ],
+   [
+    "G_ALL+schedSSDC",
+    "ALL_SSDCfree"
+   ],
+   [
+    "ALL_SSDCfree",
+    "D_g+pred"
+   ]
+  ],
+  "statistics": "paired differences over 5 seeds: mean, median, min, max; Wilcoxon signed-rank (two-sided; with n = 5 the smallest attainable p is 0.0625, so p < 0.05 is unattainable and the test is reported as UNDERPOWERED by design); sign test; best-vs-best and median-vs-median differences",
+  "practical_threshold": "a difference in J is ENGINEERING-RELEVANT only if the median paired difference >= 0.05 (the Stage-4 optimiser resolution) AND the worst seed of the better architecture beats the best seed of the other (seed-robust)",
+  "fairness_audit": "identical budget per run irrespective of dimension (5-11 variables); dimension, number of fixed parameters, evaluation cost per run, feasibility rate and n_failed reported per architecture; the dimension handicap is ALSO tested by giving the lower-dimensional architecture the same wall-clock instead of the same evaluations (not done: evaluations are the budget unit, stated as a limitation)"
+ },
+ "_compute_note": "DE: 16 architecture/class combinations x 5 seeds x 2000 evaluations = 160 000 evaluations (~4 h on 2 CPUs). Written before launch."
+}

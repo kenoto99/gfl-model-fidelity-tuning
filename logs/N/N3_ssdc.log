@@ -1,0 +1,25 @@
+/home/claude/pkgN/src/N2_model.py:94: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=20000); r = np.linalg.norm(res(z))
+EMT batch 12 runs 161 s
+EMT ripple-free twins 8 154 s
+B_s3003_K1.07 L1 stable lin stable True eq True resp-mode True peak True nrmse dw/P 0.06723905950673358 0.17170205203229583
+B_s3003_K1.07 L2 stable lin stable True eq True resp-mode True peak True nrmse dw/P 0.07562958111984364 0.31515871576386406
+B_s3003_K1.07 L3 stable lin stable True eq True resp-mode None peak None nrmse dw/P None None
+B_s3003_K0 L1 stable lin stable True eq True resp-mode True peak True nrmse dw/P 0.06575605549422166 0.15363180249966504
+B_s3003_K0 L2 stable lin stable True eq True resp-mode True peak True nrmse dw/P 0.07491465564105874 0.17835410664568332
+B_s3003_K0 L3 stable lin stable True eq True resp-mode None peak None nrmse dw/P None None
+B_s3006_K0.74 L1 stable lin stable True eq True resp-mode True peak True nrmse dw/P 0.0733116647207146 0.15983364864867763
+B_s3006_K0.74 L2 stable lin stable True eq True resp-mode None peak True nrmse dw/P 0.09451463870608766 0.38590367773757495
+B_s3006_K0.74 L3 stable lin stable True eq True resp-mode None peak None nrmse dw/P None None
+B_s3006_K0 L1 stable lin stable True eq True resp-mode True peak True nrmse dw/P 0.0757703773687792 0.1783216312575837
+B_s3006_K0 L2 stable lin stable True eq True resp-mode None peak True nrmse dw/P 0.09159315120511431 0.16379047239992395
+B_s3006_K0 L3 stable lin stable True eq True resp-mode None peak None nrmse dw/P None None
+sens B_s3003_K1.07 50 avg stable 299.9412938280039 0.0005148498717230332
+sens B_s3003_K1.07 100 avg stable 499.99999999999994 0.08808982195006933
+sens B_s3003_K1.07 200 avg stable 299.5548342590891 0.0014312502275323966
+sens B_s3003_K1.07 100 inst stable 5.700582670154081 0.4116766135178059
+sens B_s3003_K0 50 avg stable 299.6412135713991 -0.0001617468325830816
+sens B_s3003_K0 100 avg stable 499.99999999999994 -8.470933422215685e-05
+sens B_s3003_K0 200 avg stable 299.9878709194354 -0.00011090636790617625
+sens B_s3003_K0 100 inst stable 5.696148413726299 0.4128747474447349

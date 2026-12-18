@@ -1,0 +1,2 @@
+N1_A_SF_ALL_DE_s3005 LCL_p, as implemented (R_v absolute): valid 192/192, well-posed 30, stable 0, median rho 1.0190, nominal-case rho 1.0190; worst well-posed cases (zeta, f Hz): [(-1.0, 1896), (-1.0, 1909), (-1.0, 1896)]  [1s]
+N1_A_SF_ALL_DE_s3005 LCL_p, R_v scaled by X1/X_f = 0.10/0.15: valid 192/192, well-posed 162, stable 18, median rho 0.9078, nominal-case rho 0.9078; worst well-posed cases (zeta, f Hz): [(-1.0, 1901), (-1.0, 1394), (-1.0, 1252)]  [2s]

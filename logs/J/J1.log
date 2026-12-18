@@ -1,0 +1,108 @@
+{
+ "C1_pcc_voltage_elimination": {
+  "max_abs_error": 7.444291678311382e-15,
+  "n_random_states": 20,
+  "statement": "v_pcc computed in core() equals E + (R_g + jX_g) i + (X_g/w_b) di/dt for random non-equilibrium states"
+ },
+ "C2_power_convention_balance": "4 rows",
+ "C3_stiff_grid_eigenvalues": {
+  "SCR": 1000.0,
+  "eigenvalues": [
+   [
+    -1126.9890705538771,
+    0.0
+   ],
+   [
+    -1126.1570454828684,
+    0.0
+   ],
+   [
+    -140.1199661797482,
+    0.0
+   ],
+   [
+    -140.11673419223146,
+    0.0
+   ],
+   [
+    -109.9429708539696,
+    190.55295092879842
+   ],
+   [
+    -109.9429708539696,
+    -190.55295092879842
+   ]
+  ],
+  "expected_current_loop": [
+   -1256.6370614359173,
+   -125.66370614359172
+  ],
+  "expected_PLL": [
+   -109.95574287564276,
+   190.44893324459284
+  ],
+  "nearest_to_PLL": [
+   -109.9429708539696,
+   190.55295092879842
+  ],
+  "note": "with feed-forward and decoupling, the current loop reduces to alpha_c/(s) * (s+w_z)/s ... closed loop poles -alpha_c and -w_z (double, d and q)"
+ },
+ "C4_dq_to_abc_mapping": {
+  "cases": [
+   {
+    "SCR": 1.4,
+    "critical_mode": [
+     -16.27613302893452,
+     246.8587215140683
+    ],
+    "f_dq_Hz": 39.28878577430958,
+    "predicted_abc_Hz": [
+     10.71121422569042,
+     89.28878577430959
+    ],
+    "fft_peaks_Hz_relative_amplitude": [
+     [
+      89.263916015625,
+      1.0
+     ],
+     [
+      10.68115234375,
+      0.9982675911201863
+     ]
+    ]
+   },
+   {
+    "SCR": 2.0,
+    "critical_mode": [
+     -70.05394464790308,
+     242.74359878650742
+    ],
+    "f_dq_Hz": 38.633843650788464,
+    "predicted_abc_Hz": [
+     11.366156349211536,
+     88.63384365078846
+    ],
+    "fft_peaks_Hz_relative_amplitude": [
+     [
+      88.653564453125,
+      1.0
+     ],
+     [
+      12.20703125,
+      0.9564445693695856
+     ]
+    ]
+   }
+  ],
+  "method": "nonlinear open-loop simulation, 10 ms 1 % grid-voltage dip, phase-a current deviation i_a = Re((i - i0) e^{j w0 t}), Hann window, zero-padded FFT; resolution limited by the ~0.7 s record (~1.4 Hz)"
+ },
+ "C5a_pade_phase_error": "20 rows",
+ "C5b_pade1_reproduces_phaseB": 0.0,
+ "C5c_pade_order_convergence": "12 rows",
+ "C6_operating_point": "6 rows",
+ "C7_decoupling_frequency": {
+  "note": "decoupling term j*X_f*i^c uses the nominal frequency; the exact term is j*X_f*(1+dw)*i^c. The largest |dw| in any non-diverged Phase F sag run bounds the neglected voltage term by |dw|*X_f*|i|.",
+  "largest_stable_dw_pu": 0.03257798046008799,
+  "neglected_voltage_pu_bound": 0.005038184678152606
+ }
+}

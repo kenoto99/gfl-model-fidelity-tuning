@@ -1,0 +1,30 @@
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+ALL_SSDCfree|R 1.25 switches [(100, 38.2, 8.5), (380, 8.6, 114.8), (420, 117.2, 83.0)] exact max diff 7.3e-11
+ALL_SSDCfree|R 3.0 switches [(90, 22.4, 4.6), (430, 3.9, 86.3)] exact max diff 1.1e-10
+F_ALL+SSDC|R 1.25 switches [(300, 39.2, 10.1), (430, 10.1, 66.9)] exact max diff 2.5e-11
+F_ALL+SSDC|R 3.0 switches [(100, 26.2, 7.4), (520, 6.8, 85.8)] exact max diff 4.8e-11
+G_ALL+schedSSDC|R 1.25 switches [] exact max diff 7.7e-11
+G_ALL+schedSSDC|R 3.0 switches [(400, 6.1, 9.8)] exact max diff 1.2e-09
+ALL_SSDCfree|P30 1.25 switches [(170, 19.1, 2.5), (230, 2.3, 96.3), (450, 171.6, 107.9)] exact max diff 2.2e-10
+ALL_SSDCfree|P30 3.0 switches [(450, 3.1, 180.9)] exact max diff 4.3e-11
+F_ALL+SSDC|P30 1.25 switches [(120, 24.9, 3.3), (240, 3.0, 123.5), (430, 170.7, 107.6)] exact max diff 2.5e-10
+F_ALL+SSDC|P30 3.0 switches [] exact max diff 3.0e-11
+G_ALL+schedSSDC|P30 1.25 switches [(240, 36.5, 183.6), (440, 121.3, 66.8)] exact max diff 5.4e-11
+G_ALL+schedSSDC|P30 3.0 switches [(260, 7.8, 0.5), (330, 0.5, 181.2)] exact max diff 9.0e-11
+ALL_SSDCfree|P30A 1.25 switches [(270, 4.5, 139.9), (400, 155.8, 102.1)] exact max diff 5.8e-10
+ALL_SSDCfree|P30A 3.0 switches [(590, 201.7, 158.7)] exact max diff 2.3e-11
+F_ALL+SSDC|P30A 1.25 switches [(270, 3.4, 179.8), (400, 168.1, 96.3)] exact max diff 6.0e-11
+F_ALL+SSDC|P30A 3.0 switches [(450, 65.9, 211.8), (590, 205.0, 159.1)] exact max diff 8.5e-12
+C_W_F5_g+all 1.25 switches [(400, 7.1, 99.4)] exact max diff 1.5e-09
+C_W_F5_g+all 3.0 switches [(350, 12.0, 127.2)] exact max diff 8.0e-10
+C_W_S3_all+SSDC_sat 1.25 switches [(430, 4.1, 128.8)] exact max diff 1.1e-10
+C_W_S3_all+SSDC_sat 3.0 switches [(310, 3.2, 166.8)] exact max diff 1.1e-10
+C_W_F5P_g+all_perf 1.25 switches [(300, 16.9, 20.8), (400, 23.1, 115.2)] exact max diff 5.0e-10
+C_W_F5P_g+all_perf 3.0 switches [(360, 10.4, 150.0)] exact max diff 1.5e-10
+C_W_S3P_all+SSDC_sat_perf 1.25 switches [(360, 7.5, 190.7), (370, 190.7, 111.2)] exact max diff 7.8e-11
+C_W_S3P_all+SSDC_sat_perf 3.0 switches [(290, 2.1, 77.0), (330, 137.7, 225.0), (390, 221.8, 189.4)] exact max diff 4.6e-11
+C_B4_Rff_g0.75+SSDC 1.25 switches [(470, 4.7, 82.0)] exact max diff 2.9e-10
+C_B4_Rff_g0.75+SSDC 3.0 switches [(380, 5.1, 70.5), (580, 69.2, 135.9)] exact max diff 3.8e-11
+wall 1.9884679317474365

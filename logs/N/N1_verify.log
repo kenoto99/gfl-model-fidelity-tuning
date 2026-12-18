@@ -1,0 +1,23 @@
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+SF_ALL|DE|s3005 completeness done
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+SF_ALL|DE|s3005 hold-out RHP done
+SF_ALL|CMA|s4006 completeness done
+SF_ALL|CMA|s4006 hold-out RHP done
+SSDC_F|DE|s3007 completeness done
+SSDC_F|DE|s3007 hold-out RHP done
+SSDC_F|CMA|s4009 completeness done
+SSDC_F|CMA|s4009 hold-out RHP done
+SF_PLEAD|DE|s3005 completeness done
+SF_PLEAD|DE|s3005 hold-out RHP done
+SF_PLUS|DE|s3008 completeness done
+SF_PLUS|DE|s3008 hold-out RHP done
+SF_ALL random designs done
+SSDC_F random designs done
+SF_PLEAD random designs done
+SF_PLUS random designs done
+{'winners': ['SF_ALL|DE|s3005', 'SF_ALL|CMA|s4006', 'SSDC_F|DE|s3007', 'SSDC_F|CMA|s4009', 'SF_PLEAD|DE|s3005', 'SF_PLUS|DE|s3008'], 'completeness_checks': 568, 'count_mismatch': 4, 'metric_changing': 0, 'skipped_illposed': 0, 'holdout_rhp_checks': 1152, 'holdout_rhp_inconsistent': 0, 'discrete_lt1k': {'n': 62, 'within_tol': 37}, 'discrete_1_2p5k': {'n': 6, 'max_dzeta': np.float64(0.13007578876822434), 'max_df_rel': np.float64(0.16601787720282243)}}

@@ -1,0 +1,25 @@
+parameter,symbol,value,unit,class,source,note
+converter-side (L and C models) filter reactance,X_f,0.15,pu,assumed (inherited),Phase A model (vsc_model.py DEFAULTS); kept for every Phase K-N model,reference L-filter plant of Phases A-M
+filter resistance,R_f,0.005,pu,assumed (inherited),Phase A model,
+grid Thevenin impedance,Z_g = 1/SCR; X/R = 10,pu,derived,SCR and X/R are case parameters (training SCR 1.25-4.5; hold-out 1.1-5; X/R 3-30 in H3),,
+per-unit base,"S_b 1 MVA, V_LL 690 V, f_0 50 Hz",-,assumed (inherited),Phase L EMT (L2_emt.py); only the EMT uses SI values,,
+shunt capacitor at the PCC (C models),B_c = w_0 C Z_b,0.05,pu,published design rule,"Liserre, Blaabjerg, Hansen, IEEE Trans. Ind. Appl. 41(5) 1281-1291, 2005, DOI 10.1109/TIA.2005.853373: capacitor limited to about 5 % of the rated reactive power",upper end of the published range; C05 model
+shunt capacitor (lower values),B_c,0.01; 0.02,pu,assumed (illustrative),"small filter capacitors, cable charging and transformer stray capacitance of a plant collector are of this order; no single published value",C01 / C02 models; sensitivity only
+LCL converter-side reactance,X_1,0.10,pu,derived,"chosen so that X_1 + X_2 = 0.15 = the reference L (identical fundamental-frequency coupling to the grid); ratio X_2/X_1 = 0.5 within the range used in LCL designs (Liserre 2005; Reznik, Simoes, Al-Durra, Muyeen, IEEE Trans. Ind. Appl. 50(2) 1225-1232, 2014, DOI 10.1109/TIA.2013.2274612)",the controller's inductance parameter is X_1 (K_pi = 2 pi f_c L_1)
+LCL grid-side reactance,X_2,0.05,pu,derived,as above,uncertainty +-30 % in LCL_p_X2-30 / +30
+LCL filter capacitor,B_c,0.05,pu,published design rule,Liserre 2005 (5 % rule),uncertainty +-30 % in LCL_p_Bc-30 / +30
+LCL inductor resistances,R_1; R_2,R_f X_1/X_f; R_f X_2/X_f,pu,derived,same resistance per unit reactance as the reference filter,
+passive damping resistor (series with C),R_d,0.3,pu,derived,"Liserre 2005 rule: R_d about one third of the capacitor impedance at the resonance; X_C(f_res) = 1/(B_c w_res/w_0) = 1/(0.05 x 24.5) = 0.82 pu -> 0.27 pu, rounded to 0.3",LCL_p; R_d = 0 in LCL_p0
+undamped LCL resonance (textbook; stiff grid),f_res,1225,Hz,derived,f_res = (f_0) sqrt((X_1 + X_2)/(X_1 X_2 B_c)) = 50 sqrt(0.15/(0.1 x 0.05 x 0.05)) = 1225 Hz; verified against the eigenvalues of the lossless network (N2_model.f_res_Hz),between 10 f_0 = 500 Hz and f_s/2 = 2.5 kHz (Liserre 2005 placement rule)
+LCL resonance with the grid inductance,f_res(SCR),748 (SCR 1.25); 794 (SCR 3); 837 (SCR 5),Hz,derived,(L_2 + L_g) replaces L_2: f = f_0 sqrt((X_1 + X_2 + X_g)/(X_1 (X_2 + X_g) B_c)),the textbook value over-estimates the in-grid resonance by 46-64 %
+L + C resonance with the grid inductance,f_res(SCR),629/696/765 (B_c 0.05); 1407/1556/1710 (B_c 0.01),Hz,derived,f = f_0 sqrt((X_f + X_g)/(X_f X_g B_c)),C05 / C01 models at SCR 1.25 / 3 / 5
+switching and sampling frequency,f_s,5000,Hz,assumed (inherited),Phase L EMT choice (SPWM carrier = sampling); sets the Nyquist frequency f_N = 2.5 kHz of the admissible mode set,
+inner (computation + PWM) delay,T_di,100-600,us,case parameter,training 100-450 us; hold-out 50-600 us; EMT = 1.5 T_s = 300 us,
+SSDC delay,T_d,1.0,ms,assumed (inherited),Phases B-M,hold-out H5: 0.5 and 2.0 ms
+current limit; voltage limit,I_max; V_max,1.1; 1.25,pu,assumed (inherited),Phases A-M,
+capacitor-current active-damping gain,K_ad,"[-3, 3] (optimised)",pu (V/A on the project base),design variable,"O2 protocol; bound widened from [0, 2] after the declared pre-scan (O_change_log 23:30)",v_cmd -= K_ad i_c; the sign that damps depends on the current-sensor location
+capacitor-current measurement,i_c = i_1 - i_2,"sampled at the carrier valley, 5 kHz",-,assumed (implementation),same sampling and computation delay as the current loop (no ideal measurement); O_sampled / O_emt,a capacitor-current sensor is equivalent to i_1 - i_2 in the model
+current-sensor location,isens,i1 (converter side) or i2 (grid side),-,design alternative,"O2.5 attribution; i2 + capacitor-current feedback is the textbook single-loop configuration (Wang et al. ECCE 2014, DOI 10.1109/ECCE.2014.6953417; TPEL 2016, DOI 10.1109/TPEL.2015.2411851)",controller inductance X1 (i1) or X1 + X2 (i2)
+current-loop bandwidth lower bound (O2),f_c min,20,Hz,protocol,O0 protocol (the N2b 100 Hz bound was binding),
+"critical LCL resonance (grid-current feedback, 1.5 T_s delay)",f_s/6,833,Hz,published analytical condition,"Wang, Blaabjerg, Loh ECCE 2014 (stable without damping iff w_res > w_s/6)",project LCL_p0 in-grid resonance 748-837 Hz (SCR 1.25-5) lies at or below f_s/6 -> undamped grid-current control expected unstable; converter-current control the opposite region (not verified from a primary source in Phase O)
+sampling period,T_s,200,us,assumed (inherited),Phase L EMT,also 100 us in the switching-frequency sensitivity and the Wang benchmark (published 10 kHz)

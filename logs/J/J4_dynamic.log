@@ -1,0 +1,8 @@
+/home/claude/pkgJ/src/J4_dynamic.py:53: RuntimeWarning: Mean of empty slice
+  pre = (tr > t1 - 0.1) & (tr < t1); P_pre = np.nanmean(P[pre]) if pre.any() else np.nan
+/home/claude/pkgJ/src/J4_dynamic.py:53: RuntimeWarning: Mean of empty slice
+  pre = (tr > t1 - 0.1) & (tr < t1); P_pre = np.nanmean(P[pre]) if pre.any() else np.nan
+/home/claude/pkgJ/src/J4_model.py:123: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  s = fsolve(lambda z: self.core(z, w0)[0], x, xtol=1e-14)
+runs 230 wall 468.6830401420593

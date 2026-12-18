@@ -1,0 +1,121 @@
+config,delay_us,boundary,note,ap_plus,ap_minus
+full_g1.0|ORIG,0,1.1899315581670131,,0,2
+full_g1.0|ORIG,100,1.2581359314378446,,0,2
+full_g1.0|ORIG,150,1.2958432780601803,,0,2
+full_g1.0|ORIG,200,1.3361718258365034,,0,2
+full_g1.0|ORIG,300,1.425599651552656,,0,2
+full_g1.0|ORIG,450,1.5869945476931113,,0,2
+full_g1.0|R_ff,0,,stable on whole grid (<= 1.05),,
+full_g1.0|R_ff,100,,stable on whole grid (<= 1.05),,
+full_g1.0|R_ff,150,,stable on whole grid (<= 1.05),,
+full_g1.0|R_ff,200,,stable on whole grid (<= 1.05),,
+full_g1.0|R_ff,300,,stable on whole grid (<= 1.05),,
+full_g1.0|R_ff,450,,stable on whole grid (<= 1.05),,
+full_g0.75|ORIG,0,1.6347857588614336,,0,2
+full_g0.75|ORIG,100,1.7093079271191167,,0,2
+full_g0.75|ORIG,150,1.748813422162653,,0,2
+full_g0.75|ORIG,200,1.7898322252328078,,0,2
+full_g0.75|ORIG,300,1.8766479261663025,,0,2
+full_g0.75|ORIG,450,2.0194123422264996,,0,2
+full_g0.75|R_ff,0,,stable on whole grid (<= 1.05),,
+full_g0.75|R_ff,100,,stable on whole grid (<= 1.05),,
+full_g0.75|R_ff,150,,stable on whole grid (<= 1.05),,
+full_g0.75|R_ff,200,,stable on whole grid (<= 1.05),,
+full_g0.75|R_ff,300,,stable on whole grid (<= 1.05),,
+full_g0.75|R_ff,450,,stable on whole grid (<= 1.05),,
+full_g0.5|ORIG,0,2.0171509815193063,,0,2
+full_g0.5|ORIG,100,2.090606979593138,,0,2
+full_g0.5|ORIG,150,2.129200193419653,,0,2
+full_g0.5|ORIG,200,2.169075091208682,,0,2
+full_g0.5|ORIG,300,2.2527889345985206,,0,2
+full_g0.5|ORIG,450,2.3887796687630103,,0,2
+full_g0.5|R_ff,0,,stable on whole grid (<= 1.05),,
+full_g0.5|R_ff,100,,stable on whole grid (<= 1.05),,
+full_g0.5|R_ff,150,,stable on whole grid (<= 1.05),,
+full_g0.5|R_ff,200,,stable on whole grid (<= 1.05),,
+full_g0.5|R_ff,300,,stable on whole grid (<= 1.05),,
+full_g0.5|R_ff,450,,stable on whole grid (<= 1.05),,
+full_g0.25|ORIG,0,2.3678987946119383,,0,2
+full_g0.25|ORIG,100,2.4400858242740355,,0,2
+full_g0.25|ORIG,150,2.4778444009813025,,0,2
+full_g0.25|ORIG,200,2.516754581143346,,0,2
+full_g0.25|ORIG,300,2.598170135385969,,0,2
+full_g0.25|ORIG,450,2.729735898806316,,0,2
+full_g0.25|R_ff,0,,stable on whole grid (<= 1.05),,
+full_g0.25|R_ff,100,,stable on whole grid (<= 1.05),,
+full_g0.25|R_ff,150,,stable on whole grid (<= 1.05),,
+full_g0.25|R_ff,200,,stable on whole grid (<= 1.05),,
+full_g0.25|R_ff,300,,stable on whole grid (<= 1.05),,
+full_g0.25|R_ff,450,,stable on whole grid (<= 1.05),,
+filt_50Hz|ORIG,0,,unstable at SCR 3.0,,
+filt_50Hz|ORIG,100,,unstable at SCR 3.0,,
+filt_50Hz|ORIG,150,,unstable at SCR 3.0,,
+filt_50Hz|ORIG,200,,unstable at SCR 3.0,,
+filt_50Hz|ORIG,300,,unstable at SCR 3.0,,
+filt_50Hz|ORIG,450,,unstable at SCR 3.0,,
+filt_50Hz|R_ff,0,,stable on whole grid (<= 1.05),,
+filt_50Hz|R_ff,100,,stable on whole grid (<= 1.05),,
+filt_50Hz|R_ff,150,,stable on whole grid (<= 1.05),,
+filt_50Hz|R_ff,200,,stable on whole grid (<= 1.05),,
+filt_50Hz|R_ff,300,,stable on whole grid (<= 1.05),,
+filt_50Hz|R_ff,450,,stable on whole grid (<= 1.05),,
+filt_100Hz|ORIG,0,2.5410959581386363,,0,2
+filt_100Hz|ORIG,100,2.7101022336558533,,0,2
+filt_100Hz|ORIG,150,2.7989247197367506,,0,2
+filt_100Hz|ORIG,200,2.8909222521526132,,0,2
+filt_100Hz|ORIG,300,,unstable at SCR 3.0,,
+filt_100Hz|ORIG,450,,unstable at SCR 3.0,,
+filt_100Hz|R_ff,0,,stable on whole grid (<= 1.05),,
+filt_100Hz|R_ff,100,,stable on whole grid (<= 1.05),,
+filt_100Hz|R_ff,150,,stable on whole grid (<= 1.05),,
+filt_100Hz|R_ff,200,,stable on whole grid (<= 1.05),,
+filt_100Hz|R_ff,300,,stable on whole grid (<= 1.05),,
+filt_100Hz|R_ff,450,,stable on whole grid (<= 1.05),,
+filt_200Hz|ORIG,0,1.8343459912135958,,0,2
+filt_200Hz|ORIG,100,2.0090812001939464,,0,2
+filt_200Hz|ORIG,150,2.1023100232476573,,0,2
+filt_200Hz|ORIG,200,2.1998936775202136,,0,2
+filt_200Hz|ORIG,300,2.409892903529244,,0,2
+filt_200Hz|ORIG,450,2.770714746161918,,0,2
+filt_200Hz|R_ff,0,,stable on whole grid (<= 1.05),,
+filt_200Hz|R_ff,100,,stable on whole grid (<= 1.05),,
+filt_200Hz|R_ff,150,,stable on whole grid (<= 1.05),,
+filt_200Hz|R_ff,200,,stable on whole grid (<= 1.05),,
+filt_200Hz|R_ff,300,,stable on whole grid (<= 1.05),,
+filt_200Hz|R_ff,450,,stable on whole grid (<= 1.05),,
+filt_400Hz|ORIG,0,1.381865570883709,,0,2
+filt_400Hz|ORIG,100,1.5057921253863402,,0,2
+filt_400Hz|ORIG,150,1.5766205805175932,,0,2
+filt_400Hz|ORIG,200,1.6539282789817271,,0,2
+filt_400Hz|ORIG,300,1.830033972199595,,0,2
+filt_400Hz|ORIG,450,2.1586347902519347,,0,2
+filt_400Hz|R_ff,0,,stable on whole grid (<= 1.05),,
+filt_400Hz|R_ff,100,,stable on whole grid (<= 1.05),,
+filt_400Hz|R_ff,150,,stable on whole grid (<= 1.05),,
+filt_400Hz|R_ff,200,,stable on whole grid (<= 1.05),,
+filt_400Hz|R_ff,300,,stable on whole grid (<= 1.05),,
+filt_400Hz|R_ff,450,,stable on whole grid (<= 1.05),,
+filt_800Hz|ORIG,0,1.2607143243102914,,0,2
+filt_800Hz|ORIG,100,1.3473192408467083,,0,2
+filt_800Hz|ORIG,150,1.3963591558200903,,0,2
+filt_800Hz|ORIG,200,1.4497456805428204,,0,2
+filt_800Hz|ORIG,300,1.5721939042339919,,0,2
+filt_800Hz|ORIG,450,1.8091544096858978,,0,2
+filt_800Hz|R_ff,0,,stable on whole grid (<= 1.05),,
+filt_800Hz|R_ff,100,,stable on whole grid (<= 1.05),,
+filt_800Hz|R_ff,150,,stable on whole grid (<= 1.05),,
+filt_800Hz|R_ff,200,,stable on whole grid (<= 1.05),,
+filt_800Hz|R_ff,300,,stable on whole grid (<= 1.05),,
+filt_800Hz|R_ff,450,,stable on whole grid (<= 1.05),,
+off|ORIG,0,2.70045132148018,,0,2
+off|ORIG,100,2.771800437875503,,0,2
+off|ORIG,150,2.8090091308132488,,0,2
+off|ORIG,200,2.8472987058145804,,0,2
+off|ORIG,300,2.927150437329705,,0,2
+off|ORIG,450,,unstable at SCR 3.0,,
+off|R_ff,0,,stable on whole grid (<= 1.05),,
+off|R_ff,100,,stable on whole grid (<= 1.05),,
+off|R_ff,150,,stable on whole grid (<= 1.05),,
+off|R_ff,200,,stable on whole grid (<= 1.05),,
+off|R_ff,300,,stable on whole grid (<= 1.05),,
+off|R_ff,450,,stable on whole grid (<= 1.05),,

@@ -1,0 +1,106 @@
+{
+ "description": "Discrepancy check found during the Phase D-F work: report A \u00a74 states \"no equilibrium exists below SCR ~ 1.1 (power-transfer limit)\".\nThe Phase A scan simply started at SCR 1.10 (phaseA.py), so that sentence was not supported by the scan.\n\nANALYTICALLY DERIVED: with i = 1 pu injected in phase with v_pcc (i_q* = 0 in the PLL frame) the PCC voltage satisfies\n    V e^{j th} = E + Z_g e^{j th}   =>   |V - Z_g| = E,   V = |Z_g| cos(psi) + sqrt(E^2 - |Z_g|^2 sin^2(psi)),   psi = atan(X/R),\nwhich has a real solution only if |Z_g| sin(psi) <= E, i.e. SCR >= sin(psi)/E = 0.995 for X/R = 10.\nNEWLY COMPUTED: the numerical equilibrium (vsc_model.equilibrium) is compared with the formula on a grid down to that limit.\nWrites results/phaseA_equilibrium_erratum.json.  Original Phase A files are not modified.",
+ "scr_existence_limit_analytic": 0.9950371902099892,
+ "rows": [
+  {
+   "SCR": 1.3,
+   "equilibrium_found_numerically": true,
+   "V_pcc_numerical": 0.7200804413303916,
+   "V_pcc_formula": 0.7200804413303916,
+   "delta0_deg": 49.943768202293974,
+   "abs_diff": 0.0,
+   "PLL_and_controller_mode_classification_defined": true
+  },
+  {
+   "SCR": 1.2,
+   "equilibrium_found_numerically": true,
+   "V_pcc_numerical": 0.6418752588234947,
+   "V_pcc_formula": 0.6418752588234952,
+   "delta0_deg": 56.0164061397377,
+   "abs_diff": 4.440892098500626e-16,
+   "PLL_and_controller_mode_classification_defined": true
+  },
+  {
+   "SCR": 1.1,
+   "equilibrium_found_numerically": true,
+   "V_pcc_numerical": 0.51676339837872,
+   "V_pcc_formula": 0.5167633983787202,
+   "delta0_deg": 64.76667645422386,
+   "abs_diff": 2.220446049250313e-16,
+   "PLL_and_controller_mode_classification_defined": true
+  },
+  {
+   "SCR": 1.05,
+   "equilibrium_found_numerically": true,
+   "V_pcc_numerical": 0.4140631313442171,
+   "V_pcc_formula": 0.4140631313442173,
+   "delta0_deg": 71.37954284500829,
+   "abs_diff": 2.220446049250313e-16,
+   "PLL_and_controller_mode_classification_defined": false
+  },
+  {
+   "SCR": 1.02,
+   "equilibrium_found_numerically": true,
+   "V_pcc_numerical": 0.3174338639674894,
+   "V_pcc_formula": 0.3174338639674893,
+   "delta0_deg": 77.29794470493924,
+   "abs_diff": 1.1102230246251565e-16,
+   "PLL_and_controller_mode_classification_defined": false
+  },
+  {
+   "SCR": 1.0,
+   "equilibrium_found_numerically": true,
+   "V_pcc_numerical": 0.1990074380419989,
+   "V_pcc_formula": 0.19900743804199778,
+   "delta0_deg": 84.28940686250029,
+   "abs_diff": 1.1379786002407855e-15,
+   "PLL_and_controller_mode_classification_defined": false
+  },
+  {
+   "SCR": 0.998,
+   "equilibrium_found_numerically": true,
+   "V_pcc_numerical": 0.17670105452110413,
+   "V_pcc_formula": 0.1767010545211033,
+   "delta0_deg": 85.58397273425707,
+   "abs_diff": 8.326672684688674e-16,
+   "PLL_and_controller_mode_classification_defined": false
+  },
+  {
+   "SCR": 0.996,
+   "equilibrium_found_numerically": true,
+   "V_pcc_numerical": 0.143862614971271,
+   "V_pcc_formula": 0.1438626149712718,
+   "delta0_deg": 87.48050673809716,
+   "abs_diff": 8.049116928532385e-16,
+   "PLL_and_controller_mode_classification_defined": false
+  },
+  {
+   "SCR": 0.994,
+   "equilibrium_found_numerically": false,
+   "V_pcc_numerical": null,
+   "V_pcc_formula": null,
+   "delta0_deg": null,
+   "abs_diff": null,
+   "PLL_and_controller_mode_classification_defined": null
+  },
+  {
+   "SCR": 0.99,
+   "equilibrium_found_numerically": false,
+   "V_pcc_numerical": null,
+   "V_pcc_formula": null,
+   "delta0_deg": null,
+   "abs_diff": null,
+   "PLL_and_controller_mode_classification_defined": null
+  },
+  {
+   "SCR": 0.98,
+   "equilibrium_found_numerically": false,
+   "V_pcc_numerical": null,
+   "V_pcc_formula": null,
+   "delta0_deg": null,
+   "abs_diff": null,
+   "PLL_and_controller_mode_classification_defined": null
+  }
+ ],
+ "note": "Where PLL_and_controller_mode_classification_defined is False, the Phase B/C mode classification (closed-loop PLL mode below 80 Hz with Im > 150 rad/s at K = 0.825) does not apply, so no adaptive design is defined there."
+}

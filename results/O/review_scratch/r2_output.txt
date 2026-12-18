@@ -1,0 +1,51 @@
+O1 designs: ['O1_A_s6003', 'O1_B_s6003', 'O1_C_s6004', 'O1_D_s6005']
+O2 designs: ['O2_B2_LCL_s8002', 'O2_B1_LCL_s8001', 'O2_A_LCLp_s8004']
+twin xd 0.0: 55 s
+
+O2-B2 SCR 3.0 T_di 300 us (m 1 f 0.0) eq_res 2.2e-16 rho 0.99968 zeta_min 0.3611 @ 2153 Hz zeta_lf 0.385
+   pre-event offset max 0.0028 pu; NRMSE id 0.0344 iq 0.0055 vq 0.0373; peak dev twin [0.00323543 0.0053078  0.00771325]; twin alive True
+   twin matrix-pencil components (f, zeta, amp) -> nearest A_d mode (f, zeta):
+         26.5 Hz z 0.7797 amp 0.0240 ->     19.6 Hz z 0.6664  MISS
+         40.0 Hz z 0.4602 amp 0.0103 ->     33.5 Hz z 0.4231  MISS
+   A_d lightly-damped modes (zeta<0.35): []
+
+O2-B1 SCR 3.0 T_di 300 us (m 1 f 0.0) eq_res 4.0e-16 rho 0.99960 zeta_min 0.3223 @ 2378 Hz zeta_lf 0.443
+   pre-event offset max 0.0025 pu; NRMSE id 0.0267 iq 0.0069 vq 0.0388; peak dev twin [0.0040146  0.00398236 0.00799537]; twin alive True
+   twin matrix-pencil components (f, zeta, amp) -> nearest A_d mode (f, zeta):
+         26.6 Hz z 0.4310 amp 0.0079 ->     24.9 Hz z 0.4997  MISS
+         35.8 Hz z 0.6734 amp 0.0064 ->     41.5 Hz z 0.5233  MISS
+         19.6 Hz z 0.9894 amp 0.0049 ->     20.9 Hz z 0.9885  MISS
+   A_d lightly-damped modes (zeta<0.35): [(2377.7, 0.3223)]
+
+O2-B2 SIGNFLIP(twin K_ad=+0.885) SCR 3.0 T_di 300 us (m 1 f 0.0) eq_res 2.2e-16 rho 0.99968 zeta_min 0.3611 @ 2153 Hz zeta_lf 0.385
+   pre-event offset max 2.3903 pu; NRMSE id 0.6396 iq 0.6220 vq 0.6493; peak dev twin [0.16720563 0.17397173 1.36399461]; twin alive True
+   twin matrix-pencil components (f, zeta, amp) -> nearest A_d mode (f, zeta):
+       1099.1 Hz z -0.0000 amp 0.6216 ->    852.3 Hz z 0.4126  MISS
+       2198.2 Hz z 0.0000 amp 0.0747 ->   2153.1 Hz z 0.3611  MISS
+   A_d lightly-damped modes (zeta<0.35): []
+twin xd 1.5: 54 s
+
+O1-A O1_A_s6003 SCR 1.25 T_di 600 us (m 2 f 0.49999999999999956) eq_res 2.0e-13 rho 0.99960 zeta_min 0.3075 @ 2478 Hz zeta_lf 0.480
+   pre-event offset max 0.0000 pu; NRMSE id 0.0061 iq 0.0065 vq 0.0044; peak dev twin [0.00383384 0.00188038 0.00829175]; twin alive True
+   twin matrix-pencil components (f, zeta, amp) -> nearest A_d mode (f, zeta):
+         27.6 Hz z 0.5374 amp 0.0115 ->     29.2 Hz z 0.5748  MISS
+         94.0 Hz z 0.5010 amp 0.0026 ->     96.6 Hz z 0.4879  OK
+         19.9 Hz z 0.0331 amp 0.0007 ->     10.8 Hz z 0.4796  MISS
+   A_d lightly-damped modes (zeta<0.35): [(2477.8, 0.3075)]
+
+O1-A O1_A_s6003 SCR 5.0 T_di 600 us (m 2 f 0.49999999999999956) eq_res 1.9e-15 rho 0.99960 zeta_min 0.3473 @ 291 Hz zeta_lf 0.701
+   pre-event offset max 0.0001 pu; NRMSE id 0.0055 iq 0.0004 vq 0.0005; peak dev twin [0.00262533 0.00662567 0.01223471]; twin alive True
+   twin matrix-pencil components (f, zeta, amp) -> nearest A_d mode (f, zeta):
+          8.6 Hz z 0.7008 amp 0.0090 ->      8.8 Hz z 0.7006  OK
+         29.3 Hz z 0.9072 amp 0.0051 ->     29.0 Hz z 0.9095  OK
+        208.6 Hz z 0.5134 amp 0.0026 ->    209.7 Hz z 0.4908  OK
+        292.9 Hz z 0.3577 amp 0.0025 ->    290.8 Hz z 0.3473  OK
+   A_d lightly-damped modes (zeta<0.35): [(290.8, 0.3473)]
+
+O1-D O1_D_s6005 SCR 5.0 T_di 600 us (m 2 f 0.49999999999999956) eq_res 6.9e-14 rho 0.99960 zeta_min 0.3372 @ 1991 Hz zeta_lf 0.537
+   pre-event offset max 0.0004 pu; NRMSE id 0.0095 iq 0.0020 vq 0.0101; peak dev twin [0.00455736 0.00905029 0.00968742]; twin alive True
+   twin matrix-pencil components (f, zeta, amp) -> nearest A_d mode (f, zeta):
+         19.8 Hz z 0.5738 amp 0.0071 ->     19.8 Hz z 0.5756  OK
+         64.7 Hz z 0.5551 amp 0.0033 ->     65.1 Hz z 0.5366  OK
+        109.6 Hz z 0.4996 amp 0.0021 ->    109.1 Hz z 0.4921  OK
+   A_d lightly-damped modes (zeta<0.35): [(1991.4, 0.3372)]

@@ -1,0 +1,21 @@
+/home/claude/pkgJ/src/J_common.py:112: RuntimeWarning: overflow encountered in square
+  peak_u=float(np.abs(u).max()), rms_u=float(np.sqrt(np.mean(u ** 2))), stable=stable, t=t, dP=dP, u=u)
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:132: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+/home/claude/pkgJ/src/J_common.py:112: RuntimeWarning: overflow encountered in square
+  peak_u=float(np.abs(u).max()), rms_u=float(np.sqrt(np.mean(u ** 2))), stable=stable, t=t, dP=dP, u=u)
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:132: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+/home/claude/pkgJ/src/J_common.py:102: RuntimeWarning: overflow encountered in expm1
+  return ((np.expm1(lam[None, :] * tau) / lam[None, :]) * w[None, :]) @ V.T
+/home/claude/pkgJ/src/J_common.py:102: RuntimeWarning: invalid value encountered in divide
+  return ((np.expm1(lam[None, :] * tau) / lam[None, :]) * w[None, :]) @ V.T
+/home/claude/pkgJ/src/J_common.py:102: RuntimeWarning: overflow encountered in divide
+  return ((np.expm1(lam[None, :] * tau) / lam[None, :]) * w[None, :]) @ V.T
+/home/claude/pkgJ/src/J_common.py:102: RuntimeWarning: overflow encountered in expm1
+  return ((np.expm1(lam[None, :] * tau) / lam[None, :]) * w[None, :]) @ V.T
+/home/claude/pkgJ/src/J_common.py:102: RuntimeWarning: invalid value encountered in divide
+  return ((np.expm1(lam[None, :] * tau) / lam[None, :]) * w[None, :]) @ V.T
+/home/claude/pkgJ/src/J_common.py:102: RuntimeWarning: overflow encountered in divide
+  return ((np.expm1(lam[None, :] * tau) / lam[None, :]) * w[None, :]) @ V.T
+metrics 2035 302.3460233300001

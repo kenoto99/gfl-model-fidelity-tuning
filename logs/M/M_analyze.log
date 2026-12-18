@@ -1,0 +1,43 @@
+{
+ "strongest_SF": "SF_ALL",
+ "strongest_SF_selection_train_medians": {
+  "SF_ALL": 1.0,
+  "SF_PLEAD": 0.9964846768556183,
+  "SF_PLUS": 0.9936760159615987
+ },
+ "P1_training_selected_diff": 0.0,
+ "P2_HL_shift": 0.0,
+ "P2_CI95": [
+  0.0,
+  0.0
+ ],
+ "P1_ge_thr": false,
+ "P2_ge_thr": false,
+ "CI_lower_gt_0": false,
+ "P2_ge_half_thr": false,
+ "training_HL": -0.0008177463972602883,
+ "validation_HL": 0.0021710056339733774,
+ "secondary_P30A_BASE": {
+  "P1": 0.00995332358870249,
+  "HL_hold": 0.005118350658363469,
+  "CI_hold": [
+   -0.013940427134116196,
+   0.014347128704555512
+  ],
+  "HL_train": 0.033648932229325024
+ },
+ "secondary_R_BASE": {
+  "P1": 0.05548584636557374,
+  "HL_hold": 0.10696525928059825,
+  "CI_hold": [
+   -6.576062495877721e-06,
+   0.11248699074250756
+  ],
+  "HL_train": 0.013403392280055326
+ }
+}
+{'test': 'SSDC_F vs SF_ALL (P30A, EXP)', 'n_x': 10, 'n_y': 10, 'median_x': -1.0, 'median_y': -1.0, 'HL_shift': 0.0, 'p_raw': nan, 'p_holm': 1.0, 'significant_holm_0.05': False, 'practically_relevant_HL_ge_0.05': False}
+{'test': 'SSDC_F vs SF_PLEAD (P30A, EXP)', 'n_x': 10, 'n_y': 10, 'median_x': -1.0, 'median_y': -1.0, 'HL_shift': 0.0, 'p_raw': nan, 'p_holm': 1.0, 'significant_holm_0.05': False, 'practically_relevant_HL_ge_0.05': False}
+{'test': 'SSDC_F vs SF_PLUS (P30A, EXP)', 'n_x': 10, 'n_y': 10, 'median_x': -1.0, 'median_y': -1.0, 'HL_shift': 0.0, 'p_raw': nan, 'p_holm': 1.0, 'significant_holm_0.05': False, 'practically_relevant_HL_ge_0.05': False}
+{'test': 'SSDC_F vs SF_ALL (P30A, BASE)', 'n_x': 10, 'n_y': 10, 'median_x': 0.5995823846208956, 'median_y': 0.5943862829330466, 'HL_shift': 0.005118350658363469, 'p_raw': 0.3846730627355087, 'p_holm': 1.0, 'significant_holm_0.05': False, 'practically_relevant_HL_ge_0.05': False}
+{'test': 'SSDC_F vs SF_ALL (R, BASE)', 'n_x': 10, 'n_y': 10, 'median_x': 0.730597783484034, 'median_y': 0.618237027811467, 'HL_shift': 0.10696525928059825, 'p_raw': 0.06402210128302689, 'p_holm': 0.32011050641513444, 'significant_holm_0.05': False, 'practically_relevant_HL_ge_0.05': True}

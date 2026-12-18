@@ -1,0 +1,392 @@
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+full_g1.0 -0.2284917194847061 0.3287261248156845 {'design': {'fc_cl': 100, 'fz_cl': 5, 'fn_pll': 8, 'z_pll': 0.5}, 'J_rob': 0.3287261248156845, 'n_stable': 30, 'J_0us': 0.3559682912190204, 'J_100us': 0.35462186157749015, 'J_150us': 0.35393086915073196, 'J_200us': 0.353229445806508, 'J_300us': 0.3518004843746248, 'J_450us': 0.3287261248156845}
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+full_g0.75 -0.3374922277004522 -0.15949880801740088 {'design': {'fc_cl': 150, 'fz_cl': 20, 'fn_pll': 8, 'z_pll': 0.707}, 'J_rob': 0.48269222108981064, 'n_stable': 30, 'J_0us': 0.48269222108981064, 'J_100us': 0.49135486276017043, 'J_150us': 0.4957434777053125, 'J_200us': 0.5001466843035498, 'J_300us': 0.5089203344469233, 'J_450us': 0.5204740262429621}
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+full_g0.5 -0.4290740963964383 -0.45962606258947236 {'design': {'fc_cl': 300, 'fz_cl': 40, 'fn_pll': 10, 'z_pll': 0.707}, 'J_rob': 0.5156091711168928, 'n_stable': 30, 'J_0us': 0.5369816357152105, 'J_100us': 0.5386589939166665, 'J_150us': 0.5394873356694321, 'J_200us': 0.5403087551841068, 'J_300us': 0.5419307654212363, 'J_450us': 0.5156091711168928}
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+full_g0.25 -0.5100372432030007 -0.6426151281719644 {'design': {'fc_cl': 300, 'fz_cl': 40, 'fn_pll': 8, 'z_pll': 0.707}, 'J_rob': 0.44453123104248704, 'n_stable': 30, 'J_0us': 0.5000720653003295, 'J_100us': 0.4890447288370293, 'J_150us': 0.48327599086753525, 'J_200us': 0.4773259062637161, 'J_300us': 0.46484561761593735, 'J_450us': 0.44453123104248704}
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+filt_50Hz -0.5649448672040019 -0.23744274564303136 {'design': {'fc_cl': 300, 'fz_cl': 5, 'fn_pll': 8, 'z_pll': 0.5}, 'J_rob': 0.2949142038412377, 'n_stable': 30, 'J_0us': 0.3660471964758924, 'J_100us': 0.3626206619195634, 'J_150us': 0.35276692266020826, 'J_200us': 0.34296761113614305, 'J_300us': 0.3235476563840489, 'J_450us': 0.2949142038412377}
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+filt_100Hz -0.5133050699052096 0.03122740624845943 {'design': {'fc_cl': 300, 'fz_cl': 5, 'fn_pll': 15, 'z_pll': 0.5}, 'J_rob': 0.2670284819012711, 'n_stable': 30, 'J_0us': 0.28215959589315404, 'J_100us': 0.278669444697935, 'J_150us': 0.27693791282467345, 'J_200us': 0.27521994552458695, 'J_300us': 0.2718431215507513, 'J_450us': 0.2670284819012711}
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+filt_200Hz -0.44438100140451986 0.1732602273794246 {'design': {'fc_cl': 250, 'fz_cl': 5, 'fn_pll': 15, 'z_pll': 0.5}, 'J_rob': 0.2291008228650951, 'n_stable': 30, 'J_0us': 0.2922025817259068, 'J_100us': 0.28761643761119643, 'J_150us': 0.2853005153172232, 'J_200us': 0.2829699543189605, 'J_300us': 0.2678423653851413, 'J_450us': 0.2291008228650951}
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+filt_400Hz -0.3708938470571008 0.24324809043317738 {'design': {'fc_cl': 100, 'fz_cl': 5, 'fn_pll': 10, 'z_pll': 0.5}, 'J_rob': 0.2627488319372476, 'n_stable': 30, 'J_0us': 0.3361307469882397, 'J_100us': 0.33184450512124014, 'J_150us': 0.3296648327320125, 'J_200us': 0.32746616273558926, 'J_300us': 0.3141889234287371, 'J_450us': 0.2627488319372476}
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+filt_800Hz -0.31072047215526 0.2878481903674451 {'design': {'fc_cl': 100, 'fz_cl': 5, 'fn_pll': 10, 'z_pll': 0.5}, 'J_rob': 0.29534932920115975, 'n_stable': 30, 'J_0us': 0.33881169349228935, 'J_100us': 0.3342926243823412, 'J_150us': 0.3319654896639256, 'J_200us': 0.32959542893415433, 'J_300us': 0.3247344613856712, 'J_450us': 0.29534932920115975}
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+off -0.5804332019120044 -0.7710358976224952 {'design': {'fc_cl': 300, 'fz_cl': 40, 'fn_pll': 8, 'z_pll': 0.707}, 'J_rob': 0.3516574869469718, 'n_stable': 30, 'J_0us': 0.3964794846101725, 'J_100us': 0.3870027341395113, 'J_150us': 0.38216498490380035, 'J_200us': 0.37725908029388394, 'J_300us': 0.36723709358418327, 'J_450us': 0.3516574869469718}
+SSDC {'ff': 'full_g1.0', 'inner': 'ORIG', 'design': '{"fc_cl": 200.0, "fz_cl": 20.0, "fn_pll": 35.0, "z_pll": 0.5}', 'J_rob_no_ssdc': -0.2284917194847061, 'n_stable_no_ssdc': 23, 'best_K': 0.3, 'best_phi': 10, 'best_fll': 38.0, 'J_rob_best_ssdc': 0.07916727974764405, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.3076589992323501, 'n_points_improving': 571, 'best_on_grid_edge': False}
+SSDC {'ff': 'full_g1.0', 'inner': 'R_ff', 'design': '{"fc_cl": 100, "fz_cl": 5, "fn_pll": 8, "z_pll": 0.5}', 'J_rob_no_ssdc': 0.3287261248156845, 'n_stable_no_ssdc': 30, 'best_K': 0.3, 'best_phi': 40, 'best_fll': 38.0, 'J_rob_best_ssdc': 0.3624044265000604, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.03367830168437591, 'n_points_improving': 217, 'best_on_grid_edge': False}
+SSDC {'ff': 'full_g0.75', 'inner': 'ORIG', 'design': '{"fc_cl": 200.0, "fz_cl": 20.0, "fn_pll": 35.0, "z_pll": 0.5}', 'J_rob_no_ssdc': -0.3374922277004522, 'n_stable_no_ssdc': 11, 'best_K': 1.2, 'best_phi': -5, 'best_fll': 20.0, 'J_rob_best_ssdc': 0.22124872527158873, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.5587409529720408, 'n_points_improving': 1246, 'best_on_grid_edge': False}
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+SSDC {'ff': 'full_g0.75', 'inner': 'R_ff', 'design': '{"fc_cl": 150, "fz_cl": 20, "fn_pll": 8, "z_pll": 0.707}', 'J_rob_no_ssdc': 0.48269222108981064, 'n_stable_no_ssdc': 30, 'best_K': 2.7, 'best_phi': -30, 'best_fll': 38.0, 'J_rob_best_ssdc': 0.6369272282618095, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.15423500717199884, 'n_points_improving': 783, 'best_on_grid_edge': False}
+SSDC {'ff': 'full_g0.5', 'inner': 'ORIG', 'design': '{"fc_cl": 200.0, "fz_cl": 20.0, "fn_pll": 35.0, "z_pll": 0.5}', 'J_rob_no_ssdc': -0.4290740963964383, 'n_stable_no_ssdc': 6, 'best_K': 2.0, 'best_phi': -10, 'best_fll': 38.0, 'J_rob_best_ssdc': 0.23458001600050155, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.6636541123969398, 'n_points_improving': 1479, 'best_on_grid_edge': False}
+SSDC {'ff': 'full_g0.5', 'inner': 'R_ff', 'design': '{"fc_cl": 300, "fz_cl": 40, "fn_pll": 10, "z_pll": 0.707}', 'J_rob_no_ssdc': 0.5156091711168928, 'n_stable_no_ssdc': 30, 'best_K': 0.8, 'best_phi': -10, 'best_fll': 38.0, 'J_rob_best_ssdc': 0.5444054286959369, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.028796257579044138, 'n_points_improving': 113, 'best_on_grid_edge': False}
+SSDC {'ff': 'full_g0.25', 'inner': 'ORIG', 'design': '{"fc_cl": 200.0, "fz_cl": 20.0, "fn_pll": 35.0, "z_pll": 0.5}', 'J_rob_no_ssdc': -0.5100372432030007, 'n_stable_no_ssdc': 6, 'best_K': 2.9, 'best_phi': -15, 'best_fll': 38.0, 'J_rob_best_ssdc': 0.22199629129885595, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.7320335345018567, 'n_points_improving': 1500, 'best_on_grid_edge': False}
+SSDC {'ff': 'full_g0.25', 'inner': 'R_ff', 'design': '{"fc_cl": 300, "fz_cl": 40, "fn_pll": 8, "z_pll": 0.707}', 'J_rob_no_ssdc': 0.44453123104248704, 'n_stable_no_ssdc': 30, 'best_K': 0.2, 'best_phi': 20, 'best_fll': 20.0, 'J_rob_best_ssdc': 0.4871244495795345, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.04259321853704745, 'n_points_improving': 191, 'best_on_grid_edge': False}
+SSDC {'ff': 'filt_50Hz', 'inner': 'ORIG', 'design': '{"fc_cl": 200.0, "fz_cl": 20.0, "fn_pll": 35.0, "z_pll": 0.5}', 'J_rob_no_ssdc': -0.5649448672040019, 'n_stable_no_ssdc': 0, 'best_K': 0.8, 'best_phi': 35, 'best_fll': 20.0, 'J_rob_best_ssdc': 0.0037257171658749656, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.5686705843698769, 'n_points_improving': 1500, 'best_on_grid_edge': False}
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+SSDC {'ff': 'filt_50Hz', 'inner': 'R_ff', 'design': '{"fc_cl": 300, "fz_cl": 5, "fn_pll": 8, "z_pll": 0.5}', 'J_rob_no_ssdc': 0.2949142038412377, 'n_stable_no_ssdc': 30, 'best_K': 0.9, 'best_phi': 25, 'best_fll': 20.0, 'J_rob_best_ssdc': 0.38802687672540576, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.09311267288416808, 'n_points_improving': 484, 'best_on_grid_edge': False}
+SSDC {'ff': 'filt_100Hz', 'inner': 'ORIG', 'design': '{"fc_cl": 200.0, "fz_cl": 20.0, "fn_pll": 35.0, "z_pll": 0.5}', 'J_rob_no_ssdc': -0.5133050699052096, 'n_stable_no_ssdc': 4, 'best_K': 0.6, 'best_phi': 40, 'best_fll': 38.0, 'J_rob_best_ssdc': -0.037393762895196934, 'n_stable_best_ssdc': 15, 'delta_J_rob': 0.4759113070100127, 'n_points_improving': 1482, 'best_on_grid_edge': False}
+SSDC {'ff': 'filt_100Hz', 'inner': 'R_ff', 'design': '{"fc_cl": 300, "fz_cl": 5, "fn_pll": 15, "z_pll": 0.5}', 'J_rob_no_ssdc': 0.2670284819012711, 'n_stable_no_ssdc': 30, 'best_K': 0.6, 'best_phi': 30, 'best_fll': 20.0, 'J_rob_best_ssdc': 0.3012461542674247, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.034217672366153584, 'n_points_improving': 61, 'best_on_grid_edge': False}
+SSDC {'ff': 'filt_200Hz', 'inner': 'ORIG', 'design': '{"fc_cl": 200.0, "fz_cl": 20.0, "fn_pll": 35.0, "z_pll": 0.5}', 'J_rob_no_ssdc': -0.44438100140451986, 'n_stable_no_ssdc': 7, 'best_K': 0.4, 'best_phi': 35, 'best_fll': 38.0, 'J_rob_best_ssdc': -0.06927882161119928, 'n_stable_best_ssdc': 9, 'delta_J_rob': 0.3751021797933206, 'n_points_improving': 1224, 'best_on_grid_edge': False}
+SSDC {'ff': 'filt_200Hz', 'inner': 'R_ff', 'design': '{"fc_cl": 250, "fz_cl": 5, "fn_pll": 15, "z_pll": 0.5}', 'J_rob_no_ssdc': 0.2291008228650951, 'n_stable_no_ssdc': 30, 'best_K': 0.3, 'best_phi': 40, 'best_fll': 38.0, 'J_rob_best_ssdc': 0.24537420877957675, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.01627338591448166, 'n_points_improving': 15, 'best_on_grid_edge': False}
+SSDC {'ff': 'filt_400Hz', 'inner': 'ORIG', 'design': '{"fc_cl": 200.0, "fz_cl": 20.0, "fn_pll": 35.0, "z_pll": 0.5}', 'J_rob_no_ssdc': -0.3708938470571008, 'n_stable_no_ssdc': 15, 'best_K': 0.3, 'best_phi': 30, 'best_fll': 38.0, 'J_rob_best_ssdc': -0.04745148786895412, 'n_stable_best_ssdc': 14, 'delta_J_rob': 0.3234423591881467, 'n_points_improving': 811, 'best_on_grid_edge': False}
+SSDC {'ff': 'filt_400Hz', 'inner': 'R_ff', 'design': '{"fc_cl": 100, "fz_cl": 5, "fn_pll": 10, "z_pll": 0.5}', 'J_rob_no_ssdc': 0.2627488319372476, 'n_stable_no_ssdc': 30, 'best_K': 0.4, 'best_phi': 45, 'best_fll': 20.0, 'J_rob_best_ssdc': 0.30435755434100437, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.04160872240375679, 'n_points_improving': 75, 'best_on_grid_edge': False}
+SSDC {'ff': 'filt_800Hz', 'inner': 'ORIG', 'design': '{"fc_cl": 200.0, "fz_cl": 20.0, "fn_pll": 35.0, "z_pll": 0.5}', 'J_rob_no_ssdc': -0.31072047215526, 'n_stable_no_ssdc': 20, 'best_K': 0.2, 'best_phi': 40, 'best_fll': 38.0, 'J_rob_best_ssdc': -0.010959385023975749, 'n_stable_best_ssdc': 29, 'delta_J_rob': 0.29976108713128424, 'n_points_improving': 627, 'best_on_grid_edge': False}
+SSDC {'ff': 'filt_800Hz', 'inner': 'R_ff', 'design': '{"fc_cl": 100, "fz_cl": 5, "fn_pll": 10, "z_pll": 0.5}', 'J_rob_no_ssdc': 0.29534932920115975, 'n_stable_no_ssdc': 30, 'best_K': 0.5, 'best_phi': 35, 'best_fll': 38.0, 'J_rob_best_ssdc': 0.32254681136187896, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.02719748216071921, 'n_points_improving': 113, 'best_on_grid_edge': False}
+SSDC {'ff': 'off', 'inner': 'ORIG', 'design': '{"fc_cl": 200.0, "fz_cl": 20.0, "fn_pll": 35.0, "z_pll": 0.5}', 'J_rob_no_ssdc': -0.5804332019120044, 'n_stable_no_ssdc': 5, 'best_K': 3.0, 'best_phi': 0, 'best_fll': 20.0, 'J_rob_best_ssdc': 0.1100034540525673, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.6904366559645717, 'n_points_improving': 1500, 'best_on_grid_edge': True}
+SSDC {'ff': 'off', 'inner': 'R_ff', 'design': '{"fc_cl": 300, "fz_cl": 40, "fn_pll": 8, "z_pll": 0.707}', 'J_rob_no_ssdc': 0.3516574869469718, 'n_stable_no_ssdc': 30, 'best_K': 0.3, 'best_phi': 25, 'best_fll': 20.0, 'J_rob_best_ssdc': 0.42493693489135914, 'n_stable_best_ssdc': 30, 'delta_J_rob': 0.07327944794438734, 'n_points_improving': 420, 'best_on_grid_edge': False}
+{
+ "consistency": [
+  {
+   "SCR": 1.25,
+   "delay_us": 0,
+   "full_maxre": -2.0000000000000773,
+   "filtered_1e5Hz_maxre": -1.9999999999989595,
+   "full_g0_maxre": 59.625323785579326,
+   "off_maxre": 59.625323785579326
+  },
+  {
+   "SCR": 1.25,
+   "delay_us": 300,
+   "full_maxre": 32.636463001386176,
+   "filtered_1e5Hz_maxre": 32.83228589618689,
+   "full_g0_maxre": 59.32509771625951,
+   "off_maxre": 59.32509771625951
+  },
+  {
+   "SCR": 2.0,
+   "delay_us": 0,
+   "full_maxre": -1.999999999999858,
+   "filtered_1e5Hz_maxre": -2.000000000000581,
+   "full_g0_maxre": 25.43478600209109,
+   "off_maxre": 25.43478600209109
+  },
+  {
+   "SCR": 2.0,
+   "delay_us": 300,
+   "full_maxre": -2.0000000000000084,
+   "filtered_1e5Hz_maxre": -2.000000000018138,
+   "full_g0_maxre": 29.977960082695084,
+   "off_maxre": 29.977960082695084
+  }
+ ],
+ "per_ff": {
+  "full_g1.0": {
+   "ORIG": {
+    "J_rob": -0.2284917194847061,
+    "n_stable": 23,
+    "J_0us": 0.042028105087453166,
+    "J_100us": -0.005879986132897117,
+    "J_150us": -0.033681337329024036,
+    "J_200us": -0.06409060171511922,
+    "J_300us": -0.13055081610936572,
+    "J_450us": -0.2284917194847061
+   },
+   "R": {
+    "J_rob": 0.3287261248156845,
+    "n_stable": 30,
+    "J_0us": 0.3559682912190204,
+    "J_100us": 0.35462186157749015,
+    "J_150us": 0.35393086915073196,
+    "J_200us": 0.353229445806508,
+    "J_300us": 0.3518004843746248,
+    "J_450us": 0.3287261248156845
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 100,
+     "fz_cl": 5,
+     "fn_pll": 8,
+     "z_pll": 0.5
+    },
+    "J_rob": 0.3287261248156845,
+    "n_stable": 30,
+    "J_0us": 0.3559682912190204,
+    "J_100us": 0.35462186157749015,
+    "J_150us": 0.35393086915073196,
+    "J_200us": 0.353229445806508,
+    "J_300us": 0.3518004843746248,
+    "J_450us": 0.3287261248156845
+   },
+   "n_designs_J_rob_positive": 292
+  },
+  "full_g0.75": {
+   "ORIG": {
+    "J_rob": -0.3374922277004522,
+    "n_stable": 11,
+    "J_0us": -0.2144328092242345,
+    "J_100us": -0.24402279534312388,
+    "J_150us": -0.25844452787974664,
+    "J_200us": -0.2725586415850888,
+    "J_300us": -0.2997265465392705,
+    "J_450us": -0.3374922277004522
+   },
+   "R": {
+    "J_rob": -0.15949880801740088,
+    "n_stable": 18,
+    "J_0us": -0.13193742945594994,
+    "J_100us": -0.13781737873957361,
+    "J_150us": -0.1408101805328632,
+    "J_200us": -0.14383810010321985,
+    "J_300us": -0.1499987677936148,
+    "J_450us": -0.15949880801740088
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 150,
+     "fz_cl": 20,
+     "fn_pll": 8,
+     "z_pll": 0.707
+    },
+    "J_rob": 0.48269222108981064,
+    "n_stable": 30,
+    "J_0us": 0.48269222108981064,
+    "J_100us": 0.49135486276017043,
+    "J_150us": 0.4957434777053125,
+    "J_200us": 0.5001466843035498,
+    "J_300us": 0.5089203344469233,
+    "J_450us": 0.5204740262429621
+   },
+   "n_designs_J_rob_positive": 258
+  },
+  "full_g0.5": {
+   "ORIG": {
+    "J_rob": -0.4290740963964383,
+    "n_stable": 6,
+    "J_0us": -0.36618580178320187,
+    "J_100us": -0.3812823673511436,
+    "J_150us": -0.3885893619622927,
+    "J_200us": -0.39573499805435647,
+    "J_300us": -0.4095443040045058,
+    "J_450us": -0.4290740963964383
+   },
+   "R": {
+    "J_rob": -0.45962606258947236,
+    "n_stable": 6,
+    "J_0us": -0.44649041079228585,
+    "J_100us": -0.44942275816810306,
+    "J_150us": -0.450886443131001,
+    "J_200us": -0.4523483047197831,
+    "J_300us": -0.45526607343069847,
+    "J_450us": -0.45962606258947236
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 300,
+     "fz_cl": 40,
+     "fn_pll": 10,
+     "z_pll": 0.707
+    },
+    "J_rob": 0.5156091711168928,
+    "n_stable": 30,
+    "J_0us": 0.5369816357152105,
+    "J_100us": 0.5386589939166665,
+    "J_150us": 0.5394873356694321,
+    "J_200us": 0.5403087551841068,
+    "J_300us": 0.5419307654212363,
+    "J_450us": 0.5156091711168928
+   },
+   "n_designs_J_rob_positive": 107
+  },
+  "full_g0.25": {
+   "ORIG": {
+    "J_rob": -0.5100372432030007,
+    "n_stable": 6,
+    "J_0us": -0.4758703172146815,
+    "J_100us": -0.48393953669822426,
+    "J_150us": -0.48786833139874125,
+    "J_200us": -0.4917281992464522,
+    "J_300us": -0.49924611066328856,
+    "J_450us": -0.5100372432030007
+   },
+   "R": {
+    "J_rob": -0.6426151281719644,
+    "n_stable": 6,
+    "J_0us": -0.6385434233431697,
+    "J_100us": -0.6394560637356007,
+    "J_150us": -0.6399107331670433,
+    "J_200us": -0.6403642908260712,
+    "J_300us": -0.6412680386591214,
+    "J_450us": -0.6426151281719644
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 300,
+     "fz_cl": 40,
+     "fn_pll": 8,
+     "z_pll": 0.707
+    },
+    "J_rob": 0.44453123104248704,
+    "n_stable": 30,
+    "J_0us": 0.5000720653003295,
+    "J_100us": 0.4890447288370293,
+    "J_150us": 0.48327599086753525,
+    "J_200us": 0.4773259062637161,
+    "J_300us": 0.46484561761593735,
+    "J_450us": 0.44453123104248704
+   },
+   "n_designs_J_rob_positive": 38
+  },
+  "filt_50Hz": {
+   "ORIG": {
+    "J_rob": -0.5649448672040019,
+    "n_stable": 0,
+    "J_0us": -0.5233079920374174,
+    "J_100us": -0.5337120796963927,
+    "J_150us": -0.5386381076237705,
+    "J_200us": -0.5433943968694509,
+    "J_300us": -0.5524358032246769,
+    "J_450us": -0.5649448672040019
+   },
+   "R": {
+    "J_rob": -0.23744274564303136,
+    "n_stable": 13,
+    "J_0us": -0.14907958870910648,
+    "J_100us": -0.17070813016301134,
+    "J_150us": -0.18106775113837234,
+    "J_200us": -0.19113673298501846,
+    "J_300us": -0.21043984495501092,
+    "J_450us": -0.23744274564303136
+   },
+   "R_ff": {
+    "design": {
+     "fc_cl": 300,
+     "fz_cl": 5,
+     "fn_pll": 8,
+     "z_pll": 0.5
+    },
+    "J_rob": 0.2949142038412377,
+    "n_stable": 30,
+    "J_0us": 0.3660471964758924,
+    "J_100us": 0.3626206619195634,
+    "J_150us": 0.35276692266020826,
+    "J_200us": 0.34296761113614305,
+    "J_300us": 0.3235476563840489,
+    "J_450us": 0.2949142038412377
+   },
+   "n_designs_J_rob_positive": 26
+  },
+  "filt_100Hz": {
+   "ORIG": {
+    "J_rob": -0.5133050699052096,
+    "n_stable": 4,
+    "J_0us": -0.4432982439747607,

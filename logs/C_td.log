@@ -1,0 +1,12 @@
+SCR 3.0 theta [1.688, 13.921]
+    OL {'stopped_at_s': None, 'peak_dP': 0.0339, 'peak_dw_Hz': 0.434, 'peak_ud': 0.0, 'rms_ud': 0.0, 'settle_after_clearing_s': 0.0162, 'saturated': False, 'peak_current_pu': 1.0}
+    fixed_baseline {'stopped_at_s': None, 'peak_dP': 0.0372, 'peak_dw_Hz': 0.426, 'peak_ud': 0.0062, 'rms_ud': 0.0005, 'settle_after_clearing_s': 0.0212, 'saturated': False, 'peak_current_pu': 1.0062}
+    adapted {'stopped_at_s': None, 'peak_dP': 0.0486, 'peak_dw_Hz': 0.4299, 'peak_ud': 0.017, 'rms_ud': 0.0012, 'settle_after_clearing_s': 0.025, 'saturated': False, 'peak_current_pu': 1.0157}
+SCR 1.6 theta [1.107, 3.256]
+    OL {'stopped_at_s': None, 'peak_dP': 0.0549, 'peak_dw_Hz': 1.1449, 'peak_ud': 0.0, 'rms_ud': 0.0, 'settle_after_clearing_s': 0.064, 'saturated': False, 'peak_current_pu': 1.0}
+    fixed_baseline {'stopped_at_s': None, 'peak_dP': 0.0509, 'peak_dw_Hz': 1.0188, 'peak_ud': 0.0151, 'rms_ud': 0.0012, 'settle_after_clearing_s': 0.0264, 'saturated': False, 'peak_current_pu': 1.015}
+    adapted {'stopped_at_s': None, 'peak_dP': 0.0586, 'peak_dw_Hz': 1.0041, 'peak_ud': 0.0209, 'rms_ud': 0.0016, 'settle_after_clearing_s': 0.0164, 'saturated': False, 'peak_current_pu': 1.0201}
+SCR 1.25 theta [1.033, -4.099]
+    OL {'stopped_at_s': 0.1738, 'peak_dP': 0.3863, 'peak_dw_Hz': 9.8771, 'peak_ud': 0.0, 'rms_ud': 0.0, 'settle_after_clearing_s': None, 'saturated': False, 'peak_current_pu': 1.0008}
+    fixed_baseline {'stopped_at_s': None, 'peak_dP': 0.0668, 'peak_dw_Hz': 1.6289, 'peak_ud': 0.0245, 'rms_ud': 0.0021, 'settle_after_clearing_s': 0.034, 'saturated': False, 'peak_current_pu': 1.0245}
+    adapted {'stopped_at_s': None, 'peak_dP': 0.0706, 'peak_dw_Hz': 1.6117, 'peak_ud': 0.0274, 'rms_ud': 0.0022, 'settle_after_clearing_s': 0.0202, 'saturated': False, 'peak_current_pu': 1.0272}

@@ -1,0 +1,40 @@
+{
+ "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "platform": "Linux-6.18.44-fc-v80-x86_64-with-glibc2.39",
+ "cpus": 2,
+ "matplotlib": "3.11.2",
+ "pandas": "3.0.5",
+ "seeds": {
+  "L3_DE": [
+   11,
+   22,
+   33,
+   44,
+   55
+  ],
+  "L3_NM_random": [
+   101,
+   102,
+   103
+  ],
+  "L3_noise_probe": 7,
+  "L4_noise": [
+   7,
+   11,
+   23
+  ],
+  "L2_EMT": "deterministic (no noise)"
+ },
+ "tolerances": "results/L/L2_tolerances.json (L2B), L3_protocol.json (L3), L4_protocol.json (L4); Pade order 5 for the objective (exact-delay verified); K_sim4 RK4 dt 25 us, rec 200 us; EMT dt = Ts/100 (2 us at 200 us)",
+ "wall_times_s": {
+  "L1_audit": "see logs/L/L1_audit.log",
+  "L2_emt_compare": 608,
+  "L2_emt_posthoc": 285,
+  "L3_de": 8649,
+  "L3_nm": "see logs/L/L3_nm.log",
+  "L3_check": 148,
+  "L4_validate": 3963
+ }
+}

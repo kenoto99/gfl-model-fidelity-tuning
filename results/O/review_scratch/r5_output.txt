@@ -1,0 +1,38 @@
+twin 48 s
+  O2_B2_LCL_s8002 SCR 1.25: sampled rho 0.9997 stable True zeta_min 0.071@1090 Hz | model P 0.885 I 1.003 V 0.929 limits {'iref': 1.0, 'vcmd': 0.9605123123572016, 'inactive': True}
+      EMT cycle phasors t 0.6-0.99 s: P mean -1.170 std 0.0005 min -1.171 max -1.169; |I| mean 1.499 max 1.501; |V| mean 1.145; peak instantaneous current 1.501 pu; frac_vlim 0.9654 frac_ilim 0.0000 alive True
+      controller-rate i_q over 0.9-0.99 s: mean -1.1000 std 0.0007 ptp 0.0024; i_d std 0.0001
+  O2_B2_LCL_s8002 SCR 3.0: sampled rho 0.9997 stable True zeta_min 0.044@43 Hz | model P 0.976 I 1.003 V 0.975 limits {'iref': 1.0, 'vcmd': 0.9834638348445048, 'inactive': True}
+      EMT cycle phasors t 0.6-0.99 s: P mean 0.976 std 0.0005 min 0.975 max 0.978; |I| mean 1.003 max 1.007; |V| mean 0.974; peak instantaneous current 1.012 pu; frac_vlim 0.0026 frac_ilim 0.0000 alive True
+      controller-rate i_q over 0.9-0.99 s: mean -0.0418 std 0.0000 ptp 0.0000; i_d std 0.0000
+  O2_B1_LCL_s8001 SCR 1.25: sampled rho 0.9996 stable True zeta_min 0.061@1085 Hz | model P 0.948 I 1.000 V 1.007 limits {'iref': 1.0, 'vcmd': 1.044802428256427, 'inactive': True}
+      EMT cycle phasors t 0.6-0.99 s: P mean 0.951 std 0.0064 min 0.934 max 0.962; |I| mean 0.999 max 1.007; |V| mean 0.996; peak instantaneous current 1.014 pu; frac_vlim 0.0380 frac_ilim 0.0000 alive True
+      controller-rate i_q over 0.9-0.99 s: mean -0.3068 std 0.0002 ptp 0.0007; i_d std 0.0003
+  O2_B1_LCL_s8001 SCR 3.0: sampled rho 0.9996 stable True zeta_min 0.045@1111 Hz | model P 1.000 I 1.000 V 1.005 limits {'iref': 1.0, 'vcmd': 1.0195957499744768, 'inactive': True}
+      EMT cycle phasors t 0.6-0.99 s: P mean 1.001 std 0.0005 min 1.000 max 1.003; |I| mean 1.000 max 1.003; |V| mean 1.003; peak instantaneous current 1.009 pu; frac_vlim 0.0006 frac_ilim 0.0000 alive True
+      controller-rate i_q over 0.9-0.99 s: mean -0.0677 std 0.0000 ptp 0.0000; i_d std 0.0000
+  O2_A_LCLp_s8004 SCR 1.25: sampled rho 1.0449 stable False zeta_min -0.034@1022 Hz | model P 0.949 I 1.000 V 1.007 limits {'iref': 1.0, 'vcmd': 1.0455466007220688, 'inactive': True}
+      EMT cycle phasors t 0.6-0.99 s: P mean -0.927 std 0.0020 min -0.929 max -0.920; |I| mean 0.979 max 0.981; |V| mean 1.191; peak instantaneous current 0.993 pu; frac_vlim 0.9938 frac_ilim 0.0000 alive True
+      controller-rate i_q over 0.9-0.99 s: mean -0.5993 std 0.0003 ptp 0.0011; i_d std 0.0001
+  O2_A_LCLp_s8004 SCR 3.0: sampled rho 1.0447 stable False zeta_min -0.033@1046 Hz | model P 1.000 I 1.000 V 1.005 limits {'iref': 1.0, 'vcmd': 1.0196840226781068, 'inactive': True}
+      EMT cycle phasors t 0.6-0.99 s: P mean -1.380 std 0.0013 min -1.383 max -1.378; |I| mean 1.434 max 1.437; |V| mean 1.167; peak instantaneous current 2.061 pu; frac_vlim 0.9802 frac_ilim 0.0000 alive True
+      controller-rate i_q over 0.9-0.99 s: mean -0.8160 std 0.0002 ptp 0.0006; i_d std 0.0001
+switching 45 s
+  O2_B2_LCL_s8002 SCR 1.25: sampled rho 0.9997 stable True zeta_min 0.071@1090 Hz | model P 0.885 I 1.003 V 0.929 limits {'iref': 1.0, 'vcmd': 0.9605123123572016, 'inactive': True}
+      EMT cycle phasors t 0.6-0.99 s: P mean -1.150 std 0.0031 min -1.156 max -1.143; |I| mean 1.426 max 1.444; |V| mean 1.151; peak instantaneous current 1.461 pu; frac_vlim 0.8922 frac_ilim 0.0000 alive True
+      controller-rate i_q over 0.9-0.99 s: mean -1.0144 std 0.0094 ptp 0.0400; i_d std 0.0132
+  O2_B2_LCL_s8002 SCR 3.0: sampled rho 0.9997 stable True zeta_min 0.044@43 Hz | model P 0.976 I 1.003 V 0.975 limits {'iref': 1.0, 'vcmd': 0.9834638348445048, 'inactive': True}
+      EMT cycle phasors t 0.6-0.99 s: P mean 0.975 std 0.0138 min 0.942 max 1.002; |I| mean 1.003 max 1.024; |V| mean 0.973; peak instantaneous current 1.101 pu; frac_vlim 0.0054 frac_ilim 0.0000 alive True
+      controller-rate i_q over 0.9-0.99 s: mean -0.0428 std 0.0442 ptp 0.1735; i_d std 0.0360
+  O2_B1_LCL_s8001 SCR 1.25: sampled rho 0.9996 stable True zeta_min 0.061@1085 Hz | model P 0.948 I 1.000 V 1.007 limits {'iref': 1.0, 'vcmd': 1.044802428256427, 'inactive': True}
+      EMT cycle phasors t 0.6-0.99 s: P mean 0.950 std 0.0244 min 0.897 max 0.988; |I| mean 0.996 max 1.013; |V| mean 1.000; peak instantaneous current 1.069 pu; frac_vlim 0.0186 frac_ilim 0.0000 alive True
+      controller-rate i_q over 0.9-0.99 s: mean -0.3048 std 0.0200 ptp 0.1132; i_d std 0.0207
+  O2_B1_LCL_s8001 SCR 3.0: sampled rho 0.9996 stable True zeta_min 0.045@1111 Hz | model P 1.000 I 1.000 V 1.005 limits {'iref': 1.0, 'vcmd': 1.0195957499744768, 'inactive': True}
+      EMT cycle phasors t 0.6-0.99 s: P mean 0.998 std 0.0097 min 0.986 max 1.020; |I| mean 0.996 max 1.009; |V| mean 1.004; peak instantaneous current 1.072 pu; frac_vlim 0.0010 frac_ilim 0.0000 alive True
+      controller-rate i_q over 0.9-0.99 s: mean -0.0673 std 0.0281 ptp 0.1354; i_d std 0.0225
+  O2_A_LCLp_s8004 SCR 1.25: sampled rho 1.0449 stable False zeta_min -0.034@1022 Hz | model P 0.949 I 1.000 V 1.007 limits {'iref': 1.0, 'vcmd': 1.0455466007220688, 'inactive': True}
+      EMT cycle phasors t 0.6-0.99 s: P mean -0.892 std 0.0047 min -0.899 max -0.883; |I| mean 0.935 max 0.944; |V| mean 1.191; peak instantaneous current 1.002 pu; frac_vlim 0.9900 frac_ilim 0.0000 alive True
+      controller-rate i_q over 0.9-0.99 s: mean -0.5678 std 0.0289 ptp 0.1473; i_d std 0.0147
+  O2_A_LCLp_s8004 SCR 3.0: sampled rho 1.0447 stable False zeta_min -0.033@1046 Hz | model P 1.000 I 1.000 V 1.005 limits {'iref': 1.0, 'vcmd': 1.0196840226781068, 'inactive': True}
+      EMT cycle phasors t 0.6-0.99 s: P mean -1.494 std 0.0141 min -1.513 max -1.477; |I| mean 1.552 max 1.573; |V| mean 1.158; peak instantaneous current 2.117 pu; frac_vlim 0.9774 frac_ilim 0.0000 alive True
+      controller-rate i_q over 0.9-0.99 s: mean -0.8644 std 0.0139 ptp 0.0627; i_d std 0.0099

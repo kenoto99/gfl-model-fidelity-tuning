@@ -1,0 +1,48 @@
+skip (not re-verified feasible): E_ALL+fixedSSDC|P30A|DE
+designs: ['ALL_SSDCfree|R', 'ALL_SSDCfree|P30A', 'D_g+pred|R', 'D_g+pred|P30A', 'E_ALL+fixedSSDC|R', 'F_ALL+SSDC|R', 'F_ALL+SSDC|P30A', 'G_ALL+schedSSDC|R', 'G_ALL+schedSSDC|P30A', 'C_W_F5_g+all', 'C_W_S3_all+SSDC_sat']
+/home/claude/pkgL/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgL/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgL/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+  chunk ['ALL_SSDCfree|R'] seed 7: 7 not settled of 38
+  chunk ['ALL_SSDCfree|P30A'] seed 7: 7 not settled of 38
+  chunk ['D_g+pred|R'] seed 7: 7 not settled of 38
+  chunk ['D_g+pred|P30A'] seed 7: 9 not settled of 38
+/home/claude/pkgL/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+  chunk ['E_ALL+fixedSSDC|R'] seed 7: 6 not settled of 38
+  chunk ['F_ALL+SSDC|R'] seed 7: 7 not settled of 38
+  chunk ['F_ALL+SSDC|P30A'] seed 7: 6 not settled of 38
+  chunk ['G_ALL+schedSSDC|R'] seed 7: 7 not settled of 38
+  chunk ['G_ALL+schedSSDC|P30A'] seed 7: 7 not settled of 38
+  chunk ['C_W_F5_g+all'] seed 7: 7 not settled of 38
+  chunk ['C_W_S3_all+SSDC_sat'] seed 7: 6 not settled of 38
+  chunk ['ALL_SSDCfree|R'] seed 11: 7 not settled of 38
+  chunk ['ALL_SSDCfree|P30A'] seed 11: 7 not settled of 38
+  chunk ['D_g+pred|R'] seed 11: 7 not settled of 38
+  chunk ['D_g+pred|P30A'] seed 11: 9 not settled of 38
+  chunk ['E_ALL+fixedSSDC|R'] seed 11: 6 not settled of 38
+  chunk ['F_ALL+SSDC|R'] seed 11: 7 not settled of 38
+  chunk ['F_ALL+SSDC|P30A'] seed 11: 6 not settled of 38
+  chunk ['G_ALL+schedSSDC|R'] seed 11: 7 not settled of 38
+  chunk ['G_ALL+schedSSDC|P30A'] seed 11: 7 not settled of 38
+  chunk ['C_W_F5_g+all'] seed 11: 7 not settled of 38
+  chunk ['C_W_S3_all+SSDC_sat'] seed 11: 6 not settled of 38
+  chunk ['ALL_SSDCfree|R'] seed 23: 7 not settled of 38
+  chunk ['ALL_SSDCfree|P30A'] seed 23: 7 not settled of 38
+  chunk ['D_g+pred|R'] seed 23: 7 not settled of 38
+  chunk ['D_g+pred|P30A'] seed 23: 9 not settled of 38
+  chunk ['E_ALL+fixedSSDC|R'] seed 23: 6 not settled of 38
+  chunk ['F_ALL+SSDC|R'] seed 23: 7 not settled of 38
+  chunk ['G_ALL+schedSSDC|R'] seed 23: 7 not settled of 38
+  chunk ['F_ALL+SSDC|P30A'] seed 23: 6 not settled of 38
+  chunk ['C_W_F5_g+all'] seed 23: 7 not settled of 38
+  chunk ['G_ALL+schedSSDC|P30A'] seed 23: 7 not settled of 38
+  chunk ['C_W_S3_all+SSDC_sat'] seed 23: 6 not settled of 38
+wall 3963.4336977005005 rows 1254

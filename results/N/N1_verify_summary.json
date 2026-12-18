@@ -1,0 +1,25 @@
+{
+ "winners": [
+  "SF_ALL|DE|s3005",
+  "SF_ALL|CMA|s4006",
+  "SSDC_F|DE|s3007",
+  "SSDC_F|CMA|s4009",
+  "SF_PLEAD|DE|s3005",
+  "SF_PLUS|DE|s3008"
+ ],
+ "completeness_checks": 568,
+ "count_mismatch": 4,
+ "metric_changing": 0,
+ "skipped_illposed": 0,
+ "holdout_rhp_checks": 1152,
+ "holdout_rhp_inconsistent": 0,
+ "discrete_lt1k": {
+  "n": 62,
+  "within_tol": 37
+ },
+ "discrete_1_2p5k": {
+  "n": 6,
+  "max_dzeta": 0.13007578876822434,
+  "max_df_rel": 0.16601787720282243
+ }
+}

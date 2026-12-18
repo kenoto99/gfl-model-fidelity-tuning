@@ -1,0 +1,73 @@
+{
+ "tolerance": {
+  "rtol": 1e-09,
+  "atol": 1e-12
+ },
+ "files": {
+  "phaseA.json": {
+   "n_numeric_compared": 296,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "structure_differences": [],
+   "identical_within_tol": true
+  },
+  "phaseA_linearity_scaling.json": {
+   "n_numeric_compared": 5,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "structure_differences": [],
+   "identical_within_tol": true
+  },
+  "phaseA_scan.csv": {
+   "n_numeric_compared": 711,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "structure_differences": [],
+   "identical_within_tol": true
+  },
+  "phaseB.json": {
+   "n_numeric_compared": 296,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "structure_differences": [],
+   "identical_within_tol": true
+  },
+  "phaseB_channels.json": {
+   "n_numeric_compared": 198,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "structure_differences": [],
+   "identical_within_tol": true
+  },
+  "phaseC.json": {
+   "n_numeric_compared": 1109,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "structure_differences": [],
+   "identical_within_tol": true
+  },
+  "phaseC_konly.json": {
+   "n_numeric_compared": 51,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "structure_differences": [],
+   "identical_within_tol": true
+  },
+  "phaseC_td.json": {
+   "n_numeric_compared": 60,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "structure_differences": [],
+   "identical_within_tol": true
+  }
+ },
+ "all_identical_within_tolerance": true
+}

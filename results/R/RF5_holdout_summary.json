@@ -1,0 +1,857 @@
+[
+ {
+  "file": "O1_SF_ALL_P30A_DE_s6001.json",
+  "src": "O",
+  "arch": "SF_ALL",
+  "seed": 6001,
+  "min_zeta": 0.29779298761597706,
+  "min_zeta_below2k": 0.30318155899077437,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_ALL_P30A_DE_s6002.json",
+  "src": "O",
+  "arch": "SF_ALL",
+  "seed": 6002,
+  "min_zeta": 0.30057758101316545,
+  "min_zeta_below2k": 0.3356738248151651,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_ALL_P30A_DE_s6003.json",
+  "src": "O",
+  "arch": "SF_ALL",
+  "seed": 6003,
+  "min_zeta": 0.3013724737504681,
+  "min_zeta_below2k": 0.34734882701549036,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_ALL_P30A_DE_s6004.json",
+  "src": "O",
+  "arch": "SF_ALL",
+  "seed": 6004,
+  "min_zeta": 0.26164117609454757,
+  "min_zeta_below2k": 0.26164117609454757,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_ALL_P30A_DE_s6005.json",
+  "src": "O",
+  "arch": "SF_ALL",
+  "seed": 6005,
+  "min_zeta": 0.17926186995449747,
+  "min_zeta_below2k": 0.17926186995449747,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_ALL_P30A_DE_s6006.json",
+  "src": "O",
+  "arch": "SF_ALL",
+  "seed": 6006,
+  "min_zeta": 0.29960225634064147,
+  "min_zeta_below2k": 0.32564011570138796,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_ALL_P30A_DE_s6007.json",
+  "src": "O",
+  "arch": "SF_ALL",
+  "seed": 6007,
+  "min_zeta": 0.21736255237135607,
+  "min_zeta_below2k": 0.21736255237135607,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_ALL_P30A_DE_s6008.json",
+  "src": "O",
+  "arch": "SF_ALL",
+  "seed": 6008,
+  "min_zeta": 0.29806904320491295,
+  "min_zeta_below2k": 0.31023533394326314,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_ALL_P30A_DE_s6009.json",
+  "src": "O",
+  "arch": "SF_ALL",
+  "seed": 6009,
+  "min_zeta": 0.2986640420007786,
+  "min_zeta_below2k": 0.32260981946559997,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_ALL_P30A_DE_s6010.json",
+  "src": "O",
+  "arch": "SF_ALL",
+  "seed": 6010,
+  "min_zeta": 0.2971992051398268,
+  "min_zeta_below2k": 0.3008250605892269,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_DFF_P30A_DE_s6001.json",
+  "src": "O",
+  "arch": "SF_DFF",
+  "seed": 6001,
+  "min_zeta": 0.2453954330816529,
+  "min_zeta_below2k": 0.2453954330816529,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_DFF_P30A_DE_s6002.json",
+  "src": "O",
+  "arch": "SF_DFF",
+  "seed": 6002,
+  "min_zeta": 0.2379674881207515,
+  "min_zeta_below2k": 0.24244915804206502,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_DFF_P30A_DE_s6003.json",
+  "src": "O",
+  "arch": "SF_DFF",
+  "seed": 6003,
+  "min_zeta": 0.22033915223685654,
+  "min_zeta_below2k": 0.22033915223685654,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_DFF_P30A_DE_s6004.json",
+  "src": "O",
+  "arch": "SF_DFF",
+  "seed": 6004,
+  "min_zeta": 0.22092927994796543,
+  "min_zeta_below2k": 0.22092927994796543,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_DFF_P30A_DE_s6005.json",
+  "src": "O",
+  "arch": "SF_DFF",
+  "seed": 6005,
+  "min_zeta": 0.26664668199614694,
+  "min_zeta_below2k": 0.26664668199614694,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_DFF_P30A_DE_s6006.json",
+  "src": "O",
+  "arch": "SF_DFF",
+  "seed": 6006,
+  "min_zeta": 0.23336394455510823,
+  "min_zeta_below2k": 0.23336394455510823,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_DFF_P30A_DE_s6007.json",
+  "src": "O",
+  "arch": "SF_DFF",
+  "seed": 6007,
+  "min_zeta": 0.22334266239552739,
+  "min_zeta_below2k": 0.22334266239552739,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_DFF_P30A_DE_s6008.json",
+  "src": "O",
+  "arch": "SF_DFF",
+  "seed": 6008,
+  "min_zeta": 0.2350136080134135,
+  "min_zeta_below2k": 0.2350136080134135,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_DFF_P30A_DE_s6009.json",
+  "src": "O",
+  "arch": "SF_DFF",
+  "seed": 6009,
+  "min_zeta": 0.2707755917747681,
+  "min_zeta_below2k": 0.27629893072564493,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_DFF_P30A_DE_s6010.json",
+  "src": "O",
+  "arch": "SF_DFF",
+  "seed": 6010,
+  "min_zeta": 0.26706368888762416,
+  "min_zeta_below2k": 0.27122942157098706,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_PLEAD_P30A_DE_s6001.json",
+  "src": "O",
+  "arch": "SF_PLEAD",
+  "seed": 6001,
+  "min_zeta": 0.19385410205639111,
+  "min_zeta_below2k": 0.19385410205639111,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_PLEAD_P30A_DE_s6002.json",
+  "src": "O",
+  "arch": "SF_PLEAD",
+  "seed": 6002,
+  "min_zeta": 0.12608251018227387,
+  "min_zeta_below2k": 0.12608251018227387,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_PLEAD_P30A_DE_s6003.json",
+  "src": "O",
+  "arch": "SF_PLEAD",
+  "seed": 6003,
+  "min_zeta": 0.2397444565320537,
+  "min_zeta_below2k": 0.2397444565320537,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_PLEAD_P30A_DE_s6004.json",
+  "src": "O",
+  "arch": "SF_PLEAD",
+  "seed": 6004,
+  "min_zeta": 0.28396439971680665,
+  "min_zeta_below2k": 0.28396439971680665,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_PLEAD_P30A_DE_s6005.json",
+  "src": "O",
+  "arch": "SF_PLEAD",
+  "seed": 6005,
+  "min_zeta": 0.24706976392309968,
+  "min_zeta_below2k": 0.24706976392309968,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_PLEAD_P30A_DE_s6006.json",
+  "src": "O",
+  "arch": "SF_PLEAD",
+  "seed": 6006,
+  "min_zeta": 0.2771240985386642,
+  "min_zeta_below2k": 0.2771240985386642,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_PLEAD_P30A_DE_s6007.json",
+  "src": "O",
+  "arch": "SF_PLEAD",
+  "seed": 6007,
+  "min_zeta": 0.2596480292445488,
+  "min_zeta_below2k": 0.2596480292445488,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_PLEAD_P30A_DE_s6008.json",
+  "src": "O",
+  "arch": "SF_PLEAD",
+  "seed": 6008,
+  "min_zeta": 0.20398269464414437,
+  "min_zeta_below2k": 0.21505642363615038,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_PLEAD_P30A_DE_s6009.json",
+  "src": "O",
+  "arch": "SF_PLEAD",
+  "seed": 6009,
+  "min_zeta": 0.1620200298792144,
+  "min_zeta_below2k": 0.1620200298792144,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SF_PLEAD_P30A_DE_s6010.json",
+  "src": "O",
+  "arch": "SF_PLEAD",
+  "seed": 6010,
+  "min_zeta": 0.1978939937187287,
+  "min_zeta_below2k": 0.1978939937187287,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SSDC_F_P30A_DE_s6001.json",
+  "src": "O",
+  "arch": "SSDC_F",
+  "seed": 6001,
+  "min_zeta": 0.2991423151476062,
+  "min_zeta_below2k": 0.3265702915729059,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SSDC_F_P30A_DE_s6002.json",
+  "src": "O",
+  "arch": "SSDC_F",
+  "seed": 6002,
+  "min_zeta": 0.24092667776769042,
+  "min_zeta_below2k": 0.24092667776769042,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SSDC_F_P30A_DE_s6003.json",
+  "src": "O",
+  "arch": "SSDC_F",
+  "seed": 6003,
+  "min_zeta": 0.29964674584739975,
+  "min_zeta_below2k": 0.3274130960994368,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SSDC_F_P30A_DE_s6004.json",
+  "src": "O",
+  "arch": "SSDC_F",
+  "seed": 6004,
+  "min_zeta": 0.16776765018079312,
+  "min_zeta_below2k": 0.16776765018079312,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SSDC_F_P30A_DE_s6005.json",
+  "src": "O",
+  "arch": "SSDC_F",
+  "seed": 6005,
+  "min_zeta": 0.2984894134538046,
+  "min_zeta_below2k": 0.3138225526209335,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SSDC_F_P30A_DE_s6006.json",
+  "src": "O",
+  "arch": "SSDC_F",
+  "seed": 6006,
+  "min_zeta": 0.13486907350524452,
+  "min_zeta_below2k": 0.13486907350524452,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SSDC_F_P30A_DE_s6007.json",
+  "src": "O",
+  "arch": "SSDC_F",
+  "seed": 6007,
+  "min_zeta": 0.15105625192415123,
+  "min_zeta_below2k": 0.15105625192415123,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SSDC_F_P30A_DE_s6008.json",
+  "src": "O",
+  "arch": "SSDC_F",
+  "seed": 6008,
+  "min_zeta": 0.29936742074983297,
+  "min_zeta_below2k": 0.32053534354729113,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SSDC_F_P30A_DE_s6009.json",
+  "src": "O",
+  "arch": "SSDC_F",
+  "seed": 6009,
+  "min_zeta": 0.15200842284075303,
+  "min_zeta_below2k": 0.15200842284075303,
+  "n_stable": 192
+ },
+ {
+  "file": "O1_SSDC_F_P30A_DE_s6010.json",
+  "src": "O",
+  "arch": "SSDC_F",
+  "seed": 6010,
+  "min_zeta": 0.2998667882690177,
+  "min_zeta_below2k": 0.3250099400087449,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_ALL_P30A_DE_s3001.json",
+  "src": "N",
+  "arch": "SF_ALL",
+  "seed": 3001,
+  "min_zeta": 0.0877808971925971,
+  "min_zeta_below2k": 0.1647759507892841,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_ALL_P30A_DE_s3002.json",
+  "src": "N",
+  "arch": "SF_ALL",
+  "seed": 3002,
+  "min_zeta": 0.08937060346359509,
+  "min_zeta_below2k": 0.17056394786654855,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_ALL_P30A_DE_s3003.json",
+  "src": "N",
+  "arch": "SF_ALL",
+  "seed": 3003,
+  "min_zeta": 0.08828040558672612,
+  "min_zeta_below2k": 0.1581297172895348,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_ALL_P30A_DE_s3004.json",
+  "src": "N",
+  "arch": "SF_ALL",
+  "seed": 3004,
+  "min_zeta": 0.06832008994834103,
+  "min_zeta_below2k": 0.14514329860368813,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_ALL_P30A_DE_s3005.json",
+  "src": "N",
+  "arch": "SF_ALL",
+  "seed": 3005,
+  "min_zeta": 0.0889962143404607,
+  "min_zeta_below2k": 0.1677062849107163,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_ALL_P30A_DE_s3006.json",
+  "src": "N",
+  "arch": "SF_ALL",
+  "seed": 3006,
+  "min_zeta": 0.08696161535029541,
+  "min_zeta_below2k": 0.16190171951141077,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_ALL_P30A_DE_s3007.json",
+  "src": "N",
+  "arch": "SF_ALL",
+  "seed": 3007,
+  "min_zeta": 0.08856905948863948,
+  "min_zeta_below2k": 0.1591656056861153,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_ALL_P30A_DE_s3008.json",
+  "src": "N",
+  "arch": "SF_ALL",
+  "seed": 3008,
+  "min_zeta": 0.087487358113305,
+  "min_zeta_below2k": 0.16349430023739883,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_ALL_P30A_DE_s3009.json",
+  "src": "N",
+  "arch": "SF_ALL",
+  "seed": 3009,
+  "min_zeta": 0.09218095976432217,
+  "min_zeta_below2k": 0.16797930871887368,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_ALL_P30A_DE_s3010.json",
+  "src": "N",
+  "arch": "SF_ALL",
+  "seed": 3010,
+  "min_zeta": 0.08852747046235762,
+  "min_zeta_below2k": 0.15868303344321782,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLEAD_P30A_DE_s3001.json",
+  "src": "N",
+  "arch": "SF_PLEAD",
+  "seed": 3001,
+  "min_zeta": 0.08411023163543935,
+  "min_zeta_below2k": 0.1532442167827314,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLEAD_P30A_DE_s3002.json",
+  "src": "N",
+  "arch": "SF_PLEAD",
+  "seed": 3002,
+  "min_zeta": 0.09769828553655562,
+  "min_zeta_below2k": 0.16553551550740356,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLEAD_P30A_DE_s3003.json",
+  "src": "N",
+  "arch": "SF_PLEAD",
+  "seed": 3003,
+  "min_zeta": 0.09040110960610585,
+  "min_zeta_below2k": 0.16996878409337404,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLEAD_P30A_DE_s3004.json",
+  "src": "N",
+  "arch": "SF_PLEAD",
+  "seed": 3004,
+  "min_zeta": 0.09567218527584517,
+  "min_zeta_below2k": 0.16311497248648743,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLEAD_P30A_DE_s3005.json",
+  "src": "N",
+  "arch": "SF_PLEAD",
+  "seed": 3005,
+  "min_zeta": 0.08794387260129627,
+  "min_zeta_below2k": 0.16382465207478825,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLEAD_P30A_DE_s3006.json",
+  "src": "N",
+  "arch": "SF_PLEAD",
+  "seed": 3006,
+  "min_zeta": 0.07302653647770435,
+  "min_zeta_below2k": 0.15139400704765354,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLEAD_P30A_DE_s3007.json",
+  "src": "N",
+  "arch": "SF_PLEAD",
+  "seed": 3007,
+  "min_zeta": 0.08914247265362138,
+  "min_zeta_below2k": 0.1584179117691162,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLEAD_P30A_DE_s3008.json",
+  "src": "N",
+  "arch": "SF_PLEAD",
+  "seed": 3008,
+  "min_zeta": 0.09674932217548125,
+  "min_zeta_below2k": 0.19565219890261776,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLEAD_P30A_DE_s3009.json",
+  "src": "N",
+  "arch": "SF_PLEAD",
+  "seed": 3009,
+  "min_zeta": 0.08968837124232173,
+  "min_zeta_below2k": 0.1622311673612947,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLEAD_P30A_DE_s3010.json",
+  "src": "N",
+  "arch": "SF_PLEAD",
+  "seed": 3010,
+  "min_zeta": 0.07631419532396497,
+  "min_zeta_below2k": 0.16915464254563511,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLUS_P30A_DE_s3001.json",
+  "src": "N",
+  "arch": "SF_PLUS",
+  "seed": 3001,
+  "min_zeta": 0.07284125416966815,
+  "min_zeta_below2k": 0.1723693740728803,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLUS_P30A_DE_s3002.json",
+  "src": "N",
+  "arch": "SF_PLUS",
+  "seed": 3002,
+  "min_zeta": 0.1259972818907439,
+  "min_zeta_below2k": 0.22481075733083145,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLUS_P30A_DE_s3003.json",
+  "src": "N",
+  "arch": "SF_PLUS",
+  "seed": 3003,
+  "min_zeta": 0.08729804913603527,
+  "min_zeta_below2k": 0.1621268012941627,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLUS_P30A_DE_s3004.json",
+  "src": "N",
+  "arch": "SF_PLUS",
+  "seed": 3004,
+  "min_zeta": 0.1480038740019604,
+  "min_zeta_below2k": 0.1480038740019604,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLUS_P30A_DE_s3005.json",
+  "src": "N",
+  "arch": "SF_PLUS",
+  "seed": 3005,
+  "min_zeta": 0.07610596473940336,
+  "min_zeta_below2k": 0.14672856635803158,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLUS_P30A_DE_s3006.json",
+  "src": "N",
+  "arch": "SF_PLUS",
+  "seed": 3006,
+  "min_zeta": 0.09194751365304082,
+  "min_zeta_below2k": 0.16664104500817228,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLUS_P30A_DE_s3007.json",
+  "src": "N",
+  "arch": "SF_PLUS",
+  "seed": 3007,
+  "min_zeta": 0.09589880725579758,
+  "min_zeta_below2k": 0.15447708542635297,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLUS_P30A_DE_s3008.json",
+  "src": "N",
+  "arch": "SF_PLUS",
+  "seed": 3008,
+  "min_zeta": 0.10669190510344534,
+  "min_zeta_below2k": 0.17906401874437547,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLUS_P30A_DE_s3009.json",
+  "src": "N",
+  "arch": "SF_PLUS",
+  "seed": 3009,
+  "min_zeta": 0.08899717895638651,
+  "min_zeta_below2k": 0.16422836542207467,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SF_PLUS_P30A_DE_s3010.json",
+  "src": "N",
+  "arch": "SF_PLUS",
+  "seed": 3010,
+  "min_zeta": 0.08754408304274276,
+  "min_zeta_below2k": 0.19114812316378116,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SSDC_F_P30A_DE_s3001.json",
+  "src": "N",
+  "arch": "SSDC_F",
+  "seed": 3001,
+  "min_zeta": 0.08493995258354972,
+  "min_zeta_below2k": 0.1703005000683184,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SSDC_F_P30A_DE_s3002.json",
+  "src": "N",
+  "arch": "SSDC_F",
+  "seed": 3002,
+  "min_zeta": 0.08641857066703815,
+  "min_zeta_below2k": 0.17368404847570837,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SSDC_F_P30A_DE_s3003.json",
+  "src": "N",
+  "arch": "SSDC_F",
+  "seed": 3003,
+  "min_zeta": 0.09482906530446021,
+  "min_zeta_below2k": 0.18989620964507944,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SSDC_F_P30A_DE_s3004.json",
+  "src": "N",
+  "arch": "SSDC_F",
+  "seed": 3004,
+  "min_zeta": 0.06812688449835128,
+  "min_zeta_below2k": 0.1441491920093772,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SSDC_F_P30A_DE_s3005.json",
+  "src": "N",
+  "arch": "SSDC_F",
+  "seed": 3005,
+  "min_zeta": 0.08704705274391474,
+  "min_zeta_below2k": 0.16500368441870605,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SSDC_F_P30A_DE_s3006.json",
+  "src": "N",
+  "arch": "SSDC_F",
+  "seed": 3006,
+  "min_zeta": 0.08141080330161353,
+  "min_zeta_below2k": 0.18522793457207015,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SSDC_F_P30A_DE_s3007.json",
+  "src": "N",
+  "arch": "SSDC_F",
+  "seed": 3007,
+  "min_zeta": 0.08828053212821294,
+  "min_zeta_below2k": 0.16466225950901625,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SSDC_F_P30A_DE_s3008.json",
+  "src": "N",
+  "arch": "SSDC_F",
+  "seed": 3008,
+  "min_zeta": 0.09887324719645856,
+  "min_zeta_below2k": 0.1790659813621984,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SSDC_F_P30A_DE_s3009.json",
+  "src": "N",
+  "arch": "SSDC_F",
+  "seed": 3009,
+  "min_zeta": 0.12918276168455287,
+  "min_zeta_below2k": 0.20452986747974994,
+  "n_stable": 192
+ },
+ {
+  "file": "N1_SSDC_F_P30A_DE_s3010.json",
+  "src": "N",
+  "arch": "SSDC_F",
+  "seed": 3010,
+  "min_zeta": 0.11871741637943069,
+  "min_zeta_below2k": 0.18308697276499217,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SF_ALL_P30A_DE_s6101.json",
+  "src": "nocut",
+  "arch": "SF_ALL",
+  "seed": 6101,
+  "min_zeta": 0.1423376626945759,
+  "min_zeta_below2k": 0.1423376626945759,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SF_ALL_P30A_DE_s6102.json",
+  "src": "nocut",
+  "arch": "SF_ALL",
+  "seed": 6102,
+  "min_zeta": 0.21585636166696753,
+  "min_zeta_below2k": 0.2763458714128424,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SF_ALL_P30A_DE_s6103.json",
+  "src": "nocut",
+  "arch": "SF_ALL",
+  "seed": 6103,
+  "min_zeta": 0.18511860965506485,
+  "min_zeta_below2k": 0.24586005046490222,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SF_ALL_P30A_DE_s6104.json",
+  "src": "nocut",
+  "arch": "SF_ALL",
+  "seed": 6104,
+  "min_zeta": 0.2171830226401849,
+  "min_zeta_below2k": 0.2619063182292965,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SF_ALL_P30A_DE_s6105.json",
+  "src": "nocut",
+  "arch": "SF_ALL",
+  "seed": 6105,
+  "min_zeta": 0.21181738928418195,
+  "min_zeta_below2k": 0.2522941728222606,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SF_PLEAD_P30A_DE_s6101.json",
+  "src": "nocut",
+  "arch": "SF_PLEAD",
+  "seed": 6101,
+  "min_zeta": 0.21165805231112683,
+  "min_zeta_below2k": 0.26918692548067025,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SF_PLEAD_P30A_DE_s6102.json",
+  "src": "nocut",
+  "arch": "SF_PLEAD",
+  "seed": 6102,
+  "min_zeta": 0.18397497400848842,
+  "min_zeta_below2k": 0.2105428402446989,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SF_PLEAD_P30A_DE_s6103.json",
+  "src": "nocut",
+  "arch": "SF_PLEAD",
+  "seed": 6103,
+  "min_zeta": 0.16548705769264238,
+  "min_zeta_below2k": 0.16548705769264238,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SF_PLEAD_P30A_DE_s6104.json",
+  "src": "nocut",
+  "arch": "SF_PLEAD",
+  "seed": 6104,
+  "min_zeta": 0.20098917061474386,
+  "min_zeta_below2k": 0.29277151779569305,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SF_PLEAD_P30A_DE_s6105.json",
+  "src": "nocut",
+  "arch": "SF_PLEAD",
+  "seed": 6105,
+  "min_zeta": 0.17581251563929556,
+  "min_zeta_below2k": 0.22961671735311118,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SSDC_F_P30A_DE_s6101.json",
+  "src": "nocut",
+  "arch": "SSDC_F",
+  "seed": 6101,
+  "min_zeta": 0.20627997861349123,
+  "min_zeta_below2k": 0.27128667118879546,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SSDC_F_P30A_DE_s6102.json",
+  "src": "nocut",
+  "arch": "SSDC_F",
+  "seed": 6102,
+  "min_zeta": 0.20539463600097296,
+  "min_zeta_below2k": 0.29539241374772013,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SSDC_F_P30A_DE_s6103.json",
+  "src": "nocut",
+  "arch": "SSDC_F",
+  "seed": 6103,
+  "min_zeta": 0.2111329710326726,
+  "min_zeta_below2k": 0.3012131997745723,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SSDC_F_P30A_DE_s6104.json",
+  "src": "nocut",
+  "arch": "SSDC_F",
+  "seed": 6104,
+  "min_zeta": 0.199269099302249,
+  "min_zeta_below2k": 0.29139867642804096,
+  "n_stable": 192
+ },
+ {
+  "file": "O4nocut_SSDC_F_P30A_DE_s6105.json",
+  "src": "nocut",
+  "arch": "SSDC_F",
+  "seed": 6105,
+  "min_zeta": 0.16192224115578133,
+  "min_zeta_below2k": 0.16192224115578133,
+  "n_stable": 192
+ }
+]

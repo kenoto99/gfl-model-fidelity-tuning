@@ -1,0 +1,49 @@
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+[13:39:30] N1_SF_ALL_P30A_DE_s3001.json train 0.5147 J 0.5147 hold 0.1311 K 0.000 rho 0.287 wall 1476s
+[13:43:05] N1_SSDC_F_P30A_DE_s3001.json train 0.4663 J 0.4663 hold 0.1254 K 0.000 rho 0.302 wall 1691s
+[14:12:08] N1_SF_ALL_P30A_DE_s3002.json train 0.5075 J 0.5075 hold 0.1330 K 0.000 rho 0.282 wall 1952s
+[14:28:05] N1_SSDC_F_P30A_DE_s3002.json train 0.4925 J 0.4925 hold 0.1281 K 0.077 rho 0.296 wall 2694s
+[14:45:18] N1_SF_ALL_P30A_DE_s3003.json train 0.5066 J 0.5066 hold 0.1312 K 0.000 rho 0.285 wall 1987s
+[14:56:06] N1_SSDC_F_P30A_DE_s3003.json train 0.4748 J 0.4748 hold 0.1396 K 1.074 rho 0.266 wall 1678s
+[15:07:46] N1_SF_ALL_P30A_DE_s3004.json train 0.3948 J 0.3948 hold 0.1033 K 0.000 rho 0.371 wall 1345s
+[15:19:44] N1_SSDC_F_P30A_DE_s3004.json train 0.3952 J 0.3952 hold 0.1036 K 0.000 rho 0.370 wall 1414s
+[15:30:41] N1_SF_ALL_P30A_DE_s3005.json train 0.5191 J 0.5191 hold 0.1327 K 0.000 rho 0.283 wall 1372s
+[15:45:23] N1_SSDC_F_P30A_DE_s3005.json train 0.5055 J 0.5055 hold 0.1302 K 0.000 rho 0.290 wall 1536s
+[15:53:00] N1_SF_ALL_P30A_DE_s3006.json train 0.5064 J 0.5064 hold 0.1299 K 0.000 rho 0.290 wall 1336s
+[16:11:31] N1_SSDC_F_P30A_DE_s3006.json train 0.3847 J 0.3847 hold 0.1096 K 0.738 rho 0.350 wall 1565s
+[16:15:17] N1_SF_ALL_P30A_DE_s3007.json train 0.5062 J 0.5062 hold 0.1320 K 0.000 rho 0.284 wall 1334s
+[16:37:20] N1_SSDC_F_P30A_DE_s3007.json train 0.5150 J 0.5150 hold 0.1319 K 0.000 rho 0.285 wall 1546s
+[16:37:49] N1_SF_ALL_P30A_DE_s3008.json train 0.5147 J 0.5147 hold 0.1308 K 0.000 rho 0.288 wall 1350s
+[17:00:08] N1_SF_ALL_P30A_DE_s3009.json train 0.5074 J 0.5074 hold 0.1376 K 0.000 rho 0.270 wall 1335s
+[17:03:16] N1_SSDC_F_P30A_DE_s3008.json train 0.4649 J 0.4649 hold 0.1454 K 0.254 rho 0.249 wall 1553s
+[17:25:20] N1_SSDC_F_P30A_DE_s3009.json train 0.4940 J 0.4940 hold 0.1927 K 0.030 rho 0.161 wall 1509s
+[17:25:28] N1_SF_ALL_P30A_DE_s3010.json train 0.5051 J 0.5051 hold 0.1315 K 0.000 rho 0.284 wall 1329s
+[17:49:11] N1_SF_PLEAD_P30A_DE_s3001.json train 0.4255 J 0.4255 hold 0.1234 K 0.000 rho 0.303 wall 1420s
+[17:51:30] N1_SSDC_F_P30A_DE_s3010.json train 0.5076 J 0.5076 hold 0.1778 K 0.120 rho 0.184 wall 1568s
+[18:16:50] N1_SF_PLEAD_P30A_DE_s3002.json train 0.4594 J 0.4594 hold 0.1427 K 0.000 rho 0.251 wall 1517s
+[18:18:15] N1_SF_PLUS_P30A_DE_s3001.json train 0.3942 J 0.3942 hold 0.1061 K 0.000 rho 0.361 wall 1740s
+[18:42:21] N1_SF_PLEAD_P30A_DE_s3003.json train 0.5012 J 0.5012 hold 0.1342 K 0.000 rho 0.279 wall 1444s
+[18:45:01] N1_SF_PLUS_P30A_DE_s3002.json train 0.3602 J 0.3602 hold 0.1651 K 0.000 rho 0.212 wall 1687s
+[19:09:08] N1_SF_PLEAD_P30A_DE_s3004.json train 0.4807 J 0.4807 hold 0.1399 K 0.000 rho 0.258 wall 1444s
+[19:10:32] N1_SF_PLUS_P30A_DE_s3003.json train 0.5057 J 0.5057 hold 0.1299 K 0.000 rho 0.290 wall 1687s
+[19:33:50] N1_SF_PLEAD_P30A_DE_s3005.json train 0.5117 J 0.5117 hold 0.1315 K 0.000 rho 0.286 wall 1394s
+[19:36:21] N1_SF_PLUS_P30A_DE_s3004.json train 0.3663 J 0.3702 hold 0.1753 K 0.000 rho 0.090 wall 1630s
+[19:59:24] N1_SF_PLEAD_P30A_DE_s3006.json train 0.3662 J 0.3662 hold 0.1104 K 0.000 rho 0.347 wall 1379s
+[20:00:46] N1_SF_PLUS_P30A_DE_s3005.json train 0.4356 J 0.4356 hold 0.1145 K 0.000 rho 0.334 wall 1612s
+[20:23:57] N1_SF_PLEAD_P30A_DE_s3007.json train 0.5039 J 0.5039 hold 0.1325 K 0.000 rho 0.282 wall 1388s
+[20:26:54] N1_SF_PLUS_P30A_DE_s3006.json train 0.5227 J 0.5227 hold 0.1373 K 0.000 rho 0.271 wall 1646s
+[20:50:00] N1_SF_PLEAD_P30A_DE_s3008.json train 0.4338 J 0.4338 hold 0.1402 K 0.000 rho 0.263 wall 1384s
+[20:50:43] N1_SF_PLUS_P30A_DE_s3007.json train 0.4182 J 0.4182 hold 0.1399 K 0.000 rho 0.258 wall 1603s
+[21:13:40] N1_SF_PLEAD_P30A_DE_s3009.json train 0.4995 J 0.4995 hold 0.1329 K 0.000 rho 0.280 wall 1375s
+[21:16:59] N1_SF_PLUS_P30A_DE_s3008.json train 0.5600 J 0.5600 hold 0.1569 K 0.000 rho 0.222 wall 1615s

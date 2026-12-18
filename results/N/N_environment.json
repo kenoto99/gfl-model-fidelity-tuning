@@ -1,0 +1,10 @@
+{
+ "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+ "platform": "Linux-6.18.44-fc-v114-x86_64-with-glibc2.39",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "matplotlib": "3.11.2",
+ "cma": "4.5.0",
+ "cpus": 2,
+ "note": "all Phase-N runs on this 2-CPU cloud container; python3 -I"
+}

@@ -1,0 +1,28 @@
+[03:10:15] O2_A_LCL_SF_ALL_P30A_DE_s8002.json train -1.1226 J -1.1226 viol 0.000 hold -1.1846 stable 92/192 val 12/24 K_ad 0.000 fc 78 wall 597s
+[03:15:43] O2_A_LCLp_SF_ALL_P30A_DE_s8002.json train -1.0105 J -1.0105 viol 0.000 hold -1.0977 stable 172/192 val 12/24 K_ad 0.000 fc 79 wall 421s
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "/home/claude/pkgO/src/O2_run.py", line 39, in job
+    r = M.de_run(arch, CLS, seed, BUDGET, "O2", f"O2_{name}")
+  File "/home/claude/pkgO/src/M_opt.py", line 114, in de_run
+    if S["i_gen"] % POP == 0: S["ptraj"].append((S["nev"], encode(S["best"][1]).tolist()))
+                                                           ~~~~~~^^^^^^^^^^^^^^
+  File "/home/claude/pkgO/src/M_opt.py", line 67, in encode
+    x = np.array([p[v] for v in V], float)
+                  ~^^^
+TypeError: 'NoneType' object is not subscriptable
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/pkgO/src/O2_run.py", line 68, in <module>
+    for fn in pool.imap_unordered(job, jobs, chunksize=1): pass
+              ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/multiprocessing/pool.py", line 873, in next
+    raise value
+TypeError: 'NoneType' object is not subscriptable

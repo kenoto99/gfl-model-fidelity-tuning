@@ -1,0 +1,83 @@
+{
+ "grid": [
+  {
+   "group": "PLL natural frequency [rad/s]",
+   "kind": "plant",
+   "key": "wn_pll",
+   "values": [
+    153.93804002589985,
+    186.92476288859268,
+    252.8982086139783,
+    285.88493147667117
+   ],
+   "rationale": "+-30 % tuning/measurement-bandwidth spread around 35 Hz; PLL bandwidth is the principal driver of the weak-grid mode (Phase A)"
+  },
+  {
+   "group": "Grid X/R",
+   "kind": "plant",
+   "key": "XR",
+   "values": [
+    5.0,
+    7.5,
+    15.0,
+    20.0
+   ],
+   "rationale": "5-20 spans distribution to transmission-level weak-grid equivalents"
+  },
+  {
+   "group": "Current-loop bandwidth [rad/s]",
+   "kind": "plant",
+   "key": "alpha_c",
+   "values": [
+    628.3185307179587,
+    942.4777960769379,
+    1570.7963267948967,
+    1884.9555921538758
+   ],
+   "rationale": "+-50 % around 2*pi*200 rad/s: slower loops (limited sampling) to faster loops"
+  },
+  {
+   "group": "Measurement filter cut-off [Hz]",
+   "kind": "ctl",
+   "key": "fc_hz",
+   "values": [
+    100.0,
+    150.0,
+    300.0,
+    500.0
+   ],
+   "rationale": "controller-side; nominal 200 Hz"
+  },
+  {
+   "group": "Controller delay [s]",
+   "kind": "ctl",
+   "key": "Td",
+   "values": [
+    0.0005,
+    0.002,
+    0.003,
+    0.005
+   ],
+   "rationale": "0.5-5 ms execution/measurement delay; nominal 1 ms"
+  }
+ ],
+ "scr_est_err": [
+  -0.2,
+  -0.1,
+  0.1,
+  0.2
+ ],
+ "scr_set": [
+  1.25,
+  1.4,
+  1.6,
+  2.0,
+  3.0
+ ],
+ "spec": {
+  "zeta_P": 0.55,
+  "zeta_C": 0.4,
+  "tol": 0.002,
+  "guard": -1.0
+ }
+}

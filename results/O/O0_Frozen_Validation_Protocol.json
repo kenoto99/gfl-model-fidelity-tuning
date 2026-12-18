@@ -1,0 +1,113 @@
+{
+ "phase": "O",
+ "frozen_at_utc": "2026-10-12T22:50:56Z",
+ "status": "FROZEN before any O1/O2 optimisation run (only the two 60-evaluation smoke runs O1smoke_* existed, labelled, not used)",
+ "code_sha256": {
+  "O_sampled.py": "b9442a32a4fe000f6d93d5c64100c0a7feb16d07474956ac941dc2419f33fde1",
+  "O_objective.py": "5f289c2a881eaf364fc0542447bee72d4c629edaddddffba30a06b3fffde64e4",
+  "O1_run.py": "b992c07f6b16c6ee5aaf16ed08a61cdf87ad65aa651cce64dc0a74d002a819c0",
+  "O_emt.py": "aa8b5f6bda3a8f6e1b1bb7f362225e69cd9bc9d359295095860e8c88174932ff",
+  "O1_verify.py": "d81d56d542c091ada60cd19cbb9152d39aad32d6e248335db66ac0e65136e451",
+  "O0_verify.py": "460102142b3e9261fe04e303340f23cda2a698dbb7a4da55fce4af476ca818fb",
+  "N3_emt.py": "7503bf9703c5e90166589cf7aa7d51dd32df6f568966ffee52e4eae652f020df",
+  "N1_objective.py": "9eee31fb9f749de16760e4590ce3d42d752da9574ef4889acdcc30cea6a4f915",
+  "M_opt.py": "433d8069e29219af1db4adeb322227c12e657421078aee3f9a5a0f0742583262",
+  "K4_2_optimize.py": "c4c1c0d97ec392fa8858b1275dfdc62ef3f44d526fa333813d3a9021eba664ba",
+  "K_s3_validate.py": "3c804c491eda7c4613bda07b6e2ac3748073e2ef43e82cd2384122d142b471d8"
+ },
+ "plants": {
+  "O1": "L filter (X_f 0.15, R_f 0.005 pu), Thevenin grid SCR/X/R, averaged converter, 5 kHz sampling = PWM carrier",
+  "O2": {
+   "C05": "L + PCC shunt B_c 0.05 pu (undamped)",
+   "LCL_p0": "X1 0.10, X2 0.05, B_c 0.05, R_d 0 (undamped)",
+   "LCL_p": "as LCL_p0 with series R_d 0.3 pu (passive, Liserre rule)",
+   "LCL_AD": "LCL_p0 + capacitor-current feedback v_cmd -= K_ad i_c, i_c = i1 - i2 sampled at the carrier valley with the same 5 kHz sampling and the same computation delay as the current loop (no ideal measurement)",
+   "uncertainty": "B_c +-30 %, X2 +-30 %, xf_plant (both inductors) 0.8/1.2 in hold-out H2"
+  }
+ },
+ "sampled_data_model": "O_sampled.Sampled: linearised discrete-time one-sample map of the averaged digital converter (exact ZOH integration of the plant over the period incl. fractional delay; PCC-voltage period average + T_s/2 rotation; discrete PLL/PI/SSDC as the N3 EMT); classification: LINEARISED DISCRETE-TIME, exact for the averaged system; NOT a switching or lifted model",
+ "stability_criterion": "rho(A_d) < 1 (hard); deadbeat buffer states |z| < 1e-8 excluded only from the damping computation, never from rho",
+ "mode_mapping": "s = log(z)/T_s, principal branch |Im s| <= pi/T_s; f is alias-ambiguous (f vs k f_s +- f); Nyquist (negative real) poles counted as oscillatory",
+ "primary_objective": "J = min over the 28 Phase-N training cases of zeta_case; zeta_case = min damping over oscillatory modes if rho < 1, else -min(rho, 2); case failure (equilibrium residual > 1e-6) = -2; objective = J - violation",
+ "separately_reported": [
+  "rho",
+  "zeta_min and its principal-branch frequency",
+  "real-pole decay = -max Re s",
+  "low-frequency (<100 Hz) damping zeta_lf",
+  "Class-P tracking metrics"
+ ],
+ "constraints": {
+  "limits": "+1 per training case with an active current/voltage limit",
+  "class_P30A": "PLL -3 dB bandwidth >= 30 Hz and peak <= 2 (REF SCR 3 / 300 us); i_q rise <= 30 ms, 5 % settle <= 60 ms (REF and WEAK SCR 1.25 / 300 us); i_d -3 dB bandwidth >= 50 Hz (REF, WEAK); penalty x10; all computed on the SAMPLED model",
+  "ssdc_effort": "max |H(dE -> u)| over 1-1000 Hz <= 0.5 (SSDC architectures; x10)",
+  "identical_for_all_architectures": true
+ },
+ "architectures_O1": {
+  "A": "SF_ALL (fc_cl, fz_cl, fn_pll, z_pll, g, pf, Rv, Tp_us; predictor on)",
+  "B": "SSDC_F (A + K, phi, fll)",
+  "C": "SF_PLEAD (A + PLL lead phiP, fP: enhanced PLL-internal damping)",
+  "D": "SF_DFF (NEW: A + PCC feed-forward first-order low-pass f_ff in [50, 2500] Hz (log) + delay-compensation angle trim kth in [-0.5, 0.5] samples)",
+  "note": "Phase-N 'D' (SF_PLUS, lead + notch) is not re-optimised; it is re-scored in the ranking comparison"
+ },
+ "bounds": "M_opt.BOUNDSETS['EXP'] (unchanged) + f_ff, kth for D",
+ "training_set": "N1_objective.CASES (28; SCR 1.25-4.5, T_di 100-450 us, parameter and operating-point variants) - identical to Phase N",
+ "holdout_set": "K_s3_validate.holdout_cases() (192; SCR 1.1-5, T_di 50-600 us, H2-H5 variants); T_di < 100 us is not realisable (< T_s/2) and is evaluated at 100 us (flagged); never used for optimisation",
+ "validation_set": "M_opt.validation_cases() (24)",
+ "optimisation_O1": {
+  "primary": "DE rand/1/bin F 0.7 CR 0.9 pop 24 LHS, 4000 evaluations, seeds 6001-6010, architectures A B C D",
+  "secondary": "CMA-ES sigma0 0.25, 4000 evaluations, seeds 7001-7010, A and B only, run only if time allows after the primary",
+  "record_everything": "all runs kept incl. infeasible and failed; trace, counts, wall time"
+ },
+ "optimisation_O2": {
+  "plant": "LCL_p0 training = the 28 training cases on LCL_p0",
+  "designs": {
+   "A_LCL": "SF_ALL on LCL_p0 (no damping)",
+   "A_LCLp": "SF_ALL on LCL_p (passive damping)",
+   "B_LCL": "SF_ALL + K_ad in [0, 2] pu on LCL_p0 (active damping)"
+  },
+  "conditional": "C_LCL (SSDC) and D_LCL (SSDC + AD) only if the O1 SSDC verdict is not C (stop rule 2)",
+  "bounds_change": "fc_cl lower bound widened to 20 Hz for O2 (the 100 Hz bound was binding in N2b); all other bounds EXP",
+  "budget": "DE 5 seeds (8001-8005) x 2000 evaluations per design (reduced budget declared in advance)"
+ },
+ "primary_endpoint_O1": "hold-out min zeta (sampled metric, 192 cases) of B vs the strongest SSDC-free architecture (largest training median among A, C, D); Hodges-Lehmann shift B - SF over the 10 seeds, bootstrap 95 % CI (10 000 resamples, seed 0); P1 = training-selected B minus training-selected SF",
+ "secondary_endpoints_O1": {
+  "S1_lf": "same with the low-frequency (<100 Hz, PLL/grid/SSDC target band) hold-out min damping - the SSDC-sensitive endpoint required by U-N-2",
+  "S2": "number of stable hold-out cases",
+  "S3": "validation min zeta"
+ },
+ "ssdc_verdict_rule": "A: primary CI lower bound > 0 and HL >= 0.025; B: primary not met but S1_lf CI lower bound > 0 and HL >= 0.025, or a pre-declared sub-envelope effect; C otherwise. +0.050 reported as the historical reference only",
+ "methodological_significance": {
+  "M1_model_dependence": "a change of objective model (original continuous Pade / corrected continuous exact-delay / sampled / EMT) is practically meaningful for a design set if (a) any hold-out stability classification differs, or (b) |delta min zeta| >= 0.025 for a design, or (c) a pairwise ranking reversal occurs with |difference| >= 0.025 under both models; Kendall tau reported",
+  "M2_model_validation": "sampled model validated if the time-domain NRMSE vs the averaged EMT twin <= 0.05 for all verification cases AND identified modes of the switching EMT (ripple-cancelled by subtracting an identical no-event run) agree within 5 % frequency and 0.03 damping for >= 80 % of components with amplitude >= 5 %"
+ },
+ "ranking_comparison_O1.5": {
+  "design_set": "all Phase-N N1 winners (62 + 2 N1PH) and all O1 winners",
+  "objectives": [
+   "original continuous (Phase M Pade in-band metric, M_opt.lin_eval)",
+   "corrected continuous (N1 exact-delay, stored hold-out)",
+   "sampled (O_objective.lin_eval)",
+   "EMT (pre-selected subset: training-selected O1 and N1 winners per architecture)"
+  ]
+ },
+ "EMT_O3": {
+  "cases": "training-selected O1 winners (A,B,C,D) and training-selected N1 winners (A,B) at SCR {1.25, 5.0} x T_di {300, 500, 600, 700} us, +0.5 deg grid phase step, switching 5 kHz SPWM; O2 winners at SCR {1.25, 3, 5} / 300 us on their plant; large-signal: 0.3 pu sag 100 ms at SCR 3 / 300 us for the O1 training-selected A and B",
+  "sensitivity": "nsub 50 / 100 / 200 (timestep) for 2 cases; switching = sampling frequency 5 kHz vs 10 kHz (sampled model re-evaluated at T_s 100 us) for 2 cases",
+  "tolerances": "equilibrium P,Q,|V|,|I| within 0.01 pu; mode frequency 5 %; damping 0.03; classification identical",
+  "ripple_cancellation": "difference of event and no-event switching runs (deterministic)"
+ },
+ "failure_classes": [
+  "infeasible (violation > 0)",
+  "failed evaluation (exception / equilibrium)",
+  "unstable hold-out case (rho >= 1)",
+  "limit active",
+  "EMT divergence"
+ ],
+ "stopping_conditions": {
+  "SR1": "stop optimisation if the O1 verification (V2 NRMSE <= 0.05) fails",
+  "SR2": "no further SSDC variants if verdict C",
+  "SR3": "document infeasible LCL designs, no fabrication",
+  "SR4": "no full physical validation claim without independent evidence",
+  "SR5": "NO-GO if no novelty"
+ },
+ "historical_reference": "+0.050 damping improvement (Phases K-M) - reported, not a decision threshold"
+}

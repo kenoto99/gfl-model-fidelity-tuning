@@ -1,0 +1,32 @@
+B1_R_fullFF {'J': 0.3287261248156845, 'J_mean': 0.4063954640247288, 'n_stable': 30, 'u_gain': None, 'violation': 0.0}
+B2_Rff_g0.50 {'J': 0.5156091711168928, 'J_mean': 0.606794904590533, 'n_stable': 30, 'u_gain': None, 'violation': 0.0}
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+B3_Rff_g0.75 {'J': 0.48269222108981064, 'J_mean': 0.5997634697421752, 'n_stable': 30, 'u_gain': None, 'violation': 0.0}
+B4_Rff_g0.75+SSDC {'J': 0.6369272282618095, 'J_mean': 0.6746154263716914, 'n_stable': 30, 'u_gain': 0.5708250666148926, 'violation': 0.7082506661489263}
+B5_PLLonly_K3 {'J': 0.15471446267081143, 'J_mean': 0.3105611207166651, 'n_stable': 30, 'u_gain': None, 'violation': 0.0}
+B0_ORIG {'J': -0.2284917194847061, 'J_mean': 0.14283590896342926, 'n_stable': 23, 'u_gain': None, 'violation': 0.0}
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: divide by zero encountered in log
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: invalid value encountered in add
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: divide by zero encountered in log
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: invalid value encountered in log
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: invalid value encountered in add
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: invalid value encountered in multiply
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: invalid value encountered in multiply
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+/home/claude/pkgK/src/K_s3_optimize.py:89: RuntimeWarning: invalid value encountered in log
+  x = lo + z * (hi - lo); x = np.where(logv, np.exp(np.log(lo) + z * (np.log(hi) - np.log(lo))), x)
+wall 1991.6562824249268

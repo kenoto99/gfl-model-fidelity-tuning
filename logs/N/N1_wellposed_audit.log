@@ -1,0 +1,28 @@
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+{
+ "design_space_EXP": {
+  "n": 20000,
+  "frac_illposed_envelope": 0.03665,
+  "frac_illposed_stiff": 0.56265,
+  "frac_sigma_lt_0p1_envelope": 0.0434
+ },
+ "design_space_BASE": {
+  "n": 20000,
+  "frac_illposed_envelope": 0.0,
+  "frac_illposed_stiff": 0.04655
+ },
+ "winners_all_runs": {
+  "n": 62,
+  "max_rho_envelope": 0.5618171491091092,
+  "n_stiff_illposed": 15,
+  "min_scr_crossing": 10.88273904610845,
+  "n_holdout_ill_conditioned_total": 0,
+  "n_holdout_singular_total": 0,
+  "max_closed_form_err": 2.471641065426855e-09
+ }
+}

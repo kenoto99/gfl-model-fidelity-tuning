@@ -1,0 +1,3349 @@
+[
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 0,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 0,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 0,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 0,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 0,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 50,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 50,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 50,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 50,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 50,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 100,
+  "model": "exact",
+  "scr_boundary_grid": 1.15,
+  "note": "",
+  "bracket": 1.1,
+  "scr_boundary_exact_refined": 1.109387155765497,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 100,
+  "model": "pade3",
+  "scr_boundary_grid": 1.15,
+  "note": "",
+  "bracket": 1.1
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 100,
+  "model": "pade5",
+  "scr_boundary_grid": 1.15,
+  "note": "",
+  "bracket": 1.1
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 100,
+  "model": "pade7",
+  "scr_boundary_grid": 1.15,
+  "note": "",
+  "bracket": 1.1
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 100,
+  "model": "pade9",
+  "scr_boundary_grid": 1.15,
+  "note": "",
+  "bracket": 1.1
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 150,
+  "model": "exact",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9,
+  "scr_boundary_exact_refined": 1.9329723417727689,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 150,
+  "model": "pade3",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 150,
+  "model": "pade5",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 150,
+  "model": "pade7",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 150,
+  "model": "pade9",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 200,
+  "model": "exact",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 200,
+  "model": "pade3",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 200,
+  "model": "pade5",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 200,
+  "model": "pade7",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 200,
+  "model": "pade9",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 250,
+  "model": "exact",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 250,
+  "model": "pade3",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 250,
+  "model": "pade5",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 250,
+  "model": "pade7",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 250,
+  "model": "pade9",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 300,
+  "model": "exact",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 300,
+  "model": "pade3",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 300,
+  "model": "pade5",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 300,
+  "model": "pade7",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 300,
+  "model": "pade9",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 350,
+  "model": "exact",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 350,
+  "model": "pade3",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 350,
+  "model": "pade5",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 350,
+  "model": "pade7",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 350,
+  "model": "pade9",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 400,
+  "model": "exact",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 400,
+  "model": "pade3",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 400,
+  "model": "pade5",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 400,
+  "model": "pade7",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 400,
+  "model": "pade9",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 450,
+  "model": "exact",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 450,
+  "model": "pade3",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 450,
+  "model": "pade5",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 450,
+  "model": "pade7",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "Classical_adaptive_offline_table",
+  "delay_us": 450,
+  "model": "pade9",
+  "scr_boundary_grid": null,
+  "note": "unstable at SCR 3.0",
+  "bracket": null
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 0,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 0,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 0,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 0,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 0,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 50,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 50,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 50,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 50,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 50,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 100,
+  "model": "exact",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05,
+  "scr_boundary_exact_refined": 1.064313318823908,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 100,
+  "model": "pade3",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 100,
+  "model": "pade5",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 100,
+  "model": "pade7",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 100,
+  "model": "pade9",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 150,
+  "model": "exact",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25,
+  "scr_boundary_exact_refined": 1.2876523959843242,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 150,
+  "model": "pade3",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 150,
+  "model": "pade5",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 150,
+  "model": "pade7",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 150,
+  "model": "pade9",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 200,
+  "model": "exact",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5,
+  "scr_boundary_exact_refined": 1.5020664439587712,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 200,
+  "model": "pade3",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 200,
+  "model": "pade5",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 200,
+  "model": "pade7",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 200,
+  "model": "pade9",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 250,
+  "model": "exact",
+  "scr_boundary_grid": 1.75,
+  "note": "",
+  "bracket": 1.7,
+  "scr_boundary_exact_refined": 1.7169373704798199,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 250,
+  "model": "pade3",
+  "scr_boundary_grid": 1.75,
+  "note": "",
+  "bracket": 1.7
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 250,
+  "model": "pade5",
+  "scr_boundary_grid": 1.75,
+  "note": "",
+  "bracket": 1.7
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 250,
+  "model": "pade7",
+  "scr_boundary_grid": 1.75,
+  "note": "",
+  "bracket": 1.7
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 250,
+  "model": "pade9",
+  "scr_boundary_grid": 1.75,
+  "note": "",
+  "bracket": 1.7
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 300,
+  "model": "exact",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9,
+  "scr_boundary_exact_refined": 1.9374783163384066,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 300,
+  "model": "pade3",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 300,
+  "model": "pade5",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 300,
+  "model": "pade7",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 300,
+  "model": "pade9",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 350,
+  "model": "exact",
+  "scr_boundary_grid": 2.2,
+  "note": "",
+  "bracket": 2.15,
+  "scr_boundary_exact_refined": 2.1676290048099105,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 350,
+  "model": "pade3",
+  "scr_boundary_grid": 2.2,
+  "note": "",
+  "bracket": 2.15
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 350,
+  "model": "pade5",
+  "scr_boundary_grid": 2.2,
+  "note": "",
+  "bracket": 2.15
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 350,
+  "model": "pade7",
+  "scr_boundary_grid": 2.2,
+  "note": "",
+  "bracket": 2.15
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 350,
+  "model": "pade9",
+  "scr_boundary_grid": 2.2,
+  "note": "",
+  "bracket": 2.15
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 400,
+  "model": "exact",
+  "scr_boundary_grid": 2.45,
+  "note": "",
+  "bracket": 2.4,
+  "scr_boundary_exact_refined": 2.411199768034882,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 400,
+  "model": "pade3",
+  "scr_boundary_grid": 2.45,
+  "note": "",
+  "bracket": 2.4
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 400,
+  "model": "pade5",
+  "scr_boundary_grid": 2.45,
+  "note": "",
+  "bracket": 2.4
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 400,
+  "model": "pade7",
+  "scr_boundary_grid": 2.45,
+  "note": "",
+  "bracket": 2.4
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 400,
+  "model": "pade9",
+  "scr_boundary_grid": 2.45,
+  "note": "",
+  "bracket": 2.4
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 450,
+  "model": "exact",
+  "scr_boundary_grid": 2.7,
+  "note": "",
+  "bracket": 2.65,
+  "scr_boundary_exact_refined": 2.6721821862327815,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 450,
+  "model": "pade3",
+  "scr_boundary_grid": 2.7,
+  "note": "",
+  "bracket": 2.65
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 450,
+  "model": "pade5",
+  "scr_boundary_grid": 2.7,
+  "note": "",
+  "bracket": 2.65
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 450,
+  "model": "pade7",
+  "scr_boundary_grid": 2.7,
+  "note": "",
+  "bracket": 2.65
+ },
+ {
+  "controller": "F_robust_fixed",
+  "delay_us": 450,
+  "model": "pade9",
+  "scr_boundary_grid": 2.7,
+  "note": "",
+  "bracket": 2.65
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 0,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 0,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 0,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 0,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 0,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 50,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 50,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 50,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 50,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 50,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 100,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 100,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 100,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 100,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 100,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 150,
+  "model": "exact",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05,
+  "scr_boundary_exact_refined": 1.0741809082439489,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 150,
+  "model": "pade3",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 150,
+  "model": "pade5",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 150,
+  "model": "pade7",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 150,
+  "model": "pade9",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 200,
+  "model": "exact",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25,
+  "scr_boundary_exact_refined": 1.2957416177431231,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 200,
+  "model": "pade3",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 200,
+  "model": "pade5",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 200,
+  "model": "pade7",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 200,
+  "model": "pade9",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 250,
+  "model": "exact",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5,
+  "scr_boundary_exact_refined": 1.5059719570341739,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 250,
+  "model": "pade3",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 250,
+  "model": "pade5",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 250,
+  "model": "pade7",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 250,
+  "model": "pade9",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 300,
+  "model": "exact",
+  "scr_boundary_grid": 1.75,
+  "note": "",
+  "bracket": 1.7,
+  "scr_boundary_exact_refined": 1.7176975528548224,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 300,
+  "model": "pade3",
+  "scr_boundary_grid": 1.75,
+  "note": "",
+  "bracket": 1.7
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 300,
+  "model": "pade5",
+  "scr_boundary_grid": 1.75,
+  "note": "",
+  "bracket": 1.7
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 300,
+  "model": "pade7",
+  "scr_boundary_grid": 1.75,
+  "note": "",
+  "bracket": 1.7
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 300,
+  "model": "pade9",
+  "scr_boundary_grid": 1.75,
+  "note": "",
+  "bracket": 1.7
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 350,
+  "model": "exact",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9,
+  "scr_boundary_exact_refined": 1.936899112483042,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 350,
+  "model": "pade3",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 350,
+  "model": "pade5",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 350,
+  "model": "pade7",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 350,
+  "model": "pade9",
+  "scr_boundary_grid": 1.95,
+  "note": "",
+  "bracket": 1.9
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 400,
+  "model": "exact",
+  "scr_boundary_grid": 2.2,
+  "note": "",
+  "bracket": 2.15,
+  "scr_boundary_exact_refined": 2.1680701934041475,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 400,
+  "model": "pade3",
+  "scr_boundary_grid": 2.2,
+  "note": "",
+  "bracket": 2.15
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 400,
+  "model": "pade5",
+  "scr_boundary_grid": 2.2,
+  "note": "",
+  "bracket": 2.15
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 400,
+  "model": "pade7",
+  "scr_boundary_grid": 2.2,
+  "note": "",
+  "bracket": 2.15
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 400,
+  "model": "pade9",
+  "scr_boundary_grid": 2.2,
+  "note": "",
+  "bracket": 2.15
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 450,
+  "model": "exact",
+  "scr_boundary_grid": 2.45,
+  "note": "",
+  "bracket": 2.4,
+  "scr_boundary_exact_refined": 2.41545419592157,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 450,
+  "model": "pade3",
+  "scr_boundary_grid": 2.45,
+  "note": "",
+  "bracket": 2.4
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 450,
+  "model": "pade5",
+  "scr_boundary_grid": 2.45,
+  "note": "",
+  "bracket": 2.4
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 450,
+  "model": "pade7",
+  "scr_boundary_grid": 2.45,
+  "note": "",
+  "bracket": 2.4
+ },
+ {
+  "controller": "J2A2_fixed_POSTHOC",
+  "delay_us": 450,
+  "model": "pade9",
+  "scr_boundary_grid": 2.45,
+  "note": "",
+  "bracket": 2.4
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 0,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 0,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 0,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 0,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 0,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 50,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 50,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 50,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 50,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 50,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 100,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 100,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 100,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 100,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 100,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 150,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 150,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 150,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 150,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 150,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 200,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 200,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 200,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 200,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 200,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 250,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 250,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 250,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 250,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 250,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 300,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 300,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 300,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 300,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 300,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 350,
+  "model": "exact",
+  "scr_boundary_grid": 1.55,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 1.5,
+  "scr_boundary_exact_refined": 1.5310222816997805,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 350,
+  "model": "pade3",
+  "scr_boundary_grid": 1.55,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 1.5
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 350,
+  "model": "pade5",
+  "scr_boundary_grid": 1.55,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 1.5
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 350,
+  "model": "pade7",
+  "scr_boundary_grid": 1.55,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 1.5
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 350,
+  "model": "pade9",
+  "scr_boundary_grid": 1.55,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 1.5
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 400,
+  "model": "exact",
+  "scr_boundary_grid": 1.8,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 1.75,
+  "scr_boundary_exact_refined": 1.7837411765051332,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 400,
+  "model": "pade3",
+  "scr_boundary_grid": 1.8,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 1.75
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 400,
+  "model": "pade5",
+  "scr_boundary_grid": 1.8,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 1.75
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 400,
+  "model": "pade7",
+  "scr_boundary_grid": 1.8,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 1.75
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 400,
+  "model": "pade9",
+  "scr_boundary_grid": 1.8,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 1.75
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 450,
+  "model": "exact",
+  "scr_boundary_grid": 2.05,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 2.0,
+  "scr_boundary_exact_refined": 2.0364780284665693,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 450,
+  "model": "pade3",
+  "scr_boundary_grid": 2.05,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 2.0
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 450,
+  "model": "pade5",
+  "scr_boundary_grid": 2.05,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 2.0
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 450,
+  "model": "pade7",
+  "scr_boundary_grid": 2.05,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 2.0
+ },
+ {
+  "controller": "J2A_robust_fixed",
+  "delay_us": 450,
+  "model": "pade9",
+  "scr_boundary_grid": 2.05,
+  "note": "non-monotone (stable island below boundary)",
+  "bracket": 2.0
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 0,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 0,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 0,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 0,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 0,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 50,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 50,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 50,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 50,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 50,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 100,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 100,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 100,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 100,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 100,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 150,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 150,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 150,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 150,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 150,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 200,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 200,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 200,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 200,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 200,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 250,
+  "model": "exact",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2,
+  "scr_boundary_exact_refined": 1.2153897779242009,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 250,
+  "model": "pade3",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 250,
+  "model": "pade5",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 250,
+  "model": "pade7",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 250,
+  "model": "pade9",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 300,
+  "model": "exact",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4,
+  "scr_boundary_exact_refined": 1.4477537117243415,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 300,
+  "model": "pade3",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 300,
+  "model": "pade5",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 300,
+  "model": "pade7",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 300,
+  "model": "pade9",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 350,
+  "model": "exact",
+  "scr_boundary_grid": 1.85,
+  "note": "",
+  "bracket": 1.8,
+  "scr_boundary_exact_refined": 1.8123655471932525,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 350,
+  "model": "pade3",
+  "scr_boundary_grid": 1.85,
+  "note": "",
+  "bracket": 1.8
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 350,
+  "model": "pade5",
+  "scr_boundary_grid": 1.85,
+  "note": "",
+  "bracket": 1.8
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 350,
+  "model": "pade7",
+  "scr_boundary_grid": 1.85,
+  "note": "",
+  "bracket": 1.8
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 350,
+  "model": "pade9",
+  "scr_boundary_grid": 1.85,
+  "note": "",
+  "bracket": 1.8
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 400,
+  "model": "exact",
+  "scr_boundary_grid": 2.4,
+  "note": "",
+  "bracket": 2.35,
+  "scr_boundary_exact_refined": 2.39733149362792,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 400,
+  "model": "pade3",
+  "scr_boundary_grid": 2.4,
+  "note": "",
+  "bracket": 2.35
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 400,
+  "model": "pade5",
+  "scr_boundary_grid": 2.4,
+  "note": "",
+  "bracket": 2.35
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 400,
+  "model": "pade7",
+  "scr_boundary_grid": 2.4,
+  "note": "",
+  "bracket": 2.35
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 400,
+  "model": "pade9",
+  "scr_boundary_grid": 2.4,
+  "note": "",
+  "bracket": 2.35
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 450,
+  "model": "exact",
+  "scr_boundary_grid": 2.95,
+  "note": "",
+  "bracket": 2.9,
+  "scr_boundary_exact_refined": 2.922015270998964,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 450,
+  "model": "pade3",
+  "scr_boundary_grid": 2.95,
+  "note": "",
+  "bracket": 2.9
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 450,
+  "model": "pade5",
+  "scr_boundary_grid": 2.95,
+  "note": "",
+  "bracket": 2.9
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 450,
+  "model": "pade7",
+  "scr_boundary_grid": 2.95,
+  "note": "",
+  "bracket": 2.9
+ },
+ {
+  "controller": "J2B_schedule",
+  "delay_us": 450,
+  "model": "pade9",
+  "scr_boundary_grid": 2.95,
+  "note": "",
+  "bracket": 2.9
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 0,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 0,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 0,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 0,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 0,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 50,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 50,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 50,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 50,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 50,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 100,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 100,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 100,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 100,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 100,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 150,
+  "model": "exact",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05,
+  "scr_boundary_exact_refined": 1.0508488053549006,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 150,
+  "model": "pade3",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 150,
+  "model": "pade5",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 150,
+  "model": "pade7",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 150,
+  "model": "pade9",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 200,
+  "model": "exact",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05,
+  "scr_boundary_exact_refined": 1.073584138621181,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 200,
+  "model": "pade3",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 200,
+  "model": "pade5",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 200,
+  "model": "pade7",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 200,
+  "model": "pade9",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 250,
+  "model": "exact",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05,
+  "scr_boundary_exact_refined": 1.098098676688466,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 250,
+  "model": "pade3",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 250,
+  "model": "pade5",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 250,
+  "model": "pade7",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 250,
+  "model": "pade9",
+  "scr_boundary_grid": 1.1,
+  "note": "",
+  "bracket": 1.05
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 300,
+  "model": "exact",
+  "scr_boundary_grid": 1.15,
+  "note": "",
+  "bracket": 1.1,
+  "scr_boundary_exact_refined": 1.1244969693002822,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 300,
+  "model": "pade3",
+  "scr_boundary_grid": 1.15,
+  "note": "",
+  "bracket": 1.1
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 300,
+  "model": "pade5",
+  "scr_boundary_grid": 1.15,
+  "note": "",
+  "bracket": 1.1
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 300,
+  "model": "pade7",
+  "scr_boundary_grid": 1.15,
+  "note": "",
+  "bracket": 1.1
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 300,
+  "model": "pade9",
+  "scr_boundary_grid": 1.15,
+  "note": "",
+  "bracket": 1.1
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 350,
+  "model": "exact",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15,
+  "scr_boundary_exact_refined": 1.1529264787331575,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 350,
+  "model": "pade3",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 350,
+  "model": "pade5",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 350,
+  "model": "pade7",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 350,
+  "model": "pade9",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 400,
+  "model": "exact",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15,
+  "scr_boundary_exact_refined": 1.1835347527646998,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 400,
+  "model": "pade3",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 400,
+  "model": "pade5",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 400,
+  "model": "pade7",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 400,
+  "model": "pade9",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 450,
+  "model": "exact",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2,
+  "scr_boundary_exact_refined": 1.2165907647978562,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 450,
+  "model": "pade3",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 450,
+  "model": "pade5",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 450,
+  "model": "pade7",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "J4_Rstab_M4_POSTHOC",
+  "delay_us": 450,
+  "model": "pade9",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 0,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 0,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 0,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 0,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 0,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 50,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 50,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 50,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 50,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 50,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 100,
+  "model": "exact",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 100,
+  "model": "pade3",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 100,
+  "model": "pade5",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 100,
+  "model": "pade7",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 100,
+  "model": "pade9",
+  "scr_boundary_grid": 1.05,
+  "note": "stable over whole grid (boundary below grid)",
+  "bracket": null
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 150,
+  "model": "exact",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2,
+  "scr_boundary_exact_refined": 1.220095929671193,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 150,
+  "model": "pade3",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 150,
+  "model": "pade5",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 150,
+  "model": "pade7",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 150,
+  "model": "pade9",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 200,
+  "model": "exact",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4,
+  "scr_boundary_exact_refined": 1.4429111185756043,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 200,
+  "model": "pade3",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 200,
+  "model": "pade5",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 200,
+  "model": "pade7",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 200,
+  "model": "pade9",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 250,
+  "model": "exact",
+  "scr_boundary_grid": 1.7,
+  "note": "",
+  "bracket": 1.65,
+  "scr_boundary_exact_refined": 1.6637145544246834,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 250,
+  "model": "pade3",
+  "scr_boundary_grid": 1.7,
+  "note": "",
+  "bracket": 1.65
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 250,
+  "model": "pade5",
+  "scr_boundary_grid": 1.7,
+  "note": "",
+  "bracket": 1.65
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 250,
+  "model": "pade7",
+  "scr_boundary_grid": 1.7,
+  "note": "",
+  "bracket": 1.65
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 250,
+  "model": "pade9",
+  "scr_boundary_grid": 1.7,
+  "note": "",
+  "bracket": 1.65
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 300,
+  "model": "exact",
+  "scr_boundary_grid": 1.9,
+  "note": "",
+  "bracket": 1.85,
+  "scr_boundary_exact_refined": 1.8894528928938081,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 300,
+  "model": "pade3",
+  "scr_boundary_grid": 1.9,
+  "note": "",
+  "bracket": 1.85
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 300,
+  "model": "pade5",
+  "scr_boundary_grid": 1.9,
+  "note": "",
+  "bracket": 1.85
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 300,
+  "model": "pade7",
+  "scr_boundary_grid": 1.9,
+  "note": "",
+  "bracket": 1.85
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 300,
+  "model": "pade9",
+  "scr_boundary_grid": 1.9,
+  "note": "",
+  "bracket": 1.85
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 350,
+  "model": "exact",
+  "scr_boundary_grid": 2.15,
+  "note": "",
+  "bracket": 2.1,
+  "scr_boundary_exact_refined": 2.1250793605393308,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 350,
+  "model": "pade3",
+  "scr_boundary_grid": 2.15,
+  "note": "",
+  "bracket": 2.1
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 350,
+  "model": "pade5",
+  "scr_boundary_grid": 2.15,
+  "note": "",
+  "bracket": 2.1
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 350,
+  "model": "pade7",
+  "scr_boundary_grid": 2.15,
+  "note": "",
+  "bracket": 2.1
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 350,
+  "model": "pade9",
+  "scr_boundary_grid": 2.15,
+  "note": "",
+  "bracket": 2.1
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 400,
+  "model": "exact",
+  "scr_boundary_grid": 2.4,
+  "note": "",
+  "bracket": 2.35,
+  "scr_boundary_exact_refined": 2.375229101296789,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 400,
+  "model": "pade3",
+  "scr_boundary_grid": 2.4,
+  "note": "",
+  "bracket": 2.35
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 400,
+  "model": "pade5",
+  "scr_boundary_grid": 2.4,
+  "note": "",
+  "bracket": 2.35
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 400,
+  "model": "pade7",
+  "scr_boundary_grid": 2.4,
+  "note": "",
+  "bracket": 2.35
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 400,
+  "model": "pade9",
+  "scr_boundary_grid": 2.4,
+  "note": "",
+  "bracket": 2.35
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 450,
+  "model": "exact",
+  "scr_boundary_grid": 2.65,
+  "note": "",
+  "bracket": 2.6,
+  "scr_boundary_exact_refined": 2.6446528965950864,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 450,
+  "model": "pade3",
+  "scr_boundary_grid": 2.65,
+  "note": "",
+  "bracket": 2.6
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 450,
+  "model": "pade5",
+  "scr_boundary_grid": 2.65,
+  "note": "",
+  "bracket": 2.6
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 450,
+  "model": "pade7",
+  "scr_boundary_grid": 2.65,
+  "note": "",
+  "bracket": 2.6
+ },
+ {
+  "controller": "PhaseB_fixed_original",
+  "delay_us": 450,
+  "model": "pade9",
+  "scr_boundary_grid": 2.65,
+  "note": "",
+  "bracket": 2.6
+ },
+ {
+  "controller": "none",
+  "delay_us": 0,
+  "model": "exact",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15,
+  "scr_boundary_exact_refined": 1.1899315537176591,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "none",
+  "delay_us": 0,
+  "model": "pade3",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15
+ },
+ {
+  "controller": "none",
+  "delay_us": 0,
+  "model": "pade5",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15
+ },
+ {
+  "controller": "none",
+  "delay_us": 0,
+  "model": "pade7",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15
+ },
+ {
+  "controller": "none",
+  "delay_us": 0,
+  "model": "pade9",
+  "scr_boundary_grid": 1.2,
+  "note": "",
+  "bracket": 1.15
+ },
+ {
+  "controller": "none",
+  "delay_us": 50,
+  "model": "exact",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2,
+  "scr_boundary_exact_refined": 1.2228727218758917,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "none",
+  "delay_us": 50,
+  "model": "pade3",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "none",
+  "delay_us": 50,
+  "model": "pade5",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "none",
+  "delay_us": 50,
+  "model": "pade7",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "none",
+  "delay_us": 50,
+  "model": "pade9",
+  "scr_boundary_grid": 1.25,
+  "note": "",
+  "bracket": 1.2
+ },
+ {
+  "controller": "none",
+  "delay_us": 100,
+  "model": "exact",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25,
+  "scr_boundary_exact_refined": 1.258135934491767,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "none",
+  "delay_us": 100,
+  "model": "pade3",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "none",
+  "delay_us": 100,
+  "model": "pade5",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "none",
+  "delay_us": 100,
+  "model": "pade7",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "none",
+  "delay_us": 100,
+  "model": "pade9",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "none",
+  "delay_us": 150,
+  "model": "exact",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25,
+  "scr_boundary_exact_refined": 1.2958432769280612,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "none",
+  "delay_us": 150,
+  "model": "pade3",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "none",
+  "delay_us": 150,
+  "model": "pade5",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "none",
+  "delay_us": 150,
+  "model": "pade7",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "none",
+  "delay_us": 150,
+  "model": "pade9",
+  "scr_boundary_grid": 1.3,
+  "note": "",
+  "bracket": 1.25
+ },
+ {
+  "controller": "none",
+  "delay_us": 200,
+  "model": "exact",
+  "scr_boundary_grid": 1.35,
+  "note": "",
+  "bracket": 1.3,
+  "scr_boundary_exact_refined": 1.3361718207598157,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "none",
+  "delay_us": 200,
+  "model": "pade3",
+  "scr_boundary_grid": 1.35,
+  "note": "",
+  "bracket": 1.3
+ },
+ {
+  "controller": "none",
+  "delay_us": 200,
+  "model": "pade5",
+  "scr_boundary_grid": 1.35,
+  "note": "",
+  "bracket": 1.3
+ },
+ {
+  "controller": "none",
+  "delay_us": 200,
+  "model": "pade7",
+  "scr_boundary_grid": 1.35,
+  "note": "",
+  "bracket": 1.3
+ },
+ {
+  "controller": "none",
+  "delay_us": 200,
+  "model": "pade9",
+  "scr_boundary_grid": 1.35,
+  "note": "",
+  "bracket": 1.3
+ },
+ {
+  "controller": "none",
+  "delay_us": 250,
+  "model": "exact",
+  "scr_boundary_grid": 1.4,
+  "note": "",
+  "bracket": 1.35,
+  "scr_boundary_exact_refined": 1.3793111054376788,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "none",
+  "delay_us": 250,
+  "model": "pade3",
+  "scr_boundary_grid": 1.4,
+  "note": "",
+  "bracket": 1.35
+ },
+ {
+  "controller": "none",
+  "delay_us": 250,
+  "model": "pade5",
+  "scr_boundary_grid": 1.4,
+  "note": "",
+  "bracket": 1.35
+ },
+ {
+  "controller": "none",
+  "delay_us": 250,
+  "model": "pade7",
+  "scr_boundary_grid": 1.4,
+  "note": "",
+  "bracket": 1.35
+ },
+ {
+  "controller": "none",
+  "delay_us": 250,
+  "model": "pade9",
+  "scr_boundary_grid": 1.4,
+  "note": "",
+  "bracket": 1.35
+ },
+ {
+  "controller": "none",
+  "delay_us": 300,
+  "model": "exact",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4,
+  "scr_boundary_exact_refined": 1.4255996501906945,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "none",
+  "delay_us": 300,
+  "model": "pade3",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4
+ },
+ {
+  "controller": "none",
+  "delay_us": 300,
+  "model": "pade5",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4
+ },
+ {
+  "controller": "none",
+  "delay_us": 300,
+  "model": "pade7",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4
+ },
+ {
+  "controller": "none",
+  "delay_us": 300,
+  "model": "pade9",
+  "scr_boundary_grid": 1.45,
+  "note": "",
+  "bracket": 1.4
+ },
+ {
+  "controller": "none",
+  "delay_us": 350,
+  "model": "exact",
+  "scr_boundary_grid": 1.5,
+  "note": "",
+  "bracket": 1.45,
+  "scr_boundary_exact_refined": 1.4752807931076912,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "none",
+  "delay_us": 350,
+  "model": "pade3",
+  "scr_boundary_grid": 1.5,
+  "note": "",
+  "bracket": 1.45
+ },
+ {
+  "controller": "none",
+  "delay_us": 350,
+  "model": "pade5",
+  "scr_boundary_grid": 1.5,
+  "note": "",
+  "bracket": 1.45
+ },
+ {
+  "controller": "none",
+  "delay_us": 350,
+  "model": "pade7",
+  "scr_boundary_grid": 1.5,
+  "note": "",
+  "bracket": 1.45
+ },
+ {
+  "controller": "none",
+  "delay_us": 350,
+  "model": "pade9",
+  "scr_boundary_grid": 1.5,
+  "note": "",
+  "bracket": 1.45
+ },
+ {
+  "controller": "none",
+  "delay_us": 400,
+  "model": "exact",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5,
+  "scr_boundary_exact_refined": 1.528865275945348,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "none",
+  "delay_us": 400,
+  "model": "pade3",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5
+ },
+ {
+  "controller": "none",
+  "delay_us": 400,
+  "model": "pade5",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5
+ },
+ {
+  "controller": "none",
+  "delay_us": 400,
+  "model": "pade7",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5
+ },
+ {
+  "controller": "none",
+  "delay_us": 400,
+  "model": "pade9",
+  "scr_boundary_grid": 1.55,
+  "note": "",
+  "bracket": 1.5
+ },
+ {
+  "controller": "none",
+  "delay_us": 450,
+  "model": "exact",
+  "scr_boundary_grid": 1.6,
+  "note": "",
+  "bracket": 1.55,
+  "scr_boundary_exact_refined": 1.5869945478939766,
+  "ap_rhp_at_boundary_plus_0.01": 0,
+  "ap_rhp_at_boundary_minus_0.01": 2
+ },
+ {
+  "controller": "none",
+  "delay_us": 450,
+  "model": "pade3",
+  "scr_boundary_grid": 1.6,
+  "note": "",
+  "bracket": 1.55
+ },
+ {
+  "controller": "none",
+  "delay_us": 450,
+  "model": "pade5",
+  "scr_boundary_grid": 1.6,
+  "note": "",
+  "bracket": 1.55
+ },
+ {
+  "controller": "none",
+  "delay_us": 450,
+  "model": "pade7",
+  "scr_boundary_grid": 1.6,
+  "note": "",
+  "bracket": 1.55
+ },
+ {
+  "controller": "none",
+  "delay_us": 450,
+  "model": "pade9",
+  "scr_boundary_grid": 1.6,
+  "note": "",
+  "bracket": 1.55
+ }
+]

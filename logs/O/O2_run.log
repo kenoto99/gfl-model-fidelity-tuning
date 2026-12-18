@@ -1,0 +1,5 @@
+[23:58:23] O2_A_LCL_SF_ALL_P30A_DE_s8001.json train -1.1251 J -1.1251 viol 0.000 hold -1.1817 stable 91/192 val 12/24 K_ad 0.000 fc 117 wall 1018s
+[23:58:47] O2_A_LCLp_SF_ALL_P30A_DE_s8001.json train -1.0189 J -1.0189 viol 0.000 hold -1.1063 stable 172/192 val 12/24 K_ad 0.000 fc 76 wall 1042s
+[00:18:52] O2_B1_LCL_SF_AD_P30A_DE_s8001.json train 0.0819 J 0.0819 viol 0.000 hold -1.0846 stable 183/192 val 12/24 K_ad -1.025 fc 39 wall 1224s
+[00:20:21] O2_B2_LCL_SF_AD_P30A_DE_s8001.json train 0.0802 J 0.0802 viol 0.000 hold -1.0638 stable 183/192 val 16/24 K_ad -0.715 fc 57 wall 1283s
+[00:29:58] O2_A_C05_SF_ALL_P30A_DE_s8001.json train -1.0523 J -1.0523 viol 0.000 hold -1.1339 stable 165/192 val 12/24 K_ad 0.000 fc 63 wall 661s

@@ -1,0 +1,40 @@
+/home/claude/pkgN/src/N2_model.py:94: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=20000); r = np.linalg.norm(res(z))
+EMT batch 24 runs 166 s
+EMT ripple-free twins 16 176 s
+PhaseM_BASE_SF_ALL L1 stable lin stable True eq True resp-mode True peak True nrmse dw/P 0.09521872460010915 0.5081938623742046
+PhaseM_BASE_SF_ALL L2 stable lin stable True eq True resp-mode False peak True nrmse dw/P 0.09418204049655292 0.29168530701972106
+PhaseM_BASE_SF_ALL L3 stable lin stable True eq True resp-mode None peak None nrmse dw/P None None
+PhaseM_BASE_SF_ALL L4 unstable lin stable True eq True resp-mode None peak None nrmse dw/P None None
+PhaseM_BASE_SF_ALL C1 unstable lin stable False eq False resp-mode None peak False nrmse dw/P nan nan
+PhaseM_BASE_SF_ALL X1 lost lin stable False eq False resp-mode None peak False nrmse dw/P nan nan
+PhaseM_BASE_SSDC_F L1 stable lin stable True eq True resp-mode False peak True nrmse dw/P 0.12656492323028207 0.28917248578990834
+PhaseM_BASE_SSDC_F L2 stable lin stable True eq True resp-mode False peak True nrmse dw/P 0.12490079249828533 0.6664436396799328
+PhaseM_BASE_SSDC_F L3 stable lin stable True eq True resp-mode None peak None nrmse dw/P None None
+PhaseM_BASE_SSDC_F L4 unstable lin stable True eq True resp-mode None peak None nrmse dw/P None None
+PhaseM_BASE_SSDC_F C1 unstable lin stable False eq False resp-mode False peak False nrmse dw/P 1.0 1.0
+PhaseM_BASE_SSDC_F X1 unstable lin stable False eq False resp-mode False peak False nrmse dw/P 1.0 1.0
+PhaseM_M2c_SF_ALL L1 stable lin stable True eq True resp-mode False peak True nrmse dw/P 0.11871879754699546 0.27839465521857654
+PhaseM_M2c_SF_ALL L2 stable lin stable True eq True resp-mode False peak True nrmse dw/P 0.06819777826622546 0.6986719606152187
+PhaseM_M2c_SF_ALL L3 unstable lin stable True eq True resp-mode None peak None nrmse dw/P None None
+PhaseM_M2c_SF_ALL L4 lost lin stable True eq True resp-mode None peak None nrmse dw/P None None
+/home/claude/pkgN/src/K4_model.py:171: RuntimeWarning: invalid value encountered in matmul
+  y[k] = C[i] @ x + D[i, j]; x = Ad @ x + Bd
+PhaseM_M2c_SF_ALL C1 unstable lin stable False eq False resp-mode None peak False nrmse dw/P nan nan
+PhaseM_M2c_SF_ALL X1 lost lin stable False eq False resp-mode None peak False nrmse dw/P nan nan
+PhaseM_M2c_SSDC_F L1 stable lin stable True eq True resp-mode False peak True nrmse dw/P 0.11034840521823458 0.4581879048931688
+PhaseM_M2c_SSDC_F L2 stable lin stable True eq True resp-mode False peak True nrmse dw/P 0.06797142480443866 2.8327109044515106
+Phassens PhaseM_BASE_SSDC_F 100 inst stable 99.94544679974665 -0.00033106559724810407
+w/P None None
+PhaseM_M2c_SSDC_F L4 lost lin stable True eq True resp-mode None peak None nrmse dw/P None None
+PhaseM_M2c_SSDC_F C1 unstable lin stable False eq False resp-mode None peak False nrmse dw/P nan nan
+PhaseM_M2c_SSDC_F X1 lost lin stable False eq False resp-mode None peak False nrmse dw/P nan nan
+sens PhaseM_BASE_SF_ALL 50 avg unstable 126.95190013425744 0.002702902191202057
+sens PhaseM_BASE_SF_ALL 100 avg stable 83.04914351921985 0.08586720326979995
+sens PhaseM_BASE_SF_ALL 200 avg stable 101.5611843046135 0.0030123677721279733
+sens PhaseM_BASE_SF_ALL 100 inst unstable 150.00686064837788 2.701131047356465e-05
+sens PhaseM_BASE_SSDC_F 50 avg stable 499.99999999999994 0.3494982791862137
+sens PhaseM_BASE_SSDC_F 100 avg stable 95.40416104682616 0.004286853219510867
+sens PhaseM_BASE_SSDC_F 200 avg stable 200.14081500650352 0.0003014570196159716
+sens PhaseM_BASE_SSDC_F 100 inst stable 99.94544679974665 -0.00033106559724810407

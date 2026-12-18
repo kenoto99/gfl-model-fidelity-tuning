@@ -1,0 +1,44 @@
+"""Phase-2 edits: RA (seed-matched arm), RD1/RD2 (switching-level ensemble and stability boundary) into main.tex. RB text is added by
+edits_phase3.py when the no-cut B/C runs finish.   python3 edits_phase2.py /home/claude/resub/tex/main.tex
+"""
+import sys, json
+fn = sys.argv[1]; s = open(fn).read(); log = []
+def rep(old, new, tag):
+    global s
+    n = s.count(old); assert n == 1, f"{tag}: {n} matches for: {old[:80]}"
+    s = s.replace(old, new); log.append(dict(tag=tag, old=old, new=new))
+R = lambda t: "\\rev{" + t + "}"
+
+# abstract: switching-level boundary
+rep("switching EMT simulations confirm stability, equilibria and transients but not switching-level damping values, and no hardware validation is claimed.",
+    "switching EMT simulations confirm stability, equilibria" + R(", transients and the predicted stability boundary (the delay at which the switching converter enters a limiter-bounded limit cycle lies within 0.1 sample of the delay at which the spectral radius of the map reaches one, at the frequency of the map's first unstable mode)") + " but not switching-level damping values, " + R("which decay within one to four samples and cannot be identified from records sampled at the controller rate,") + " and no hardware validation is claimed.", "abs-RD")
+
+# contribution item 1: verification chain mention of boundary test
+rep("with a \\rev{verification chain fixed in the frozen protocol} (averaged-EMT twin",
+    "with a \\rev{verification chain fixed in the frozen protocol} (averaged-EMT twin" + R(", switching-level stability-boundary test"), "contrib-RD")
+
+# Section V-C: revision arms paragraph after the post-hoc hypotheses sentence
+rep("\\rev{Both hypotheses, fixed in the change log before the runs, are met.}",
+    "\\rev{Both hypotheses, fixed in the change log before the runs, are met.}\n\n" +
+    R("Two further arms were added for this revision and declared in the same change log before they were run (Table~\\ref{tab:revision}). The seed-matched arm removes the last difference between the two campaigns for architecture A: the continuous exact-delay objective with the Nyquist cut was run again, with the optimiser, bounds, training set, constraints and budget unchanged, using the first five seeds of the sampled arm (6001--6005). Its five winners sit where the 3001--3010 seeds of the earlier campaign sat, at $T_p = 217$--$275$~$\\mu$s, $R_v = 0.36$--$0.50$\\,pu and $f_c = 490$--$500$\\,Hz, with hold-out minima of 0.072--0.088 under the sampled map and 0.108--0.132 under their own metric. Against the five sampled-arm winners of the same seeds the shift is $+0.210$ $[+0.107, +0.218]$ under the sampled map and $+0.160$ $[+0.073, +0.176]$ under the continuous-cut metric, and the five seed-paired differences are all positive, $+0.091$ to $+0.218$, the smallest being seed 6005, whose sampled-arm run is in the second basin. With the seeds matched, the two arms differ in the objective only, and the design region and the hold-out difference are unchanged from Table~\\ref{tab:matched}. The no-cut arm, previously run for A only, was extended to B and C; its results are in the last rows of Table~\\ref{tab:revision} and are discussed with the attribution in Section~\\ref{sec:fidelity}.") + "\n\n\\input{tab_revision}", "posthoc-RA")
+
+# Section V-F: RD1 / RD2 paragraph after the table-summary paragraph
+rep("and the LCL equilibrium check, passed in 13 of 18 cases, with the two model-stable failures discussed in Section~\\ref{sec:fidelity}.",
+    "and the LCL equilibrium check, passed in 13 of 18 cases, with the two model-stable failures discussed in Section~\\ref{sec:fidelity}" + R("; and, added for this revision, the stability-boundary test and the grid-phase ensemble described next") + ".\n\n" +
+    R("Two switching-level computations were added after review, both declared with their acceptance criteria in the change log before execution. The first asks whether the switching converter loses stability at the delay the map predicts. For the A winners of both arms the smallest unstable delay of the sampled map was found by continuation (Section~\\ref{sec:interp}; 810 and 1\\,020~$\\mu$s for the continuous-arm design at SCR 5 and 3, 1\\,000 and 1\\,200~$\\mu$s for the sampled-arm design), and switching runs with a $10^\\circ$ step were made at that delay $-60$, $-20$, $+20$ and $+60$~$\\mu$s, recorded for 1.5\\,s. On the stable side the 100--400\\,Hz content of the record settles at the ripple floor (0.019--0.038\\,pu) with the voltage limiter inactive ($\\le 0.35$\\,\\% of the samples); on the unstable side the converter settles within the first 100\\,ms into a limiter-bounded limit cycle of 0.16--0.24\\,pu with the limiter active in 4--32\\,\\% of the samples, at 366, 236, 274 and 186\\,Hz against 360, 233, 269 and 182\\,Hz for the map's first unstable mode. In all four (design, SCR) pairs the transition lies between $-20$ and $+20$~$\\mu$s of the prediction, i.e.\\ the map locates the switching-level stability boundary to within 0.1 sample, and the boundary of the sampled-arm design lies 190 and 180~$\\mu$s beyond that of the continuous-arm design at switching level, as the map predicts. The declared classification rule (growth of the band envelope over the record) proved unusable because the oscillation saturates within the first window; the rule used, amplitude above three times the stable-side floor together with limiter activity above 1\\,\\%, is recorded in the change log with the reason, and it separates the cases with one intermediate point (sampled-arm design, SCR 3, $+20$~$\\mu$s, spectral radius 1.003: limiter active in 1.2\\,\\% of the samples, intermittent oscillation).") + "\n\n" +
+    R("The second computation tests whether averaging over the grid phase lowers the ripple floor of Fig.~\\ref{fig:emt}(b) far enough to expose the near-Nyquist transient. Ten event times spaced by 2\\,ms (ten samples) over one fundamental period were run for the same two designs at SCR 1.1 and 5 and 600~$\\mu$s, each paired with its no-event run, and the ten residuals were averaged. The floor falls by a factor of 1.6 to 3.7, close to the $\\sqrt{10}$ expected for an incoherent residual, to $8\\times10^{-5}$--$4\\times10^{-3}$\\,pu depending on band and case, which meets the declared threshold of $3\\times10^{-3}$\\,pu in seven of eight band-and-case combinations. The test is nevertheless uninformative about the near-Nyquist damping, for the reason anticipated when it was declared: the twin's content in the 1.5--2.45\\,kHz band falls by three to four decades within the first 10\\,ms window (for instance from $2.5\\times10^{-3}$ to $7\\times10^{-7}$\\,pu for the continuous-arm design at SCR 5), because a mode with $\\zeta = 0.09$--$0.37$ at 2.2--2.5\\,kHz decays within one to four samples, and no decay rate can be fitted to a transient that is over within one window. The switching-level evidence for the near-Nyquist branch is therefore the stability-boundary test above and the convergence of Fig.~\\ref{fig:emt}(c), not a measured damping ratio; this is stated as such in Section~\\ref{sec:limitations}."), "emt-RD")
+
+# Table 7 rows
+rep("damping from the switching record & --- & not identifiable (stationary ripple content) \\\\",
+    "damping from the switching record & --- & not identifiable (stationary ripple content" + R("; grid-phase ensemble of 10 lowers the floor by 1.6--3.7 but the transient is over within one window") + ") \\\\\n" +
+    R("stability boundary, switching vs map (A winners of both arms, SCR 3 and 5) & $\\pm 60$~$\\mu$s & transition within $\\pm 20$~$\\mu$s (0.1 sample) in 4/4; limit-cycle frequency within 2\\,\\% of the map's first unstable mode") + " \\\\", "tabemt-RD")
+
+# Limitations (i)
+rep("and the claim that the switching converter possesses the same ones rests on the convergence of Fig.~\\ref{fig:emt}(c), not on a direct measurement.",
+    "and the claim that the switching converter possesses the same ones rests on the convergence of Fig.~\\ref{fig:emt}(c)" + R(" and on the agreement of the switching-level stability boundary and limit-cycle frequency with the map (Section~\\ref{sec:emt})") + ", not on a direct measurement" + R("; a direct measurement of near-Nyquist damping is not possible from records sampled at the controller rate, and would require a hardware or real-time platform with intersample acquisition, which was not available for this study") + ".", "lim-i")
+
+# Conclusion: one sentence
+rep("and reproduces a published LCL benchmark. Tuned on this map,",
+    "and reproduces a published LCL benchmark" + R(", and the switching converter loses stability within 0.1 sample of the delay at which the map's spectral radius reaches one, at the frequency of the map's first unstable mode") + ". Tuned on this map,", "concl-RD")
+
+open(fn, "w").write(s); json.dump(log, open(fn.replace("main.tex", "edits_phase2.json"), "w"), indent=1); print(len(log), "edits applied")

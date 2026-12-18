@@ -1,0 +1,1 @@
+{'n_cases': 25, 'class_agree': 25, 'eq_pass': 25, 'peak_pass': 24, 'peak_compared': 24, 'mode_pass': 1, 'mode_compared': 9, 'boundary_agree': 5, 'n_boundary': 5, 'ssdc_effect_pass': 5, 'ssdc_effect_n': 5, 'gate_EMT': False}

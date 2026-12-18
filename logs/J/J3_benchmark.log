@@ -1,0 +1,52 @@
+{
+ "parameter_consistency_checks": {
+  "SCR_from_Rg_Lg": 1.0999495505211379,
+  "XR_grid": 100.00285235672682,
+  "Xeq_pu": 0.20003610365714602,
+  "Req_pu": 0.010001632653061225,
+  "pll_wn_Hz": 11.001438507238785,
+  "pll_zeta": 0.7028165701978958,
+  "current_loop_bw_Hz_from_kp": 124.97335839092828,
+  "current_loop_R_over_L_check": 1.0000491251124504,
+  "power_loop_ki_pu_over_2pi": 5.9968430224885125,
+  "power_loop_Ti_times_wCL": 1.0007348612117657,
+  "voltage_loop_ki_times_Xg_over_2pi": 6.0557,
+  "voltage_loop_Ti_times_wCL": 0.9903679279914164
+ },
+ "operating_point": {
+  "P": 0.9999999999999999,
+  "Us": 0.9999999999999998,
+  "Q": 0.6184744656328942,
+  "current_magnitude": 1.1758021366879268,
+  "pcc_angle_deg": 64.61731034675168,
+  "residual": 2.5585909854605374e-13
+ },
+ "reproduction": {
+  "R1_unstable_at_11Hz": {
+   "result": true,
+   "detail": "critical mode 4.650 1/s at 4.99 Hz"
+  },
+  "R2_stable_at_14Hz": {
+   "result": false,
+   "detail": "critical mode 3.343 1/s at 5.47 Hz"
+  },
+  "R3_damping_increases_with_pll_bw": {
+   "result": true,
+   "detail": "critical damping [-0.1595, -0.1467, -0.1308, -0.1142, -0.0968, -0.079, -0.0611] for PLL [10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0] Hz"
+  },
+  "R4_frequency_order_of_outer_loop": {
+   "result": true,
+   "detail": "critical-mode frequency 4.99 Hz vs outer-loop bandwidth 6 Hz (qualitative)"
+  }
+ }
+}
+10.0 4.862 4.79 -0.1595
+11.0 4.65 4.99 -0.1467
+12.0 4.284 5.17 -0.1308
+13.0 3.85 5.33 -0.1142
+14.0 3.343 5.47 -0.0968
+15.0 2.781 5.59 -0.079
+16.0 2.187 5.69 -0.0611
+[{'assumption': 'E = 1.05 pu', 'pll_Hz': 11.0, 'max_re': -0.88726650982231, 'crit_f_Hz': 5.4008259391764915}, {'assumption': 'E = 1.05 pu', 'pll_Hz': 14.0, 'max_re': -3.5822835739712158, 'crit_f_Hz': 5.7674520782109004}, {'assumption': 'E = 0.95 pu', 'pll_Hz': 11.0, 'max_re': 12.184700123056793, 'crit_f_Hz': 3.9435835572864972}, {'assumption': 'E = 0.95 pu', 'pll_Hz': 14.0, 'max_re': 13.256831688257186, 'crit_f_Hz': 4.363900597381594}, {'assumption': 'PLL zeta = 1.0 (other Table I entry)', 'pll_Hz': 11, 'max_re': 3.172452081925206, 'crit_f_Hz': 5.041495619615101}, {'assumption': 'PLL zeta = 1.0 (other Table I entry)', 'pll_Hz': 14, 'max_re': 2.0761086261139696, 'crit_f_Hz': 5.429772183114411}, {'assumption': 'no PCC-voltage feed-forward', 'pll_Hz': 11.0, 'max_re': 26.180701028346277, 'crit_f_Hz': 3.6644231445479476}, {'assumption': 'no PCC-voltage feed-forward', 'pll_Hz': 14.0, 'max_re': 31.65868626100228, 'crit_f_Hz': 3.6109609081387095}, {'assumption': 'no PCC-voltage feed-forward', 'pll_Hz': 16.0, 'max_re': 35.023011417526085, 'crit_f_Hz': 3.4945933866477668}, {'assumption': 'AC-voltage loop disabled (i_q* frozen at the base operating point)', 'pll_Hz': 11.0, 'max_re': -15.708449815723357, 'crit_f_Hz': 7.712183091697491}, {'assumption': 'AC-voltage loop disabled (i_q* frozen at the base operating point)', 'pll_Hz': 14.0, 'max_re': 29.155257134028126, 'crit_f_Hz': 8.14290763637566}, {'assumption': 'AC-voltage loop disabled (i_q* frozen at the base operating point)', 'pll_Hz': 16.0, 'max_re': -15.708449831893628, 'crit_f_Hz': 12.240386358786747}]
+{'10.0': 1.0480790682249908, '11.0': 1.041080803407065, '12.0': 1.0339995763969607, '14.0': 1.0220880669232815, '16.0': 1.012565960664227} [1.0220880669232815, 1.041080803407065]
+[{'pll_Hz': 11.0, 'P_step_from': 0.9, 'P_step_to': 1.0, 'solver_status': 1, 'lost_synchronism': True, 'stopped_at_s': 2.602, 'pp_2p6_3p0': 0.32641654415727617, 'pp_4p5_5p0': None}, {'pll_Hz': 11.0, 'P_step_from': 0.97, 'P_step_to': 1.0, 'solver_status': 1, 'lost_synchronism': True, 'stopped_at_s': 2.8135, 'pp_2p6_3p0': 2.9142469087190523, 'pp_4p5_5p0': None}, {'pll_Hz': 11.0, 'P_step_from': 0.99, 'P_step_to': 1.0, 'solver_status': 1, 'lost_synchronism': True, 'stopped_at_s': 3.0205, 'pp_2p6_3p0': 0.2306054482693094, 'pp_4p5_5p0': None}, {'pll_Hz': 14.0, 'P_step_from': 0.9, 'P_step_to': 1.0, 'solver_status': 1, 'lost_synchronism': True, 'stopped_at_s': 2.589, 'pp_2p6_3p0': None, 'pp_4p5_5p0': None}, {'pll_Hz': 14.0, 'P_step_from': 0.97, 'P_step_to': 1.0, 'solver_status': 1, 'lost_synchronism': True, 'stopped_at_s': 2.7965, 'pp_2p6_3p0': 2.941790115716135, 'pp_4p5_5p0': None}, {'pll_Hz': 14.0, 'P_step_from': 0.99, 'P_step_to': 1.0, 'solver_status': 1, 'lost_synchronism': True, 'stopped_at_s': 3.1575, 'pp_2p6_3p0': 0.12454048802210838, 'pp_4p5_5p0': None}, {'pll_Hz': 20.0, 'P_step_from': 0.9, 'P_step_to': 1.0, 'solver_status': 1, 'lost_synchronism': True, 'stopped_at_s': 2.575, 'pp_2p6_3p0': None, 'pp_4p5_5p0': None}, {'pll_Hz': 20.0, 'P_step_from': 0.97, 'P_step_to': 1.0, 'solver_status': 1, 'lost_synchronism': True, 'stopped_at_s': 3.1345, 'pp_2p6_3p0': 0.15600845598571644, 'pp_4p5_5p0': None}, {'pll_Hz': 20.0, 'P_step_from': 0.99, 'P_step_to': 1.0, 'solver_status': 0, 'lost_synchronism': False, 'stopped_at_s': None, 'pp_2p6_3p0': 0.027899134974009754, 'pp_4p5_5p0': 0.024887706204131055}]

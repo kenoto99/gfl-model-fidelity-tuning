@@ -1,0 +1,137 @@
+A_C05 8001 {"SCR1.25": 400, "SCR3.0": 400, "SCR5.0": 350}
+A_C05 8002 {"SCR1.25": 400, "SCR3.0": 400, "SCR5.0": 350}
+A_C05 8003 {"SCR1.25": 400, "SCR3.0": 400, "SCR5.0": 350}
+A_C05 8004 {"SCR1.25": 400, "SCR3.0": 400, "SCR5.0": 350}
+A_C05 8005 {"SCR1.25": 400, "SCR3.0": 400, "SCR5.0": 350}
+A_LCL 8001 {"SCR1.25": 350, "SCR3.0": 300, "SCR5.0": 300}
+A_LCL 8002 {"SCR1.25": 350, "SCR3.0": 300, "SCR5.0": 300}
+A_LCL 8003 {"SCR1.25": 300, "SCR3.0": 300, "SCR5.0": 300}
+A_LCL 8004 {"SCR1.25": 300, "SCR3.0": 300, "SCR5.0": 300}
+A_LCL 8005 {"SCR1.25": 300, "SCR3.0": 300, "SCR5.0": 300}
+A_LCLp 8001 {"SCR1.25": 400, "SCR3.0": 400, "SCR5.0": 400}
+A_LCLp 8002 {"SCR1.25": 400, "SCR3.0": 400, "SCR5.0": 400}
+A_LCLp 8003 {"SCR1.25": 400, "SCR3.0": 400, "SCR5.0": 400}
+A_LCLp 8004 {"SCR1.25": 450, "SCR3.0": 400, "SCR5.0": 400}
+A_LCLp 8005 {"SCR1.25": 400, "SCR3.0": 400, "SCR5.0": 400}
+B1_LCL 8001 {"SCR1.25": 500, "SCR3.0": 500, "SCR5.0": 500}
+B1_LCL 8002 {"SCR1.25": 500, "SCR3.0": 500, "SCR5.0": 450}
+B1_LCL 8003 {"SCR1.25": 450, "SCR3.0": 500, "SCR5.0": 500}
+B1_LCL 8004 {"SCR1.25": 500, "SCR3.0": 500, "SCR5.0": 500}
+B1_LCL 8005 {"SCR1.25": 450, "SCR3.0": 500, "SCR5.0": 500}
+B2_LCL 8001 {"SCR1.25": 550, "SCR3.0": 500, "SCR5.0": 500}
+B2_LCL 8002 {"SCR1.25": 550, "SCR3.0": 500, "SCR5.0": 500}
+B2_LCL 8003 {"SCR1.25": 550, "SCR3.0": 500, "SCR5.0": 500}
+B2_LCL 8004 {"SCR1.25": 500, "SCR3.0": 500, "SCR5.0": 500}
+B2_LCL 8005 {"SCR1.25": 550, "SCR3.0": 500, "SCR5.0": 500}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'nominal', 'J_train': 0.3938206807130829, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'plant L', 'J_train': 0.3938206807130829, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'plant C05', 'J_train': -1.173372464068637, 'n_stable': 12, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'plant LCL_p0', 'J_train': -1.207560133342346, 'n_stable': 9, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'plant LCL_p (R_d 0.3)', 'J_train': -1.1124687440625065, 'n_stable': 16, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'no feed-forward (g 0)', 'J_train': 0.2666490812357072, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'no predictor', 'J_train': 0.3658341496914031, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'no virtual resistance', 'J_train': 0.3938206807130829, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'no active damping (K_ad 0)', 'J_train': 0.3938206807130829, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'sensor i2', 'J_train': 0.3938206807130829, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'sensor i1', 'J_train': 0.3938206807130829, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'delay x0.5 (T_di/2, >=100 us)', 'J_train': 0.3926613502095714, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'delay 300 us all', 'J_train': 0.3938206807130829, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'stiff grid SCR 10', 'J_train': 0.23181068517005343, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'PLL gains x0.5', 'J_train': 0.29083614043754824, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O1_A_L_s6003', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'PCC meas. instantaneous', 'J_train': 0.1391505349211415, 'n_stable': 28, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'nominal', 'J_train': 0.1570248980525052, 'n_stable': 28, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'plant L', 'J_train': 0.1570248980525052, 'n_stable': 28, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'plant C05', 'J_train': -1.4803539172213294, 'n_stable': 4, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'plant LCL_p0', 'J_train': -1.720956917911281, 'n_stable': 0, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'plant LCL_p (R_d 0.3)', 'J_train': -1.6531907476192718, 'n_stable': 0, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'no feed-forward (g 0)', 'J_train': 0.13072887769589683, 'n_stable': 28, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'no predictor', 'J_train': 0.2516134674672283, 'n_stable': 28, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'no virtual resistance', 'J_train': 0.19729088578542467, 'n_stable': 28, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'no active damping (K_ad 0)', 'J_train': 0.1570248980525052, 'n_stable': 28, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'sensor i2', 'J_train': 0.1570248980525052, 'n_stable': 28, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'sensor i1', 'J_train': 0.1570248980525052, 'n_stable': 28, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'delay x0.5 (T_di/2, >=100 us)', 'J_train': 0.3447347559872703, 'n_stable': 28, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'delay 300 us all', 'J_train': 0.33999054265806844, 'n_stable': 28, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'stiff grid SCR 10', 'J_train': 0.0007937494531142075, 'n_stable': 28, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'PLL gains x0.5', 'J_train': 0.1570231742618985, 'n_stable': 28, 'n_cases': 28}
+{'design': 'N1_A_L_s3005', 'plant': "('L',)", 'isens': 'i1', 'ablation': 'PCC meas. instantaneous', 'J_train': -1.1820562289534615, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'nominal', 'J_train': -1.0467878763018887, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'plant L', 'J_train': 0.04072490082497349, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'plant C05', 'J_train': -1.0467878763018887, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'plant LCL_p0', 'J_train': -1.1154729486585868, 'n_stable': 18, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'plant LCL_p (R_d 0.3)', 'J_train': -1.0043401528295541, 'n_stable': 22, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'no feed-forward (g 0)', 'J_train': -1.0300356033549651, 'n_stable': 1, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'no predictor', 'J_train': -1.0461474557993053, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'no virtual resistance', 'J_train': -1.046161928257601, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'no active damping (K_ad 0)', 'J_train': -1.0467878763018887, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'sensor i2', 'J_train': -1.0467878763018887, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'sensor i1', 'J_train': -1.0467878763018887, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'delay x0.5 (T_di/2, >=100 us)', 'J_train': 0.1853087740547133, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'delay 300 us all', 'J_train': 0.11868780789064615, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'stiff grid SCR 10', 'J_train': -1.0933279396266857, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'PLL gains x0.5', 'J_train': -1.046790583458004, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_C05_s8005', 'plant': "('C', 0.05)", 'isens': 'i1', 'ablation': 'PCC meas. instantaneous', 'J_train': 0.035614755222526266, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'nominal', 'J_train': -1.1225923424818318, 'n_stable': 18, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'plant L', 'J_train': 0.04116192230168738, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'plant C05', 'J_train': -1.05622169234359, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'plant LCL_p0', 'J_train': -1.1225923424818318, 'n_stable': 18, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'plant LCL_p (R_d 0.3)', 'J_train': -1.0116511330660276, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'no feed-forward (g 0)', 'J_train': -1.0494228343293464, 'n_stable': 0, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'no predictor', 'J_train': -1.1185645370832926, 'n_stable': 18, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'no virtual resistance', 'J_train': -1.119453866782364, 'n_stable': 18, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'no active damping (K_ad 0)', 'J_train': -1.1225923424818318, 'n_stable': 18, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'sensor i2', 'J_train': -1.0830406468024685, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'sensor i1', 'J_train': -1.1225923424818318, 'n_stable': 18, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'delay x0.5 (T_di/2, >=100 us)', 'J_train': 0.01906206995917141, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'delay 300 us all', 'J_train': -1.0011058121391734, 'n_stable': 27, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'stiff grid SCR 10', 'J_train': -1.1430646631681622, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'PLL gains x0.5', 'J_train': -1.1225982312948624, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'PCC meas. instantaneous', 'J_train': -1.0375170620922693, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'nominal', 'J_train': -1.007718849418588, 'n_stable': 23, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'plant L', 'J_train': 0.047427697729426115, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'plant C05', 'J_train': -1.0541757192241168, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'plant LCL_p0', 'J_train': -1.1185081997243813, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'plant LCL_p (R_d 0.3)', 'J_train': -1.007718849418588, 'n_stable': 23, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'no feed-forward (g 0)', 'J_train': -1.0046393235419664, 'n_stable': 3, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'no predictor', 'J_train': -1.0003047621078396, 'n_stable': 26, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'no virtual resistance', 'J_train': -1.0070838696575248, 'n_stable': 24, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'no active damping (K_ad 0)', 'J_train': -1.007718849418588, 'n_stable': 23, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'sensor i2', 'J_train': -1.0078135407053617, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'sensor i1', 'J_train': -1.007718849418588, 'n_stable': 23, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'delay x0.5 (T_di/2, >=100 us)', 'J_train': 0.11433907676292379, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'delay 300 us all', 'J_train': 0.051620462564230564, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'stiff grid SCR 10', 'J_train': -1.0054934638866915, 'n_stable': 21, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'PLL gains x0.5', 'J_train': -1.007721211781099, 'n_stable': 23, 'n_cases': 28}
+{'design': 'O2_A_LCLp_s8004', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.3)", 'isens': 'i1', 'ablation': 'PCC meas. instantaneous', 'J_train': 0.07348691962459111, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'nominal', 'J_train': 0.0818960985691164, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'plant L', 'J_train': -1.0032724616683508, 'n_stable': 20, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'plant C05', 'J_train': 0.03338180470897268, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'plant LCL_p0', 'J_train': 0.0818960985691164, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'plant LCL_p (R_d 0.3)', 'J_train': 0.0977855260322514, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'no feed-forward (g 0)', 'J_train': -1.246735528170417, 'n_stable': 0, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'no predictor', 'J_train': 0.08030365656183433, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'no virtual resistance', 'J_train': 0.08006243019647845, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'no active damping (K_ad 0)', 'J_train': -1.1115055686813067, 'n_stable': 11, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'sensor i2', 'J_train': -1.0380962645445524, 'n_stable': 15, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'sensor i1', 'J_train': 0.0818960985691164, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'delay x0.5 (T_di/2, >=100 us)', 'J_train': 0.0818960985691164, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'delay 300 us all', 'J_train': 0.1444819080647727, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'stiff grid SCR 10', 'J_train': 0.05410165071647896, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'PLL gains x0.5', 'J_train': 0.08444706890194274, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B1_LCL_s8001', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i1', 'ablation': 'PCC meas. instantaneous', 'J_train': -1.1498202957898032, 'n_stable': 20, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'nominal', 'J_train': 0.09805237024015408, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'plant L', 'J_train': -1.002083601986106, 'n_stable': 19, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'plant C05', 'J_train': 0.05859913877720101, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'plant LCL_p0', 'J_train': 0.09805237024015408, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'plant LCL_p (R_d 0.3)', 'J_train': 0.09689099175443196, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'no feed-forward (g 0)', 'J_train': -1.2062366807518463, 'n_stable': 0, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'no predictor', 'J_train': 0.07307509012422578, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'no virtual resistance', 'J_train': 0.06046233842977907, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'no active damping (K_ad 0)', 'J_train': -1.0836378304874494, 'n_stable': 11, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'sensor i2', 'J_train': 0.09805237024015408, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'sensor i1', 'J_train': -1.0004338955448728, 'n_stable': 27, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'delay x0.5 (T_di/2, >=100 us)', 'J_train': 0.12203936067392092, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'delay 300 us all', 'J_train': 0.13411772230915503, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'stiff grid SCR 10', 'J_train': 0.06426648804635417, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'PLL gains x0.5', 'J_train': 0.05026766394187208, 'n_stable': 28, 'n_cases': 28}
+{'design': 'O2_B2_LCL_s8002', 'plant': "('LCL', 0.1, 0.05, 0.05, 0.0)", 'isens': 'i2', 'ablation': 'PCC meas. instantaneous', 'J_train': -1.12167025412947, 'n_stable': 22, 'n_cases': 28}

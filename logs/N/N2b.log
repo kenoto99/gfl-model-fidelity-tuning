@@ -1,0 +1,20 @@
+/home/claude/pkgN/src/N2_model.py:94: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=20000); r = np.linalg.norm(res(z))
+/home/claude/pkgN/src/N2_model.py:94: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=20000); r = np.linalg.norm(res(z))
+[19:52:05] N2b_SF_ALL_P30A_DE_s5001.json train 0.0302 J 0.0302 hold -1.0000 K 0.000 rho 0.113 wall 2638s
+[19:52:57] N2b_SSDC_F_P30A_DE_s5001.json train 0.0308 J 0.0308 hold -1.0000 K 0.000 rho 0.140 wall 2689s
+/home/claude/pkgN/src/N2_model.py:94: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=20000); r = np.linalg.norm(res(z))
+[20:23:40] N2b_SF_ALL_P30A_DE_s5002.json train 0.0330 J 0.0330 hold -1.0000 K 0.000 rho 0.140 wall 1892s
+[20:32:52] N2b_SSDC_F_P30A_DE_s5002.json train 0.0020 J 0.0020 hold -1.0000 K 0.010 rho 0.044 wall 2391s
+[20:52:20] N2b_SF_ALL_P30A_DE_s5003.json train 0.0274 J 0.0274 hold -1.0000 K 0.000 rho 0.035 wall 1715s
+[21:01:00] N2b_SSDC_F_P30A_DE_s5003.json train 0.0211 J 0.0211 hold -1.0000 K 0.000 rho 0.035 wall 1684s
+[21:21:00] N2b_SF_ALL_P30A_DE_s5004.json train -1.0000 J -1.0000 hold -1.0000 K 0.000 rho 0.381 wall 1716s
+[21:29:32] N2b_SSDC_F_P30A_DE_s5004.json train -1.0000 J -1.0000 hold -1.0000 K 6.000 rho 0.533 wall 1707s
+[21:50:00] N2b_SF_ALL_P30A_DE_s5005.json train 0.0276 J 0.0276 hold -1.0000 K 0.000 rho 0.147 wall 1736s
+[22:01:01] N2b_SSDC_F_P30A_DE_s5005.json train 0.0265 J 0.0265 hold -1.0000 K 0.039 rho 0.035 wall 1885s
+N2b done

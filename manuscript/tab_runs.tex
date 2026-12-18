@@ -1,0 +1,10 @@
+% Table T4 - generated from results/O/O1_All_Runs.csv, O1_primary_endpoint.json, O4_within_envelope_endpoint.json and rv3_output.json (prewriting review). Do not edit by hand.
+\begin{table*}[!t]\caption{Matched optimisation on the sampled-data objective: 10 seeds $\times$ 4\,000 evaluations per architecture (DE). Hold-out: 192 linear conditions (183 distinct). $\zeta_{\min}$ = minimum damping ratio over all oscillatory modes (principal branch); $\zeta_{\min}^{<2\,\mathrm{kHz}}$ = same restricted to $f<2$\,kHz; $|z|_{\max}$ = slowest oscillatory mode.}\label{tab:runs}\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccccc}\hline
+Arch. & feasible & plateaued & train $J$ (med.) & hold-out $\zeta_{\min}$ med. [range] & $\zeta_{\min}^{<2\,\mathrm{kHz}}$ med. & $|z|_{\max}$ med. & $T_p\le 52.3\,\mu$s & stable /192 \\\hline
+A (SSDC-free) & 10/10 & 5/10 & 0.387 & 0.298 [0.179, 0.301] & 0.307 & 0.9946 & 10/10 & 10/10 \\
+B (SSDC) & 10/10 & 8/10 & 0.378 & 0.270 [0.135, 0.300] & 0.277 & 0.9945 & 10/10 & 10/10 \\
+C (PLL lead) & 10/10 & 3/10 & 0.362 & 0.222 [0.126, 0.284] & 0.227 & 0.9942 & 7/10 & 10/10 \\
+D (FF filter + angle trim) & 10/10 & 8/10 & 0.297 & 0.236 [0.220, 0.271] & 0.239 & 0.9950 & 10/10 & 10/10 \\
+\hline\multicolumn{9}{p{0.97\textwidth}}{SSDC endpoint, HL$(B-A)$: primary -0.0022 [-0.131, 0.002]; within training envelope ($T_{di}\le 450\,\mu$s) -0.0088 [-0.021, 0.002]; $<100$\,Hz band -0.0044 [-0.013, 0.005]; $K<0.06$ in 7/10 B winners.}\\\hline
+\end{tabular}\end{table*}

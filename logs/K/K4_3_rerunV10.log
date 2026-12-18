@@ -1,0 +1,23 @@
+replacing 81 V10 rows; previously 81 diverged at t = [2.25] ...
+  chunk ['E_ALL+fixedSSDC|R', 'F_ALL+SSDC|R', 'G_ALL+schedSSDC|R', 'A_g|R', 'B_g+PLLfilter|R', 'C_g+Rv|R|s11'] seed 7: 0 not settled of 6
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+  chunk ['C_g+Rv|R|s33', 'C_g+Rv|P30|s22', 'D_g+pred|R', 'ALL_SSDCfree|R', 'ALL_SSDCfree|P30A', 'C_B4_Rff_g0.75+SSDC'] seed 7: 0 not settled of 6
+  chunk ['C_W_S3_all+SSDC_sat', 'C_W_S3P_all+SSDC_sat_perf', 'E_ALL+fixedSSDC|P30', 'F_ALL+SSDC|P30', 'G_ALL+schedSSDC|P30', 'A_g|P30'] seed 7: 0 not settled of 6
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+  chunk ['B_g+PLLfilter|P30', 'C_g+Rv|R|s22', 'C_g+Rv|P30|s11', 'C_g+Rv|P30|s33', 'D_g+pred|P30', 'ALL_SSDCfree|P30'] seed 7: 0 not settled of 6
+  chunk ['F_ALL+SSDC|P30A', 'C_W_F5_g+all', 'C_W_F5P_g+all_perf'] seed 7: 0 not settled of 3
+  chunk ['E_ALL+fixedSSDC|R', 'F_ALL+SSDC|R', 'G_ALL+schedSSDC|R', 'A_g|R', 'B_g+PLLfilter|R', 'C_g+Rv|R|s11'] seed 11: 0 not settled of 6
+  chunk ['C_g+Rv|R|s33', 'C_g+Rv|P30|s22', 'D_g+pred|R', 'ALL_SSDCfree|R', 'ALL_SSDCfree|P30A', 'C_B4_Rff_g0.75+SSDC'] seed 11: 0 not settled of 6
+  chunk ['C_W_S3_all+SSDC_sat', 'C_W_S3P_all+SSDC_sat_perf', 'E_ALL+fixedSSDC|P30', 'F_ALL+SSDC|P30', 'G_ALL+schedSSDC|P30', 'A_g|P30'] seed 11: 0 not settled of 6
+  chunk ['B_g+PLLfilter|P30', 'C_g+Rv|R|s22', 'C_g+Rv|P30|s11', 'C_g+Rv|P30|s33', 'D_g+pred|P30', 'ALL_SSDCfree|P30'] seed 11: 0 not settled of 6
+  chunk ['F_ALL+SSDC|P30A', 'C_W_F5_g+all', 'C_W_F5P_g+all_perf'] seed 11: 0 not settled of 3
+  chunk ['E_ALL+fixedSSDC|R', 'F_ALL+SSDC|R', 'G_ALL+schedSSDC|R', 'A_g|R', 'B_g+PLLfilter|R', 'C_g+Rv|R|s11'] seed 23: 0 not settled of 6
+  chunk ['C_g+Rv|R|s33', 'C_g+Rv|P30|s22', 'D_g+pred|R', 'ALL_SSDCfree|R', 'ALL_SSDCfree|P30A', 'C_B4_Rff_g0.75+SSDC'] seed 23: 0 not settled of 6
+  chunk ['C_W_S3_all+SSDC_sat', 'C_W_S3P_all+SSDC_sat_perf', 'E_ALL+fixedSSDC|P30', 'F_ALL+SSDC|P30', 'G_ALL+schedSSDC|P30', 'A_g|P30'] seed 23: 0 not settled of 6
+  chunk ['B_g+PLLfilter|P30', 'C_g+Rv|R|s22', 'C_g+Rv|P30|s11', 'C_g+Rv|P30|s33', 'D_g+pred|P30', 'ALL_SSDCfree|P30'] seed 23: 0 not settled of 6
+  chunk ['F_ALL+SSDC|P30A', 'C_W_F5_g+all', 'C_W_F5P_g+all_perf'] seed 23: 0 not settled of 3
+V10 after correction: {'E_ALL+fixedSSDC|R': ['settled', 'settled', 'settled'], 'F_ALL+SSDC|R': ['settled', 'settled', 'settled'], 'G_ALL+schedSSDC|R': ['settled', 'settled', 'settled'], 'A_g|R': ['settled', 'settled', 'settled'], 'B_g+PLLfilter|R': ['settled', 'settled', 'settled'], 'C_g+Rv|R|s11': ['settled', 'settled', 'settled'], 'C_g+Rv|R|s33': ['settled', 'settled', 'settled'], 'C_g+Rv|P30|s22': ['settled', 'settled', 'settled'], 'D_g+pred|R': ['settled', 'settled', 'settled'], 'ALL_SSDCfree|R': ['settled', 'settled', 'settled'], 'ALL_SSDCfree|P30A': ['settled', 'settled', 'settled'], 'C_B4_Rff_g0.75+SSDC': ['settled', 'settled', 'settled'], 'C_W_S3_all+SSDC_sat': ['settled', 'settled', 'settled'], 'C_W_S3P_all+SSDC_sat_perf': ['settled', 'settled', 'settled'], 'E_ALL+fixedSSDC|P30': ['settled', 'settled', 'settled'], 'F_ALL+SSDC|P30': ['settled', 'settled', 'settled'], 'G_ALL+schedSSDC|P30': ['settled', 'settled', 'settled'], 'A_g|P30': ['settled', 'settled', 'settled'], 'B_g+PLLfilter|P30': ['settled', 'settled', 'settled'], 'C_g+Rv|R|s22': ['settled', 'settled', 'settled'], 'C_g+Rv|P30|s11': ['settled', 'settled', 'settled'], 'C_g+Rv|P30|s33': ['settled', 'settled', 'settled'], 'D_g+pred|P30': ['settled', 'settled', 'settled'], 'ALL_SSDCfree|P30': ['settled', 'settled', 'settled'], 'F_ALL+SSDC|P30A': ['settled', 'settled', 'settled'], 'C_W_F5_g+all': ['settled', 'settled', 'settled'], 'C_W_F5P_g+all_perf': ['settled', 'settled', 'settled']}

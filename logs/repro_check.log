@@ -1,0 +1,26 @@
+phaseA.json                                             n=    296 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseA_linearity_scaling.json                           n=      5 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseA_scan.csv                                         n=    711 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseB.json                                             n=    246 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseB_channels.json                                    n=    198 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseC.json                                             n=   1084 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseC_konly.json                                       n=     51 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseC_td.json                                          n=     60 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseD_config.json                                      n=     34 maxrel=0.0e+00 mismatch=0 only-one=1
+phaseD_convergence_traces.json                          n=  26666 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseD_diagnostic_direct_estimator.csv                  n=  11880 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseD_optimizer_sensitivity.csv                        n=  23760 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseD_seed_runs.csv                                    n= 123750 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseD_seed_statistics.csv                              n=   6528 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseD_setup.json                                       n=    986 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseD_solver_accuracy.csv                              n=  11220 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseD_systems.csv                                      n=    513 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseE_controller_comparison.csv                        n=   1040 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseE_main.json                                        n=    121 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseE_sequences_case2_case3.json                       n=   1507 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseE_solver_error_propagation.csv                     n=  36960 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseF_modal_analysis.csv                               n=   6468 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseF_modal_summary.json                               n=    147 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseF_time_domain_metrics.csv                          n=    421 maxrel=0.0e+00 mismatch=0 only-one=0
+phaseF_timedomain_reproduction_check.json               n=     53 maxrel=0.0e+00 mismatch=0 only-one=0
+ALL MATCH 254705

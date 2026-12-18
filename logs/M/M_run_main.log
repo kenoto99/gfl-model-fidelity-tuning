@@ -1,0 +1,125 @@
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+M1 SF_ALL    P30A DE  s1001 BASE best 0.7472 plateau True at_bound ['fc_cl', 'fz_cl', 'z_pll', 'Tp_us'] 782s
+M1 SF_ALL    P30A DE  s1002 BASE best 0.7472 plateau True at_bound ['fc_cl', 'fz_cl', 'z_pll', 'Tp_us'] 786s
+M1 SF_ALL    P30A DE  s1004 BASE best 0.7469 plateau True at_bound ['fc_cl', 'fz_cl', 'z_pll', 'Tp_us'] 600s
+M1 SF_ALL    P30A DE  s1003 BASE best 0.7472 plateau True at_bound ['fc_cl', 'fz_cl', 'z_pll', 'Tp_us'] 606s
+M1 SF_ALL    P30A DE  s1006 BASE best 0.7465 plateau True at_bound ['fc_cl', 'fz_cl', 'z_pll', 'Tp_us'] 519s
+M1 SF_ALL    P30A DE  s1005 BASE best 0.7467 plateau True at_bound ['fc_cl', 'fz_cl', 'z_pll', 'Tp_us'] 524s
+M1 SF_ALL    P30A DE  s1007 BASE best 0.7467 plateau True at_bound ['fc_cl', 'fz_cl', 'Tp_us'] 526s
+M1 SF_ALL    P30A DE  s1008 BASE best 0.7472 plateau True at_bound ['fc_cl', 'fz_cl', 'z_pll', 'Tp_us'] 529s
+M1 SF_ALL    P30A DE  s1009 BASE best 0.7464 plateau True at_bound ['fz_cl', 'z_pll', 'Tp_us'] 535s
+M1 SF_ALL    P30A DE  s1010 BASE best 0.7470 plateau True at_bound ['fc_cl', 'fz_cl', 'z_pll', 'Tp_us'] 533s
+M1 SSDC_F    P30A DE  s1001 BASE best 0.7470 plateau True at_bound ['fz_cl', 'z_pll', 'Tp_us', 'K'] 629s
+M1 SSDC_F    P30A DE  s1002 BASE best 0.7619 plateau True at_bound ['z_pll'] 895s
+M1 SSDC_F    P30A DE  s1003 BASE best 0.7626 plateau False at_bound ['fc_cl', 'fz_cl', 'z_pll', 'pf'] 802s
+M1 SSDC_F    P30A DE  s1004 BASE best 0.7463 plateau True at_bound ['fz_cl', 'z_pll', 'Tp_us', 'K'] 558s
+M1 SSDC_F    P30A DE  s1006 BASE best 0.7464 plateau True at_bound ['fz_cl', 'Tp_us', 'K', 'phi'] 545s
+M1 SSDC_F    P30A DE  s1005 BASE best 0.8013 plateau True at_bound ['phi'] 820s
+M1 SSDC_F    P30A DE  s1007 BASE best 0.8000 plateau False at_bound ['fz_cl', 'z_pll', 'Tp_us', 'phi'] 781s
+M1 SSDC_F    P30A DE  s1008 BASE best 0.7983 plateau True at_bound ['fz_cl', 'z_pll', 'pf', 'Tp_us'] 819s
+M1 SSDC_F    P30A DE  s1009 BASE best 0.7991 plateau True at_bound ['fc_cl', 'pf', 'Rv', 'Tp_us'] 830s
+M1 SSDC_F    P30A DE  s1010 BASE best 0.8035 plateau True at_bound ['fz_cl'] 842s
+/home/claude/pkgM/src/K4_model.py:171: RuntimeWarning: overflow encountered in matmul
+  y[k] = C[i] @ x + D[i, j]; x = Ad @ x + Bd
+/home/claude/pkgM/src/K4_model.py:171: RuntimeWarning: invalid value encountered in matmul
+  y[k] = C[i] @ x + D[i, j]; x = Ad @ x + Bd
+M2 SF_ALL    P30A DE  s1001 EXP best 0.9974 plateau True at_bound ['fc_cl', 'fz_cl', 'Tp_us'] 564s
+M2 SF_ALL    P30A DE  s1002 EXP best 0.9965 plateau True at_bound ['fc_cl', 'fz_cl'] 579s
+M2 SF_ALL    P30A DE  s1003 EXP best 0.9969 plateau True at_bound ['fc_cl', 'fz_cl', 'Tp_us'] 588s
+/home/claude/pkgM/src/K4_model.py:171: RuntimeWarning: overflow encountered in matmul
+  y[k] = C[i] @ x + D[i, j]; x = Ad @ x + Bd
+/home/claude/pkgM/src/K4_model.py:171: RuntimeWarning: invalid value encountered in matmul
+  y[k] = C[i] @ x + D[i, j]; x = Ad @ x + Bd
+M2 SF_ALL    P30A DE  s1004 EXP best 0.9879 plateau True at_bound ['fc_cl', 'fz_cl', 'Rv', 'Tp_us'] 773s
+M2 SF_ALL    P30A DE  s1005 EXP best 1.0000 plateau False at_bound ['fc_cl'] 693s
+M2 SF_ALL    P30A DE  s1006 EXP best 1.0000 plateau True at_bound ['fc_cl'] 447s
+M2 SF_ALL    P30A DE  s1007 EXP best 1.0000 plateau True at_bound ['Tp_us'] 441s
+M2 SF_ALL    P30A DE  s1008 EXP best 1.0000 plateau True at_bound ['fc_cl', 'Tp_us'] 446s
+M2 SF_ALL    P30A DE  s1009 EXP best 1.0000 plateau True at_bound ['fc_cl', 'Tp_us'] 443s
+M2 SF_ALL    P30A DE  s1010 EXP best 1.0000 plateau True at_bound ['fc_cl'] 451s
+M2 SSDC_F    P30A DE  s1001 EXP best 0.9914 plateau True at_bound ['fc_cl', 'pf', 'Tp_us', 'K'] 492s
+M2 SSDC_F    P30A DE  s1002 EXP best 0.9970 plateau True at_bound ['fc_cl', 'Tp_us'] 674s
+M2 SSDC_F    P30A DE  s1003 EXP best 1.0000 plateau True at_bound [] 694s
+M2 SSDC_F    P30A DE  s1004 EXP best 0.9867 plateau True at_bound ['z_pll', 'K', 'fll'] 587s
+M2 SSDC_F    P30A DE  s1005 EXP best 0.9992 plateau True at_bound ['Tp_us', 'K'] 471s
+M2 SSDC_F    P30A DE  s1006 EXP best 1.0000 plateau True at_bound ['fc_cl', 'Tp_us', 'phi'] 726s
+M2 SSDC_F    P30A DE  s1007 EXP best 1.0000 plateau True at_bound ['pf', 'Tp_us', 'K', 'phi'] 626s
+M2 SSDC_F    P30A DE  s1008 EXP best 0.9853 plateau True at_bound ['Rv', 'Tp_us', 'K'] 748s
+M2 SSDC_F    P30A DE  s1009 EXP best 1.0000 plateau True at_bound ['fc_cl'] 796s
+M3 SF_PLEAD  P30A DE  s1001 EXP best 0.9950 plateau True at_bound ['fz_cl', 'Tp_us'] 517s
+M2 SSDC_F    P30A DE  s1010 EXP best 0.9707 plateau False at_bound ['fc_cl', 'Rv'] 784s
+/home/claude/pkgM/src/K4_model.py:178: RuntimeWarning: overflow encountered in scalar multiply
+  out = dict(rise_ms=float((t[i90[0]] - t[i10[0]]) * 1e3) if len(i10) and len(i90) else float("nan"), overshoot_pct=float((y.max() - 1) * 100))
+M3 SF_PLEAD  P30A DE  s1002 EXP best 0.9462 plateau True at_bound ['fc_cl', 'pf', 'fP'] 527s
+M3 SF_PLEAD  P30A DE  s1003 EXP best 0.9935 plateau False at_bound ['fc_cl'] 532s
+M3 SF_PLEAD  P30A DE  s1004 EXP best 1.0000 plateau True at_bound ['Tp_us'] 537s
+M3 SF_PLEAD  P30A DE  s1005 EXP best 0.9910 plateau True at_bound ['fc_cl'] 527s
+M3 SF_PLEAD  P30A DE  s1006 EXP best 1.0000 plateau True at_bound ['fc_cl', 'phiP', 'fP'] 538s
+M3 SF_PLEAD  P30A DE  s1007 EXP best 1.0000 plateau True at_bound ['fP'] 545s
+M3 SF_PLEAD  P30A DE  s1008 EXP best 0.9986 plateau True at_bound ['Tp_us'] 531s
+M3 SF_PLEAD  P30A DE  s1009 EXP best 0.9980 plateau False at_bound ['fc_cl', 'fP'] 534s
+M3 SF_PLEAD  P30A DE  s1010 EXP best 0.9222 plateau False at_bound ['fc_cl', 'pf', 'Tp_us', 'phiP'] 546s
+M3 SF_PLUS   P30A DE  s1001 EXP best 0.9981 plateau True at_bound ['zN'] 558s
+M3 SF_PLUS   P30A DE  s1002 EXP best 1.0000 plateau True at_bound ['Tp_us', 'phiP', 'fP', 'zN'] 561s
+M3 SF_PLUS   P30A DE  s1003 EXP best 0.9934 plateau True at_bound ['Tp_us', 'fP', 'fN'] 572s
+M3 SF_PLUS   P30A DE  s1004 EXP best 0.9767 plateau False at_bound ['fc_cl', 'fP', 'zN'] 560s
+M3 SF_PLUS   P30A DE  s1005 EXP best 0.9980 plateau False at_bound ['fc_cl', 'pf', 'fP', 'fN', 'zN'] 566s
+M3 SF_PLUS   P30A DE  s1006 EXP best 0.9478 plateau False at_bound ['phiP'] 584s
+M3 SF_PLUS   P30A DE  s1007 EXP best 0.9998 plateau True at_bound ['fc_cl', 'fP', 'fN', 'zN'] 561s
+M3 SF_PLUS   P30A DE  s1008 EXP best 0.9895 plateau True at_bound ['fc_cl', 'fz_cl', 'Tp_us', 'phiP', 'zN'] 556s
+M3 SF_PLUS   P30A DE  s1009 EXP best 0.9811 plateau True at_bound ['fc_cl', 'fz_cl', 'phiP', 'fP', 'fN'] 562s
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+M3 SF_PLUS   P30A DE  s1010 EXP best 0.9940 plateau True at_bound ['fc_cl', 'fz_cl', 'Tp_us', 'zN'] 564s
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+M1 SF_ALL    P30A CMA s2001 BASE best 0.7473 plateau True at_bound ['fc_cl', 'fz_cl', 'z_pll', 'Tp_us'] 514s
+M1 SF_ALL    P30A CMA s2002 BASE best 0.7472 plateau True at_bound ['fc_cl', 'fz_cl', 'Tp_us'] 514s
+M1 SF_ALL    P30A CMA s2003 BASE best 0.7474 plateau True at_bound ['fc_cl', 'fz_cl', 'z_pll', 'Tp_us'] 516s
+M1 SF_ALL    P30A CMA s2004 BASE best 0.7474 plateau True at_bound ['fc_cl', 'fz_cl', 'z_pll', 'Tp_us'] 524s
+M1 SF_ALL    P30A CMA s2005 BASE best 0.7473 plateau True at_bound ['fc_cl', 'fz_cl', 'z_pll', 'Tp_us'] 524s
+M1 SSDC_F    P30A CMA s2001 BASE best 0.7990 plateau True at_bound ['pf', 'Tp_us', 'phi'] 818s
+M1 SSDC_F    P30A CMA s2002 BASE best 0.8047 plateau True at_bound ['z_pll', 'pf', 'Tp_us', 'phi'] 811s
+M1 SSDC_F    P30A CMA s2003 BASE best 0.8015 plateau True at_bound ['pf', 'Tp_us', 'phi'] 822s
+M1 SSDC_F    P30A CMA s2004 BASE best -20.2427 plateau True at_bound ['z_pll', 'g'] 827s
+M1 SF_ALL    R    DE  s1001 BASE best 0.8691 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv', 'Tp_us'] 197s
+M1 SF_ALL    R    DE  s1002 BASE best 0.8691 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv', 'Tp_us'] 195s
+M1 SSDC_F    P30A CMA s2005 BASE best 0.8091 plateau True at_bound ['pf', 'Tp_us', 'phi'] 693s
+M1 SF_ALL    R    DE  s1003 BASE best 0.8691 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv', 'Tp_us'] 186s
+M1 SF_ALL    R    DE  s1004 BASE best 0.8690 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv', 'Tp_us'] 154s
+M1 SF_ALL    R    DE  s1005 BASE best 0.8691 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv', 'Tp_us'] 154s
+M1 SF_ALL    R    DE  s1006 BASE best 0.8286 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv', 'Tp_us'] 151s
+M1 SF_ALL    R    DE  s1007 BASE best 0.8287 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv', 'Tp_us'] 154s
+M1 SF_ALL    R    DE  s1008 BASE best 0.8691 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv', 'Tp_us'] 162s
+M1 SF_ALL    R    DE  s1009 BASE best 0.8691 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv', 'Tp_us'] 165s
+M1 SF_ALL    R    DE  s1010 BASE best 0.8691 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv', 'Tp_us'] 168s
+M1 SSDC_F    R    DE  s1002 BASE best 0.8691 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv', 'Tp_us', 'K'] 195s
+M1 SSDC_F    R    DE  s1001 BASE best 0.8825 plateau True at_bound ['fc_cl', 'fn_pll', 'Tp_us', 'K', 'fll'] 396s
+M1 SSDC_F    R    DE  s1003 BASE best 0.8826 plateau True at_bound ['fc_cl', 'fn_pll', 'Tp_us', 'K', 'phi', 'fll'] 388s
+M1 SSDC_F    R    DE  s1004 BASE best 0.8809 plateau False at_bound ['fn_pll', 'Tp_us', 'fll'] 382s
+M1 SSDC_F    R    DE  s1005 BASE best 0.8825 plateau True at_bound ['fn_pll', 'Tp_us', 'K', 'phi', 'fll'] 362s
+M1 SSDC_F    R    DE  s1006 BASE best 0.8424 plateau True at_bound ['fc_cl', 'fn_pll', 'Tp_us'] 356s
+M1 SSDC_F    R    DE  s1007 BASE best 0.8684 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv', 'Tp_us'] 304s
+M1 SSDC_F    R    DE  s1008 BASE best 0.8826 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv', 'Tp_us', 'phi', 'fll'] 367s
+M1 SSDC_F    R    DE  s1009 BASE best 0.8825 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv', 'Tp_us', 'K', 'fll'] 374s
+M1 SSDC_F    R    DE  s1010 BASE best 0.8964 plateau True at_bound ['fc_cl', 'fn_pll', 'Rv'] 370s
+wall 24161.319003343582

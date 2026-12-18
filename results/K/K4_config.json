@@ -1,0 +1,371 @@
+{
+ "training_cases": [
+  {
+   "SCR": 1.25,
+   "delay_us": 100,
+   "over": {}
+  },
+  {
+   "SCR": 1.25,
+   "delay_us": 200,
+   "over": {}
+  },
+  {
+   "SCR": 1.25,
+   "delay_us": 300,
+   "over": {}
+  },
+  {
+   "SCR": 1.25,
+   "delay_us": 450,
+   "over": {}
+  },
+  {
+   "SCR": 1.6,
+   "delay_us": 100,
+   "over": {}
+  },
+  {
+   "SCR": 1.6,
+   "delay_us": 200,
+   "over": {}
+  },
+  {
+   "SCR": 1.6,
+   "delay_us": 300,
+   "over": {}
+  },
+  {
+   "SCR": 1.6,
+   "delay_us": 450,
+   "over": {}
+  },
+  {
+   "SCR": 2.0,
+   "delay_us": 100,
+   "over": {}
+  },
+  {
+   "SCR": 2.0,
+   "delay_us": 200,
+   "over": {}
+  },
+  {
+   "SCR": 2.0,
+   "delay_us": 300,
+   "over": {}
+  },
+  {
+   "SCR": 2.0,
+   "delay_us": 450,
+   "over": {}
+  },
+  {
+   "SCR": 3.0,
+   "delay_us": 100,
+   "over": {}
+  },
+  {
+   "SCR": 3.0,
+   "delay_us": 200,
+   "over": {}
+  },
+  {
+   "SCR": 3.0,
+   "delay_us": 300,
+   "over": {}
+  },
+  {
+   "SCR": 3.0,
+   "delay_us": 450,
+   "over": {}
+  },
+  {
+   "SCR": 1.25,
+   "delay_us": 300,
+   "over": {
+    "m_cl": 0.8,
+    "m_pll": 0.8
+   }
+  },
+  {
+   "SCR": 1.25,
+   "delay_us": 300,
+   "over": {
+    "m_cl": 0.8,
+    "m_pll": 1.2
+   }
+  },
+  {
+   "SCR": 1.25,
+   "delay_us": 300,
+   "over": {
+    "m_cl": 1.2,
+    "m_pll": 0.8
+   }
+  },
+  {
+   "SCR": 1.25,
+   "delay_us": 300,
+   "over": {
+    "m_cl": 1.2,
+    "m_pll": 1.2
+   }
+  },
+  {
+   "SCR": 2.0,
+   "delay_us": 450,
+   "over": {
+    "m_cl": 0.8,
+    "m_pll": 0.8
+   }
+  },
+  {
+   "SCR": 2.0,
+   "delay_us": 450,
+   "over": {
+    "m_cl": 0.8,
+    "m_pll": 1.2
+   }
+  },
+  {
+   "SCR": 2.0,
+   "delay_us": 450,
+   "over": {
+    "m_cl": 1.2,
+    "m_pll": 0.8
+   }
+  },
+  {
+   "SCR": 2.0,
+   "delay_us": 450,
+   "over": {
+    "m_cl": 1.2,
+    "m_pll": 1.2
+   }
+  },
+  {
+   "SCR": 1.6,
+   "delay_us": 300,
+   "over": {
+    "op": "upf"
+   }
+  }
+ ],
+ "objective": "J = min over the 25 training cases of the minimum in-band (<400 Hz) damping ratio (Pade-5); unstable real root = -1",
+ "constraints": {
+  "limits_inactive_at_all_training_points": "penalty 1 per case",
+  "effort": "max |H(E->u)| over 1-1000 Hz <= 0.5 at ALL 25 training cases, penalty 10 x excess",
+  "classP": {
+   "P1": "i_q* step: rise 10-90 % <= 30.0 ms and settling to +-5 % <= 60.0 ms at (3.0, 300) and (1.25, 300) (linear Pade-5 proxy)",
+   "P2": "measured in-grid PLL tracking bandwidth (-3 dB of theta_g -> delta) at (SCR 3.0, 300 us) >= B_min",
+   "P3": "PLL tracking peak <= 2.0 at (SCR 3.0, 300 us)",
+   "penalty": "10 x sum of normalised violations"
+  }
+ },
+ "bounds": {
+  "fc_cl": [
+   100,
+   300
+  ],
+  "fz_cl": [
+   5,
+   40
+  ],
+  "fn_pll": [
+   4,
+   35
+  ],
+  "z_pll": [
+   0.5,
+   2.0
+  ],
+  "g": [
+   0.3,
+   1.0
+  ],
+  "pf": [
+   10,
+   300
+  ],
+  "Rv": [
+   0.0,
+   0.2
+  ],
+  "Tp_us": [
+   50,
+   600
+  ],
+  "K": [
+   0.0,
+   3.0
+  ],
+  "phi": [
+   -60,
+   60
+  ],
+  "fll": [
+   15,
+   45
+  ],
+  "K0": [
+   0.0,
+   3.0
+  ],
+  "K1": [
+   -3.0,
+   3.0
+  ]
+ },
+ "log_scale": [
+  "pf"
+ ],
+ "architectures": {
+  "A_g": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g"
+   ]
+  },
+  "B_g+PLLfilter": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "pf"
+   ]
+  },
+  "C_g+Rv": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "Rv"
+   ]
+  },
+  "D_g+pred": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "Tp_us"
+   ],
+   "fixed": {
+    "pred": true
+   }
+  },
+  "ALL_SSDCfree": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "pf",
+    "Rv",
+    "Tp_us"
+   ],
+   "fixed": {
+    "pred": true
+   }
+  },
+  "E_ALL+fixedSSDC": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "pf",
+    "Rv",
+    "Tp_us"
+   ],
+   "fixed": {
+    "pred": true,
+    "K": 2.7,
+    "phi": -30.0,
+    "fll": 38.0
+   },
+   "effort": true
+  },
+  "F_ALL+SSDC": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "pf",
+    "Rv",
+    "Tp_us",
+    "K",
+    "phi",
+    "fll"
+   ],
+   "fixed": {
+    "pred": true
+   },
+   "effort": true
+  },
+  "G_ALL+schedSSDC": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "pf",
+    "Rv",
+    "Tp_us",
+    "K0",
+    "K1",
+    "phi",
+    "fll"
+   ],
+   "fixed": {
+    "pred": true,
+    "sched": true
+   },
+   "effort": true
+  }
+ },
+ "classes": {
+  "R": {},
+  "P30": {
+   "bmin": 30.0
+  },
+  "P20": {
+   "bmin": 20.0
+  },
+  "P45": {
+   "bmin": 45.0
+  }
+ },
+ "sensitivity_archs": [
+  "ALL_SSDCfree",
+  "F_ALL+SSDC"
+ ],
+ "optimiser": {
+  "method": "differential evolution rand/1/bin",
+  "F": 0.7,
+  "CR": 0.9,
+  "population": 24,
+  "budget_per_run": 1000,
+  "seeds": [
+   11,
+   22,
+   33
+  ]
+ },
+ "predictor": "horizon Tp is a design variable (50-600 us), fixed across the delay cases",
+ "holdout": "the Stage-3 hold-out set (results/K/S3_config.json['holdout'], 192 linear conditions, declared 2026-10-09 06:25 before any Stage-3 or Stage-4 result); overlap with the Stage-4 training set: the gain multipliers 0.8/1.2 and the upf operating point also appear in training, at different SCR/delay nodes (labelled in K4_3)"
+}

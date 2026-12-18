@@ -1,0 +1,21 @@
+parameter,published_value,derived_value,assumed_value,source_location
+Rated power / voltage / frequency,12 MW / 35 kV / 50 Hz,,,Table I
+"Grid impedance Rg, Lg","0.928 ohm, 295.4 mH","Rg 0.00909 pu, Xg 0.90909 pu; SCR = 1/|Zg| = 1.0999; X/R = 100.0",,Table I; pu base assumed (see 'pu base')
+SCR,1.1,"1.0999 from Rg, Lg (consistent)",,Table I
+"Converter-side Req, Leq","1.021 ohm, 65 mH","Req 0.01000 pu, Xeq 0.20004 pu",,Table I
+pu base,,,"amplitude-invariant dq, V_base = sqrt(2/3) 35 kV, I_base = (2/3) S_B / V_base (CHECKED: reproduces the published PLL, power-loop and voltage-loop bandwidths)",not stated
+"PLL gains kp, ki","3.4e-3 rad/(V s), 0.1672 rad/(V s^2)",wn = sqrt(ki V_base) = 2 pi 11.001 Hz; zeta = kp V/(2 sqrt(ki V)) = 0.703,,Table I
+PLL 'bandwidth' w_pll,2 pi 11 rad/s,equals the NATURAL FREQUENCY of the second-order term (s^2 + 2 zeta w_pll s + w_pll^2); the -3 dB tracking bandwidth of the stand-alone type-2 PLL with zeta 0.703 is 22.6 Hz,,Table I + Eq. (1) form; the paper calls it 'bandwidth' and 'corner frequency'
+PLL damping ratio zeta,"'1  0.707' (two entries, no condition stated)",0.703 from the published gains,0.707 used as the base case; 1.0 as a sensitivity,Table I
+"Active-power loop kp, ki","1.12e-6 A/W, 8.79e-4 A/(W s)",ki (pu) / 2 pi = 5.997 Hz (= w_OL_PC); Ti x w_CL = 1.0007,,Table I
+"AC-voltage loop kp, ki","5.17e-4 A/V, 0.41 A/(V s)",ki Xg / 2 pi = 6.056 Hz (= w_OL_AC); Ti x w_CL = 0.990,acts on i_q* (capacitive for low voltage),Table I
+"Current loop kp, ki","51.04 ohm, 801.76 V/(A s)",bandwidth kp/Leq = 2 pi 124.97 Hz; ki/kp = Req/Leq x 1.00005 (IMC design),decoupling and PCC-voltage feed-forward present,Table I; structure not stated
+"Set points Ps, Us","1.0 pu, 1.0 pu",,Us is the PCC-voltage set point of the AC-voltage loop,Table I
+Grid source voltage E,,,"1.0 pu (DECISIVE: the 11/14 Hz classification depends on it, J3 Sec. 4)",not stated
+Reactive power / i_q at the operating point,,Q = 0.903... see K4_5_benchmark.json operating_point,"follows from E, Ps, Us",not stated
+Network topology,,,converter -> Req + jXeq -> PCC -> Rg + jXg -> ideal source; no shunt capacitor,Fig. 1 (schematic only)
+Converter delay / sampling,,,none (continuous controller); RTDS time step not published,not stated
+Model type,detailed Simulink model + SISO transfer function (Eq. 1-2); RTDS validation,,"our model: dq average, algebraic network, no PWM",Sec. II
+Compensator PI+CI (pr),"Eq. (6)-(8), pr = 0 (PI) and 0.5",,only pr = 0 reproduced,Sec. IV
+Disturbance (Fig. 3 / 5),P* step 0.9 -> 1.0 pu at t = 2.5 s,,,Fig. 5 caption / text
+Published numeric results,"none (no eigenvalues, no damping, no margins); qualitative: 11 Hz oscillatory, 14 Hz damped (Fig. 3); unstable region in Fig. 2(c); w_c = w_OL_PC",,,"Figs. 2, 3, 5, 7; Eq. (4)"

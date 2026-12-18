@@ -1,0 +1,17 @@
+extra P30A seeds: ['ALL_SSDCfree|P30A|s11', 'ALL_SSDCfree|P30A|s33', 'F_ALL+SSDC|P30A|s11', 'F_ALL+SSDC|P30A|s22']
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+  chunk ['ALL_SSDCfree|P30A|s11', 'ALL_SSDCfree|P30A|s33'] seed 7: 1 not settled of 50
+  chunk ['F_ALL+SSDC|P30A|s11', 'F_ALL+SSDC|P30A|s22'] seed 7: 0 not settled of 50
+  chunk ['ALL_SSDCfree|P30A|s11', 'ALL_SSDCfree|P30A|s33'] seed 11: 1 not settled of 50
+  chunk ['F_ALL+SSDC|P30A|s11', 'F_ALL+SSDC|P30A|s22'] seed 11: 0 not settled of 50
+  chunk ['ALL_SSDCfree|P30A|s11', 'ALL_SSDCfree|P30A|s33'] seed 23: 1 not settled of 50
+  chunk ['F_ALL+SSDC|P30A|s11', 'F_ALL+SSDC|P30A|s22'] seed 23: 0 not settled of 50
+ALL_SSDCfree|P30A|s11 settled 72 / 75 [('V3_sag20_scr1.', 'diverg')]
+ALL_SSDCfree|P30A|s33 settled 75 / 75 []
+F_ALL+SSDC|P30A|s11 settled 75 / 75 []
+F_ALL+SSDC|P30A|s22 settled 75 / 75 []

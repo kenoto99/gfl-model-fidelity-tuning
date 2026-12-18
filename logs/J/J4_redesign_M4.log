@@ -1,0 +1,84 @@
+/home/claude/pkgJ/src/J4_model.py:123: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  s = fsolve(lambda z: self.core(z, w0)[0], x, xtol=1e-14)
+{
+ "design_set_cases": 486,
+ "grid_points": 750,
+ "no_ssdc": {
+  "K": 0.0,
+  "phi": 0.0,
+  "worst_max_re": 72.6360597160058,
+  "n_stable": 360,
+  "nom_zlow_min": -0.13637400477797257,
+  "nom_zall_min": -0.13637400477797257,
+  "nom_stable_nodes": 4
+ },
+ "R_stab": {
+  "K": 0.2,
+  "phi": 30.0,
+  "worst_max_re": 22.51470223110188,
+  "n_stable": 462,
+  "nom_zlow_min": 0.09469010968470667,
+  "nom_zall_min": 0.08601493486230055,
+  "nom_stable_nodes": 6,
+  "no_harm": false,
+  "n_newly_stabilised": 108
+ },
+ "R_A2": {
+  "K": 0.4,
+  "phi": -5.0,
+  "worst_max_re": 55.94387355361879,
+  "n_stable": 455,
+  "nom_zlow_min": 0.21697135151053926,
+  "nom_zall_min": 0.17477017128388336,
+  "nom_stable_nodes": 6,
+  "no_harm": true,
+  "n_newly_stabilised": 95
+ },
+ "n_no_harm": 95,
+ "n_robustly_stable_on_design_set": 0,
+ "wall_s": 232.63446426391602,
+ "labels": "ALL SELECTIONS POST-HOC (after observing J2 designs fail on M4)"
+}
+{
+ "none": {
+  "K": 0.0,
+  "phi": 0.0,
+  "n": 4860,
+  "n_stable": 4175,
+  "n_stable_and_zlow": 0,
+  "n_full_spec": 0
+ },
+ "R_stab_POSTHOC": {
+  "K": 0.2,
+  "phi": 30.0,
+  "n": 4860,
+  "n_stable": 4596,
+  "n_stable_and_zlow": 0,
+  "n_full_spec": 0
+ },
+ "R_A2_M4_POSTHOC": {
+  "K": 0.4,
+  "phi": -5.0,
+  "n": 4860,
+  "n_stable": 4575,
+  "n_stable_and_zlow": 0,
+  "n_full_spec": 0
+ },
+ "J2A_robust_fixed": {
+  "K": 0.59,
+  "phi": 0.5,
+  "n": 4860,
+  "n_stable": 3977,
+  "n_stable_and_zlow": 155,
+  "n_full_spec": 0
+ },
+ "J2A2_fixed_POSTHOC": {
+  "K": 1.22,
+  "phi": -18.5,
+  "n": 4860,
+  "n_stable": 3276,
+  "n_stable_and_zlow": 2909,
+  "n_full_spec": 0
+ }
+}

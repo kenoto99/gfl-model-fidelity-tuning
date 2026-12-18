@@ -1,0 +1,99 @@
+{
+ "_frozen": "2026-10-11T20:35 +07:00 (Asia/Bangkok), before any Phase-N optimisation run (smoke test SMOKE_* of 60 evaluations excluded and deleted); SHA-256 of this file in results/N/N0_protocol.sha256; every later change is a dated entry in docs/N/N0_Change_Log.md and is labelled post hoc",
+ "_basis": "Phase M Decision Package (M_SHA256_MANIFEST.txt: 214/215 verified, CHANGELOG_M.md differs - see N0_PhaseM_Discrepancies.md), Phase M DATA (2 npz, hashes verified), Phase M CHECKPOINTS (120 pickles, 100/100 consistent with M1_All_Runs.csv)",
+ "central_question": "Do the Phase-M stability and architecture-ranking conclusions reproduce when the objective counts every physically admissible mode (exact-delay roots, spectral abscissa and damping separated), the interconnection is required to be well-posed (neutral-part strong stability, no tunable threshold), every architecture receives >= 10 seeds x 4000 evaluations with two optimisers, PCC capacitance / LCL dynamics are modelled (N2) and the results survive independent EMT and benchmark verification (N3)?",
+ "primary_hypothesis_H1": "Under identical class-P30A constraints, the EXP bounds, the corrected objective and the well-posedness constraint, the SSDC-enabled architecture B (SSDC_F) improves the HELD-OUT worst-case damping ratio (min zeta over the 192-condition S3 hold-out set, corrected metric) over the strongest feasible SSDC-free architecture by >= 0.050.",
+ "null_hypothesis_H0_falsification_test": "After corrected modelling and fair optimisation, adding SSDC does not produce a robust, practically meaningful (>= 0.050) improvement over the strongest feasible SSDC-free architecture. Failure to reject H0 is NOT interpreted as exact equivalence; the collapse of K to 0 and its stability across seeds and optimisers are reported as separate facts.",
+ "engineering_threshold": {
+  "value": 0.05,
+  "provenance": "declared in Phase K Stage 3 (K_Stage3_Joint_Optimization) as the optimiser resolution and the practical-relevance level of a worst-case damping-ratio difference; kept unchanged in Phases K4, L, M and N for continuity",
+  "limitations": "not derived from a grid code or a published damping requirement; a 0.05 difference in min zeta has different physical weight at zeta ~ 0.1 (near-instability) than at zeta ~ 0.5; it is a comparison threshold between designs, not an acceptance criterion for a design"
+ },
+ "model": {
+  "plant_and_control": "M_model.CutM (unchanged from Phase M): grid-following VSC, L filter X_f 0.15 / R_f 0.005 pu, Thevenin grid (SCR, X/R), SRF-PLL with optional input filter f_pf, notch (f_N, zeta_z) and lead (phi_P, f_P); PI current control with decoupling, PCC-voltage feed-forward gain g, virtual resistance R_v, first-order delay predictor with horizon T_p; SSDC: PLL frequency -> washout -> LPF -> delay T_d = 1 ms -> lead-lag (phi, f_ll) -> gain K on i_d*; inner delay T_di (case parameter)",
+  "linear_analysis": "delay-free linearisation (central differences, h 1e-7) with the two delay channels cut open: G = (A, B, C, D); exact characteristic function det M(s), M(s) = [[sI - A, -B], [-E(s) C, I - E(s) D]], E(s) = diag(e^{-s T_di}, e^{-s T_di}, e^{-s T_d})",
+  "descriptor_remark": "the delay-free part has no algebraic loop (y_d = C x + D u_d with u_d the delayed signals), so an ordinary state-space form is exact; the only algebraic loop closes through the delays and is handled by the neutral-part condition below. Pade closed loops (used only to seed the root finder) use W = (I - D_pade D)^-1; W singular (eigenvalue of D11 equal to (-1)^n) is recorded as an evaluation failure, never silently regularised"
+ },
+ "well_posedness_condition": {
+  "statement": "the delayed algebraic loop u_d(t) = D u_d(t - T) + C x(t - T) must have an exponentially stable difference operator: rho_sup = sup_theta rho(D diag(1, 1, e^{j theta})) < 1 (strong stability of the neutral part; Hale & Verduyn Lunel 1993, Michiels & Niculescu 2007). Row 3 of D is identically zero (the SSDC delay input is a state), hence rho_sup = rho(D11) with D11 the 2x2 block v_act -> v_cmd",
+  "closed_form": "D11 = (-K_pi + j X_f - R_v) T_p omega_b / X_f (1 - a) + g a, a = X_g / (X_f + X_g) (verified against the numerical G[3] to 4e-9 in N0_pilot.json); |D11| is convex in a, so sup over an SCR interval is attained at its end points",
+  "scope": "hard constraint rho(D11) < 1 for every SCR in [1.1, 5.0] (the declared robustness envelope = hold-out envelope, X/R 10) for every architecture; evaluated at SCR 1.1 and SCR 5.0 (end points)",
+  "penalty": "violation -> objective penalty 1 + 10 (rho_sup - 1) and the evaluation counted as infeasible (no finite spectral abscissa exists; every case is scored zeta = -1)",
+  "reported_not_constrained": "rho at the stiff limit a -> 0 (|D11| -> 2 pi f_c T_p sqrt(1 + ((X_f + R_v)/K_pi)^2)) and the SCR at which rho crosses 1 (N2.4 practical feasibility); the return-difference margin sigma_min(I - z D11) over |z| = 1 (= 1 - |D11| for this normal 2x2 block) at the worst SCR of the envelope; cases with sigma_min < 0.1 are listed as ill-conditioned",
+  "no_tunable_threshold": "the condition is the exact strong-stability condition; the Phase-M penalty 10 max(0, |D|max - 0.9) over the training SCRs is not used"
+ },
+ "mode_set_and_metrics": {
+  "root_finding": "exact-delay roots by batched Newton (log-derivative of det M(s), relative step tolerance 1e-8, <= 25 iterations, diverging iterates abandoned) from (i) all closed-loop eigenvalues of the Pade (7 inner-delay, 11 SSDC-delay) model with Im >= 0 and |s| <= 2 pi 5 kHz (orders chosen from the measured Pade validity |s|T < 9.0 (n = 7) and < 15.8 (n = 11) at 1e-2 relative error: 2.4 kHz for T_di = 600 us, 2.5 kHz for T_d = 1 ms), (ii) neutral-chain seeds ln(rho(D11))/T_di + j 2 pi f, f = 500, 1000, 1500, 2000, 2500 Hz, (iii) a seed grid f = 400, 1000, 1600, 2200 Hz at zeta 0.15, 0.5, 0.8; converged roots de-duplicated at 1e-6 relative. N0 pilot: 0 metric-changing misses in 56 (design, case) completeness checks (results/N/N0_pilot.json)",
+  "admissible_oscillatory_set_OMEGA": "exact roots with 0 < Im s <= 2 pi f_N, f_N = f_s/2 = 2.5 kHz, the Nyquist frequency of the 5 kHz sampled controller / PWM used in every EMT model of Phases K-N. Justification: the continuous-time delay model does not represent a sampled controller above f_N (the discrete spectrum is 2 pi f_s periodic); the neutral root chain above f_N (Re s -> ln rho / T_di, zeta -> 0 as 1/f) is a property of the continuous idealisation. No other spectral exclusion; Pade artefacts cannot enter (every mode is an exact root)",
+  "damping_metric": "zeta_case = min over OMEGA of -Re s / |s| (1 if OMEGA is empty: no oscillatory mode below f_N). Real poles receive no damping ratio",
+  "spectral_abscissa": "alpha_case = max Re s over all found roots (real poles included). alpha_case >= 0 -> zeta_case := -1 (unstable; the Phase-M convention keeps J on the same scale). Supplementary objective reported, not optimised: alpha_OMEGA = max Re s over OMEGA (oscillatory decay rate); alpha_all = max Re s over all roots with the disconnected open-loop SSDC filter poles (-1/T_W, -2 pi f_LP, -1/T_2) removed when K = 0 (they are not part of the closed loop; zero participation)",
+  "objective": "J = min over the training cases of zeta_case; f = J - penalties (unchanged Phase-M penalties: current/voltage limit active 1 per training group; SSDC effort max|H(E -> u)| > 0.5 over 1-1000 Hz x10 (SSDC architectures); class P30A violations x10) - well-posedness penalty",
+  "completeness_verification": "for every training-selected winner and for 20 random evaluated designs per architecture (drawn from the DE traces with rng seed 0): argument-principle count on the rectangle Re s in [-0.6 w_N, 0.2 w_N], |Im s| <= w_N, compared with the Newton root count; on mismatch a dense 25 x 60 seed sweep locates the missed roots and reports whether any changes zeta_case or alpha_case (N0 pilot on 36 cases of 6 Phase-M winners: 15 count mismatches, all real / double poles, 0 metric-changing). Winners additionally: full RHP count (sigma 0, R 2 pi 20 kHz) at every hold-out case",
+  "discrete_time_verification": "representative cases (the 4 training-selected winners at (SCR 1.25, 450 us), (SCR 5, 500 us), (SCR 2, 100 us)): zero-order-hold sampled-data model at T_s = 200 us with the delay as integer + fractional samples; eigenvalues mapped by ln(z)/T_s and compared with the exact roots below f_N; pre-declared agreement tolerances for modes below 1 kHz: frequency 5 %, damping 0.05; differences above 1 kHz reported (not used to exclude modes)"
+ },
+ "architectures": {
+  "A_SF_ALL": "SSDC-free: inner + PLL filter + R_v + predictor (vars fc_cl, fz_cl, fn_pll, z_pll, g, pf, Rv, Tp_us; pred = true)",
+  "B_SSDC_F": "A + SSDC (K, phi, fll); effort constraint",
+  "C_SF_PLEAD": "A + PLL-internal lead (phiP, fP)",
+  "D_SF_PLUS": "A + PLL lead + notch (phiP, fP, fN, zN). The brief's option D ('delay compensation or feed-forward filtering') is already contained in A (predictor, PLL input filter, R_v); D is therefore the second strong SSDC-free baseline of Phase M",
+  "strongest_SSDC_free": "the SSDC-free architecture (A, C, D) with the highest MEDIAN TRAINING objective over its 10 DE seeds (training-only selection)"
+ },
+ "bounds": "Phase-M EXP set unchanged (M_opt.EXP): fc_cl 100-500 Hz, fz_cl 1-60 Hz, fn_pll 2-50 Hz, z_pll 0.5-4, g 0-1.2, pf 5-1000 Hz (log), Rv 0-0.5 pu, Tp 50-1000 us, K 0-6, phi -75..75 deg, fll 5-80 Hz, phiP 0-75 deg, fP 1-80 Hz (log), fN 1-60 Hz (log), zN 0.02-1. Note: the well-posedness constraint, not a bound change, excludes the f_c T_p products that were ill-posed in Phase M",
+ "design_class": "P30A (Phase K4.1): measured in-grid PLL bandwidth >= 30 Hz and tracking peak <= 2 at (SCR 3, 300 us); i_q* step rise <= 30 ms and 5 % settling <= 60 ms at (SCR 3, 300 us) and (SCR 1.25, 300 us) (linear Pade-5 proxies, unchanged); i_d bandwidth >= 50 Hz at both; limits inactive; identical for every architecture",
+ "data_sets": {
+  "training": "28 cases = the 25 Phase-M cases (SCR {1.25, 1.6, 2, 3} x T_di {100, 200, 300, 450} us; gain multipliers 0.8/1.2 at (1.25, 300) and (2.0, 450); upf at (1.6, 300)) + 3 nominal cases at SCR 4.5 x {100, 300, 450} us (extension of the training envelope towards the stiff end where the Phase-M EXP designs failed; SCR 4.5 is in neither the validation (3.5) nor the hold-out (4.0, 5.0) sets)",
+  "validation": "24 Phase-M validation conditions (M_opt.validation_cases), reported only",
+  "holdout_test": "the 192-condition S3 hold-out set (results/K/S3_config.json), never used in optimisation or selection; evaluated with the corrected metric (min zeta_OMEGA, max alpha, n_stable, n_wellposed)",
+  "selection_rule": "per architecture and optimiser the training-selected winner is the run with the highest training objective; no hold-out or validation result selects, discards or re-ranks any design"
+ },
+ "optimisers_and_budget": {
+  "DE": "rand/1/bin, F 0.7, CR 0.9, population 24, LHS start (M_opt.de_run, unchanged), 4000 evaluations per run, seeds 3001-3010, all four architectures (40 runs)",
+  "CMA-ES": "pycma 4.5.0 on the unit cube, sigma0 0.25, default population, IPOP restart on sigma < 1e-4 (M_opt.cma_run, unchanged), 4000 evaluations per run, seeds 4001-4010, architectures A and B (20 runs); C and D if wall time allows (reported as such)",
+  "NM_cross_starts": "Nelder-Mead from the competing architecture's training-selected winner (A <- B with K = 0; B <- A + SSDC at K bound midpoint), 1000 evaluations each, secondary",
+  "counting": "every objective call is counted (failed, infeasible and constraint-violating included); wall time per run recorded",
+  "execution_order_if_resources_run_out": "DE A, B -> DE C, D -> CMA A, B -> NM -> CMA C, D; an incomplete plan is reported as incomplete",
+  "estimated_cost": "N0 pilot: 0.30-0.37 s per well-posed evaluation (single core): DE 160k evaluations ~ 7 h wall on 2 CPUs, CMA A/B 80k ~ 3.5 h"
+ },
+ "endpoints": {
+  "primary": "hold-out min zeta_OMEGA. P1: training-selected B minus training-selected strongest SSDC-free. P2: Hodges-Lehmann shift over the 10 x 10 DE seed winners (unpaired), 95 % percentile bootstrap CI (10 000 resamples of seeds within each architecture, rng seed 0)",
+  "supplementary": [
+   "training objective (same statistics)",
+   "validation min zeta",
+   "hold-out max alpha_OMEGA and alpha_all",
+   "the same comparison on the CMA-ES winners",
+   "each SSDC-free architecture vs B",
+   "K = 0 collapse: fraction of B winners with K < 0.01 K_max (per optimiser)",
+   "feasibility rate, violation counts, convergence (best at 1000/2000/3000/4000, gain in last 25 %, top-3 spread)",
+   "controller complexity (number of tuned parameters, states)"
+  ],
+  "multiple_comparisons": "one primary test; supplementary two-sided Mann-Whitney U tests (B vs A, C, D on hold-out min zeta; DE) form one family with Holm-Bonferroni at alpha 0.05"
+ },
+ "verdict_rules": {
+  "A_CONFIRMED": "P1 >= 0.05 AND P2 HL >= 0.05 AND P2 CI lower bound > 0 AND the convergence gate met on both sides AND the ranking preserved under the N2 filter models (L + C_PCC and LCL) AND N3 EMT reproduces the sign of the SSDC effect within the pre-declared tolerance",
+  "B_CONDITIONAL": "not A, AND P2 CI lower bound > 0 AND P2 HL >= 0.025 (half the threshold), OR benefit present only in an explicitly bounded sub-envelope",
+  "C_NOT_SUPPORTED": "otherwise (CI includes 0, or HL < 0.025, or the strongest SSDC-free design is at least as good)"
+ },
+ "convergence_gate": "per architecture: >= 8 of 10 DE runs plateaued (gain over the last 25 % of the budget < 0.01) and top-3 spread of the training objective < 0.01; if not met, the comparison is reported as unconverged",
+ "numerical_tolerances": {
+  "equilibrium_residual": 1e-08,
+  "jacobian_step": 1e-07,
+  "newton_tol": 1e-08,
+  "root_dedup_rel": 1e-06,
+  "argument_principle_max_dphi": 0.4,
+  "pade_seed_order": "(7, 11)",
+  "effort_and_classP_pade_order": 5,
+  "holdout_rhp_check": "sigma 0, R 2 pi 20 kHz",
+  "newton_maxit": 25
+ },
+ "failure_definitions": {
+  "failed_evaluation": "exception, equilibrium residual > 1e-8, singular Pade interconnection, or no root found -> f = -5, counted",
+  "infeasible": "any penalty > 0 (limits, effort, class P30A, well-posedness)",
+  "unstable_case": "alpha_case >= 0 -> zeta_case = -1"
+ },
+ "stopping_rules": "fixed budgets (no early stop); the plan is complete when all 60 primary runs (40 DE + 20 CMA) have finished; if P2 HL < 0.025 or its CI includes 0 after the DE runs, no further SSDC variants are added (CMA runs are still completed because they test the optimiser dependence of the K = 0 collapse)",
+ "post_hoc_policy": "any analysis not listed here is labelled POST HOC in the documents and in docs/N/N0_Change_Log.md; results of the quarantined or discarded runs are kept but never used",
+ "N2_N3_pre_declarations": {
+  "N2": "filter models L (reference), L + C_PCC (shunt capacitor at the PCC, converter current = grid current), LCL (L1 converter side, C with optional R_d, L2 grid side; grid current measured for the PLL/feed-forward at the PCC = capacitor node; converter current controlled); parameters from published designs (provenance table, classified measured/published/derived/assumed); the N1 winners are evaluated WITHOUT retuning under every model; ranking reversal = sign change of (B - strongest SF) hold-out min zeta or a stability-boundary crossing",
+  "N3": "independent abc switching EMT (M_emt.py lineage, extended with the LCL option), pre-declared tolerances as Phase M4B (equilibrium P/Q 0.02 pu, |V| 0.02 pu, |i| 0.03 pu, dominant mode frequency 15 % / damping 0.10, transient envelope 0.1 pu, classification agreement) plus time-step (T_s/50, T_s/100, T_s/200) and sampling sensitivity; cases chosen before any EMT result is examined"
+ }
+}

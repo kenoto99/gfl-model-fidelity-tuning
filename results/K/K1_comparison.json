@@ -1,0 +1,394 @@
+{
+ "n_files": 21,
+ "n_pass": 21,
+ "n_fail": 0,
+ "n_missing": 0,
+ "tolerance": {
+  "rtol": 1e-07,
+  "atol": 1e-09
+ },
+ "files": [
+  {
+   "file": "J3_benchmark.json",
+   "compared_values": 248,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J3_pll_sweep.csv",
+   "compared_values": 42,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J3_ssdc_grid.csv",
+   "compared_values": 1625,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J3_ssdc_nominal.csv",
+   "compared_values": 1080,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J3_ssdc_nominal.json",
+   "compared_values": 12,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J3_ssdc_on_benchmark.json",
+   "compared_values": 136,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J3_timeseries.npz",
+   "compared_values": 18,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J4_delay_validation.json",
+   "compared_values": 531,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J4_dynamic_meta.json",
+   "compared_values": 149,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J4_dynamic_runs.csv",
+   "compared_values": 6440,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J4_dynamic_runs_dtcheck.csv",
+   "compared_values": 1288,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J4_dynamic_timeseries.npz",
+   "compared_values": 91,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J4_exact_vs_pade.csv",
+   "compared_values": 1380,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J4_ff_filter_diag.json",
+   "compared_values": 200,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J4_modal_eval.csv.gz",
+   "compared_values": 6561000,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J4_modal_summary.json",
+   "compared_values": 846,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J4_pade_convergence.csv",
+   "compared_values": 8400,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J4_redesign_M4.json",
+   "compared_values": 240,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J4_redesign_M4_grid.csv",
+   "compared_values": 6750,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J4_summary.json",
+   "compared_values": 872,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  },
+  {
+   "file": "J_provenance_checks.json",
+   "compared_values": 361,
+   "mismatches": 0,
+   "max_rel_diff": 0.0,
+   "status": "PASS",
+   "first_mismatches": "[]"
+  }
+ ],
+ "headline": {
+  "J3 operating point |i| (reported 1.176)": 1.1758,
+  "J3 R1 11 Hz unstable, Re (reported +4.650)": {
+   "result": true,
+   "detail": "critical mode 4.650 1/s at 4.99 Hz"
+  },
+  "J3 R2 14 Hz stable (reported NOT reproduced, +3.343)": {
+   "result": false,
+   "detail": "critical mode 3.343 1/s at 5.47 Hz"
+  },
+  "J3 E band (reported [1.022, 1.041])": [
+   1.0220880669232815,
+   1.041080803407065
+  ],
+  "J4 V1 Pade-1 flips (reported 3)": 3,
+  "J4 V2 agreement Pade-5 (reported 60/60)": 60,
+  "J4 V3 brackets": [
+   [
+    1.6,
+    "PhaseB_fixed_original",
+    0.231,
+    null,
+    0.25
+   ],
+   [
+    1.6,
+    "J2A2_fixed_POSTHOC",
+    0.625,
+    0.5,
+    0.75
+   ],
+   [
+    1.6,
+    "Classical_adaptive_offline_table",
+    0.0,
+    null,
+    0.25
+   ],
+   [
+    2.0,
+    "PhaseB_fixed_original",
+    1.62,
+    1.5,
+    1.75
+   ],
+   [
+    2.0,
+    "J2A2_fixed_POSTHOC",
+    3.556,
+    3.5,
+    3.75
+   ],
+   [
+    2.0,
+    "Classical_adaptive_offline_table",
+    0.0,
+    null,
+    0.25
+   ]
+  ],
+  "J4 M0 vs J2 consistency": {
+   "none": {
+    "J4_M0": [
+     0,
+     4560
+    ],
+    "J2": [
+     0,
+     4560
+    ]
+   },
+   "PhaseB_fixed_original": {
+    "J4_M0": [
+     884,
+     4826
+    ],
+    "J2": [
+     884,
+     4826
+    ]
+   },
+   "F_robust_fixed": {
+    "J4_M0": [
+     3508,
+     4763
+    ],
+    "J2": [
+     3508,
+     4763
+    ]
+   },
+   "F_reviewer_fixed": {
+    "J4_M0": [
+     3678,
+     4797
+    ],
+    "J2": [
+     3678,
+     4797
+    ]
+   },
+   "J2A_robust_fixed": {
+    "J4_M0": [
+     187,
+     4857
+    ],
+    "J2": [
+     187,
+     4857
+    ]
+   },
+   "J2A2_fixed_POSTHOC": {
+    "J4_M0": [
+     3826,
+     4811
+    ],
+    "J2": [
+     3826,
+     4811
+    ]
+   },
+   "J2B_schedule": {
+    "J4_M0": [
+     6571,
+     14562
+    ],
+    "J2": [
+     6571,
+     14562
+    ]
+   },
+   "J2B2_schedule_POSTHOC": {
+    "J4_M0": [
+     8533,
+     14374
+    ],
+    "J2": [
+     8533,
+     14374
+    ]
+   },
+   "Classical_adaptive_offline_table": {
+    "J4_M0_err0": [
+     418,
+     4746
+    ],
+    "J2": [
+     418,
+     4746
+    ]
+   }
+  },
+  "J4 M4 stable none/A (reported 4175/3977)": [
+   4175,
+   3977
+  ],
+  "J4 redesign R_stab (reported 0.2, 30, worst +22.5)": [
+   0.2,
+   30.0,
+   22.515
+  ],
+  "J4 dynamic outcome classes (rate-limited, pooled)": {
+   "none": {
+    "diverged": 8,
+    "settled": 2
+   },
+   "PhaseB_fixed_original": {
+    "limit_cycle": 3,
+    "diverged": 5,
+    "settled": 2
+   },
+   "F_robust_fixed": {
+    "limit_cycle": 2,
+    "diverged": 6,
+    "settled": 2
+   },
+   "F_reviewer_fixed": {
+    "limit_cycle": 2,
+    "diverged": 6,
+    "settled": 2
+   },
+   "J2A_robust_fixed": {
+    "settled": 5,
+    "diverged": 5
+   },
+   "J2A2_fixed_POSTHOC": {
+    "limit_cycle": 2,
+    "diverged": 6,
+    "settled": 2
+   },
+   "J4_Rstab_M4_POSTHOC": {
+    "settled": 4,
+    "diverged": 6
+   },
+   "J4_RA2_M4_POSTHOC": {
+    "settled": 4,
+    "diverged": 6
+   },
+   "J2B_schedule": {
+    "limit_cycle": 8,
+    "diverged": 16,
+    "settled": 6
+   },
+   "J2B2_schedule_POSTHOC": {
+    "limit_cycle": 13,
+    "diverged": 16,
+    "settled": 1
+   },
+   "Classical_adaptive_offline_table": {
+    "limit_cycle": 15,
+    "diverged": 15
+   }
+  }
+ }
+}

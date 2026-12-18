@@ -1,0 +1,152 @@
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+{
+ "B1_R_fullFF": {
+  "cases": 30,
+  "ap_consistent": 30,
+  "max_dmaxre": {
+   "3": 3.850253449400043e-12,
+   "5": 2.2368773500147654e-12,
+   "7": 6.156630760756343e-12,
+   "9": 1.056843501601179e-11
+  },
+  "stable_exact": 30,
+  "J_exact": 0.32872612481568403
+ },
+ "B2_Rff_g0.50": {
+  "cases": 30,
+  "ap_consistent": 30,
+  "max_dmaxre": {
+   "3": 6.048272993552928e-12,
+   "5": 9.059419880941277e-13,
+   "7": 3.5778047191570295e-12,
+   "9": 3.915978652457852e-12
+  },
+  "stable_exact": 30,
+  "J_exact": 0.5156091711167428
+ },
+ "B3_Rff_g0.75": {
+  "cases": 30,
+  "ap_consistent": 30,
+  "max_dmaxre": {
+   "3": 2.8559377085457527e-12,
+   "5": 1.9735324485736783e-12,
+   "7": 3.008482352129249e-12,
+   "9": 7.012834757347264e-12
+  },
+  "stable_exact": 30,
+  "J_exact": 0.48269222108977144
+ },
+ "B4_Rff_g0.75+SSDC": {
+  "cases": 30,
+  "ap_consistent": 30,
+  "max_dmaxre": {
+   "3": 2.8839153287663066e-12,
+   "5": 8.033573806187633e-12,
+   "7": 7.746692176624492e-12,
+   "9": 1.7192469670135324e-11
+  },
+  "stable_exact": 30,
+  "J_exact": 0.6369272282617907
+ },
+ "W_F0_fullFF": {
+  "cases": 30,
+  "ap_consistent": 30,
+  "max_dmaxre": {
+   "3": 2.679634292235278e-12,
+   "5": 1.8394175071989594e-12,
+   "7": 3.7547742692822794e-12,
+   "9": 1.0663914196129554e-11
+  },
+  "stable_exact": 30,
+  "J_exact": 0.3287875186199448
+ },
+ "W_F1_g": {
+  "cases": 30,
+  "ap_consistent": 30,
+  "max_dmaxre": {
+   "3": 3.9970249332554886e-12,
+   "5": 7.667200208061331e-13,
+   "7": 5.2229331970465864e-12,
+   "9": 6.0955684944019595e-12
+  },
+  "stable_exact": 30,
+  "J_exact": 0.6091361103066462
+ },
+ "W_F2_g+PLLfilter": {
+  "cases": 30,
+  "ap_consistent": 30,
+  "max_dmaxre": {
+   "3": 6.0320637373934005e-12,
+   "5": 1.5338841308221163e-12,
+   "7": 3.1254998589247407e-12,
+   "9": 1.3748557847748089e-11
+  },
+  "stable_exact": 30,
+  "J_exact": 0.6374050340409899
+ },
+ "W_F3_g+Rv": {
+  "cases": 30,
+  "ap_consistent": 30,
+  "max_dmaxre": {
+   "3": 1.9335644196871726e-12,
+   "5": 1.3944401189291966e-12,
+   "7": 4.203526415835768e-12,
+   "9": 5.789368984210341e-12
+  },
+  "stable_exact": 30,
+  "J_exact": 0.6232184171235385
+ },
+ "W_F4_g+pred": {
+  "cases": 30,
+  "ap_consistent": 30,
+  "max_dmaxre": {
+   "3": 8.01492205937393e-12,
+   "5": 8.537170970157604e-12,
+   "7": 6.0389471201460765e-12,
+   "9": 9.481526674903762e-12
+  },
+  "stable_exact": 30,
+  "J_exact": 0.7621135979021745
+ },
+ "W_F5_g+all": {
+  "cases": 30,
+  "ap_consistent": 30,
+  "max_dmaxre": {
+   "3": 8.910205906431656e-12,
+   "5": 6.353806369929771e-12,
+   "7": 9.774847598009728e-12,
+   "9": 2.0384138821327724e-11
+  },
+  "stable_exact": 30,
+  "J_exact": 0.8085063525261352
+ },
+ "W_S1_g+SSDC": {
+  "cases": 30,
+  "ap_consistent": 30,
+  "max_dmaxre": {
+   "3": 5.000000413701855e-12,
+   "5": 1.24109611476797e-11,
+   "7": 5.6350479837874445e-12,
+   "9": 1.4770851208822933e-11
+  },
+  "stable_exact": 30,
+  "J_exact": 0.6729534898327588
+ },
+ "W_S2_g+SSDC_sat": {
+  "cases": 30,
+  "ap_consistent": 30,
+  "max_dmaxre": {
+   "3": 5.305533790078698e-12,
+  
+verify wall 394.9

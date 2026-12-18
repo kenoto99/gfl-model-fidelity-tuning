@@ -1,0 +1,5 @@
+/home/claude/pkgK/src/K_cutmodel.py:76: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, z0, xtol=1e-14, maxfev=4000); r = np.linalg.norm(res(z))
+K3 runs 225 wall 141.5
+TA agree 81 of 81

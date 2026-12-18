@@ -1,0 +1,23 @@
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+F_ALL+SSDC|R max err pade5 1.9e-10 AP ok True True
+ALL_SSDCfree|R max err pade5 3.5e-11 AP ok True True
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+G_ALL+schedSSDC|R max err pade5 2.2e-10 AP ok True True
+ALL_SSDCfree|P30 max err pade5 1.8e-10 AP ok True True
+F_ALL+SSDC|P30 max err pade5 2.8e-10 AP ok True True
+G_ALL+schedSSDC|P30 max err pade5 2.1e-08 AP ok True True
+ALL_SSDCfree|P30A max err pade5 3.5e-11 AP ok True True
+F_ALL+SSDC|P30A max err pade5 5.2e-08 AP ok True True
+C_W_F5_g+all max err pade5 3.3e-12 AP ok True True
+C_W_S3_all+SSDC_sat max err pade5 4.5e-09 AP ok True True
+C_W_F5P_g+all_perf max err pade5 1.5e-12 AP ok True True
+C_W_S3P_all+SSDC_sat_perf max err pade5 2.6e-09 AP ok True True
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+C_B4_Rff_g0.75+SSDC max err pade5 4.2e-12 AP ok True True
+wall 318.7503845691681

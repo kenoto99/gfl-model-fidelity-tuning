@@ -1,0 +1,94 @@
+/home/claude/pkgL/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgL/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgL/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgL/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+E_ALL+fixedSSDC    R    s22 best 0.8466 J 0.8466 viol 0.000 fail 0 infeas 756 199s
+E_ALL+fixedSSDC    R    s11 best 0.8246 J 0.8246 viol 0.000 fail 0 infeas 585 199s
+E_ALL+fixedSSDC    R    s33 best 0.8527 J 0.8527 viol 0.000 fail 0 infeas 564 203s
+E_ALL+fixedSSDC    R    s44 best 0.8542 J 0.8542 viol 0.000 fail 0 infeas 471 207s
+F_ALL+SSDC         R    s11 best 0.8644 J 0.8644 viol 0.000 fail 0 infeas 101 182s
+E_ALL+fixedSSDC    R    s55 best 0.8526 J 0.8526 viol 0.000 fail 0 infeas 449 206s
+F_ALL+SSDC         R    s22 best 0.8250 J 0.8250 viol 0.000 fail 0 infeas 239 164s
+F_ALL+SSDC         R    s33 best 0.8177 J 0.8177 viol 0.000 fail 0 infeas 377 176s
+F_ALL+SSDC         R    s44 best 0.8717 J 0.8717 viol 0.000 fail 0 infeas 149 166s
+F_ALL+SSDC         R    s55 best 0.8629 J 0.8629 viol 0.000 fail 0 infeas 363 185s
+G_ALL+schedSSDC    R    s11 best 0.8625 J 0.8625 viol 0.000 fail 0 infeas 199 202s
+G_ALL+schedSSDC    R    s22 best 0.8347 J 0.8347 viol 0.000 fail 0 infeas 132 200s
+G_ALL+schedSSDC    R    s33 best 0.8632 J 0.8632 viol 0.000 fail 0 infeas 111 200s
+G_ALL+schedSSDC    R    s44 best 0.8684 J 0.8684 viol 0.000 fail 0 infeas 295 201s
+G_ALL+schedSSDC    R    s55 best 0.8549 J 0.8549 viol 0.000 fail 0 infeas 210 254s
+E_ALL+fixedSSDC    P30A s11 best -4.5917 J 0.5522 viol 5.144 fail 0 infeas 2000 361s
+E_ALL+fixedSSDC    P30A s22 best -4.5609 J 0.6420 viol 5.203 fail 0 infeas 2000 412s
+E_ALL+fixedSSDC    P30A s33 best -4.6514 J 0.6035 viol 5.255 fail 0 infeas 2000 405s
+E_ALL+fixedSSDC    P30A s44 best -4.5113 J 0.6269 viol 5.138 fail 0 infeas 2000 408s
+E_ALL+fixedSSDC    P30A s55 best -4.5141 J 0.6329 viol 5.147 fail 0 infeas 2000 409s
+F_ALL+SSDC         P30A s11 best 0.7510 J 0.7510 viol 0.000 fail 0 infeas 847 391s
+F_ALL+SSDC         P30A s22 best 0.7740 J 0.7740 viol 0.000 fail 0 infeas 856 432s
+F_ALL+SSDC         P30A s33 best 0.7945 J 0.7945 viol 0.000 fail 0 infeas 857 424s
+F_ALL+SSDC         P30A s44 best 0.7974 J 0.7974 viol 0.000 fail 0 infeas 728 403s
+F_ALL+SSDC         P30A s55 best 0.7713 J 0.7713 viol 0.000 fail 0 infeas 930 417s
+G_ALL+schedSSDC    P30A s11 best 0.8055 J 0.8055 viol 0.000 fail 0 infeas 1007 421s
+G_ALL+schedSSDC    P30A s22 best 0.7167 J 0.7167 viol 0.000 fail 0 infeas 904 417s
+G_ALL+schedSSDC    P30A s33 best 0.7891 J 0.7891 viol 0.000 fail 0 infeas 1053 412s
+G_ALL+schedSSDC    P30A s44 best 0.8023 J 0.8023 viol 0.000 fail 0 infeas 949 413s
+A_g                R    s11 best 0.5845 J 0.5845 viol 0.000 fail 0 infeas 0 94s
+G_ALL+schedSSDC    P30A s55 best 0.7637 J 0.7637 viol 0.000 fail 0 infeas 857 378s
+A_g                R    s22 best 0.5847 J 0.5847 viol 0.000 fail 0 infeas 0 80s
+A_g                R    s33 best 0.5847 J 0.5847 viol 0.000 fail 0 infeas 0 67s
+A_g                R    s44 best 0.5845 J 0.5845 viol 0.000 fail 0 infeas 0 69s
+A_g                R    s55 best 0.5847 J 0.5847 viol 0.000 fail 0 infeas 0 70s
+B_g+PLLfilter      R    s11 best 0.6474 J 0.6474 viol 0.000 fail 0 infeas 0 73s
+B_g+PLLfilter      R    s22 best 0.6507 J 0.6507 viol 0.000 fail 0 infeas 0 72s
+B_g+PLLfilter      R    s33 best 0.6450 J 0.6450 viol 0.000 fail 0 infeas 0 72s
+B_g+PLLfilter      R    s44 best 0.6508 J 0.6508 viol 0.000 fail 0 infeas 0 71s
+B_g+PLLfilter      R    s55 best 0.6471 J 0.6471 viol 0.000 fail 0 infeas 0 72s
+C_g+Rv             R    s11 best 0.6132 J 0.6132 viol 0.000 fail 0 infeas 0 68s
+C_g+Rv             R    s22 best 0.6128 J 0.6128 viol 0.000 fail 0 infeas 0 70s
+C_g+Rv             R    s33 best 0.6128 J 0.6128 viol 0.000 fail 0 infeas 0 66s
+C_g+Rv             R    s44 best 0.6130 J 0.6130 viol 0.000 fail 0 infeas 0 69s
+C_g+Rv             R    s55 best 0.6130 J 0.6130 viol 0.000 fail 0 infeas 0 70s
+D_g+pred           R    s11 best 0.7824 J 0.7824 viol 0.000 fail 0 infeas 0 72s
+D_g+pred           R    s22 best 0.7822 J 0.7822 viol 0.000 fail 0 infeas 0 75s
+D_g+pred           R    s33 best 0.7823 J 0.7823 viol 0.000 fail 0 infeas 0 74s
+D_g+pred           R    s44 best 0.7822 J 0.7822 viol 0.000 fail 0 infeas 0 76s
+D_g+pred           R    s55 best 0.7821 J 0.7821 viol 0.000 fail 0 infeas 0 75s
+ALL_SSDCfree       R    s11 best 0.8271 J 0.8271 viol 0.000 fail 0 infeas 0 75s
+ALL_SSDCfree       R    s22 best 0.8251 J 0.8251 viol 0.000 fail 0 infeas 0 77s
+ALL_SSDCfree       R    s33 best 0.8256 J 0.8256 viol 0.000 fail 0 infeas 0 78s
+ALL_SSDCfree       R    s44 best 0.8271 J 0.8271 viol 0.000 fail 0 infeas 0 76s
+ALL_SSDCfree       R    s55 best 0.8280 J 0.8280 viol 0.000 fail 0 infeas 0 85s
+A_g                P30A s11 best 0.4359 J 0.4359 viol 0.000 fail 0 infeas 919 256s
+A_g                P30A s22 best 0.4333 J 0.4333 viol 0.000 fail 0 infeas 892 259s
+A_g                P30A s33 best 0.4357 J 0.4357 viol 0.000 fail 0 infeas 1015 255s
+A_g                P30A s44 best 0.4317 J 0.4317 viol 0.000 fail 0 infeas 1042 253s
+A_g                P30A s55 best 0.4353 J 0.4353 viol 0.000 fail 0 infeas 876 260s
+B_g+PLLfilter      P30A s11 best 0.4931 J 0.4931 viol 0.000 fail 0 infeas 716 265s
+B_g+PLLfilter      P30A s22 best 0.4963 J 0.4963 viol 0.000 fail 0 infeas 607 264s
+B_g+PLLfilter      P30A s33 best 0.4947 J 0.4947 viol 0.000 fail 0 infeas 703 266s
+B_g+PLLfilter      P30A s44 best 0.4868 J 0.4868 viol 0.000 fail 0 infeas 968 266s
+B_g+PLLfilter      P30A s55 best 0.4847 J 0.4847 viol 0.000 fail 0 infeas 945 263s
+C_g+Rv             P30A s11 best 0.4285 J 0.4285 viol 0.000 fail 0 infeas 867 245s
+C_g+Rv             P30A s22 best 0.4362 J 0.4362 viol 0.000 fail 0 infeas 814 247s
+C_g+Rv             P30A s33 best 0.4348 J 0.4348 viol 0.000 fail 0 infeas 844 245s
+C_g+Rv             P30A s44 best 0.4065 J 0.4065 viol 0.000 fail 0 infeas 998 240s
+C_g+Rv             P30A s55 best 0.4325 J 0.4325 viol 0.000 fail 0 infeas 899 251s
+D_g+pred           P30A s11 best 0.7081 J 0.7081 viol 0.000 fail 0 infeas 497 252s
+D_g+pred           P30A s22 best 0.7087 J 0.7087 viol 0.000 fail 0 infeas 602 250s
+D_g+pred           P30A s33 best 0.7065 J 0.7065 viol 0.000 fail 0 infeas 617 254s
+D_g+pred           P30A s44 best 0.7086 J 0.7086 viol 0.000 fail 0 infeas 518 256s
+D_g+pred           P30A s55 best 0.7081 J 0.7081 viol 0.000 fail 0 infeas 564 249s
+ALL_SSDCfree       P30A s11 best 0.7460 J 0.7460 viol 0.000 fail 0 infeas 648 256s
+ALL_SSDCfree       P30A s22 best 0.7447 J 0.7447 viol 0.000 fail 0 infeas 780 260s
+ALL_SSDCfree       P30A s33 best 0.7405 J 0.7405 viol 0.000 fail 0 infeas 742 272s
+ALL_SSDCfree       P30A s44 best 0.7427 J 0.7427 viol 0.000 fail 0 infeas 855 270s
+ALL_SSDCfree       P30A s55 best 0.7071 J 0.7071 viol 0.000 fail 0 infeas 481 144s
+DE wall 8649.227008104324
+wall 8649.227682113647

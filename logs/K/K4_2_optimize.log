@@ -1,0 +1,76 @@
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+B4_Rff_g0.75+SSDC {'objective_R': -1.993, 'J': 0.531, 'J_mean': 0.652, 'n_stable': 25, 'u_gain': 0.752, 'violation': 2.523, 'pll_bw_meas_Hz': 15.014, 'pll_peak': 1.23, 'iq_rise_REF_ms': 2.0, 'iq_settle5_REF_ms': 15.25, 'iq_settle2_REF_ms': 20.0, 'iq_rise_WEAK_ms': 3.75, 'iq_settle5_WEAK_ms': 24.75, 'iq_settle2_WEAK_ms': 46.5, 'classP_violation_P20': 0.249, 'classP_violation_P30': 0.5, 'classP_violation_P45': 0.666}
+W_F5_g+all {'objective_R': 0.419, 'J': 0.419, 'J_mean': 0.741, 'n_stable': 25, 'u_gain': None, 'violation': 0.0, 'pll_bw_meas_Hz': 25.849, 'pll_peak': 1.308, 'iq_rise_REF_ms': 1.75, 'iq_settle5_REF_ms': 2.75, 'iq_settle2_REF_ms': 14.0, 'iq_rise_WEAK_ms': 2.75, 'iq_settle5_WEAK_ms': 20.25, 'iq_settle2_WEAK_ms': 41.5, 'classP_violation_P20': 0.0, 'classP_violation_P30': 0.138, 'classP_violation_P45': 0.426}
+W_S3_all+SSDC_sat {'objective_R': 0.074, 'J': 0.64, 'J_mean': 0.797, 'n_stable': 25, 'u_gain': 0.557, 'violation': 0.566, 'pll_bw_meas_Hz': 20.336, 'pll_peak': 1.183, 'iq_rise_REF_ms': 3.25, 'iq_settle5_REF_ms': 5.0, 'iq_settle2_REF_ms': 7.75, 'iq_rise_WEAK_ms': 5.25, 'iq_settle5_WEAK_ms': 24.0, 'iq_settle2_WEAK_ms': 33.0, 'classP_violation_P20': 0.0, 'classP_violation_P30': 0.322, 'classP_violation_P45': 0.548}
+W_F5P_g+all_perf {'objective_R': 0.209, 'J': 0.209, 'J_mean': 0.607, 'n_stable': 25, 'u_gain': None, 'violation': 0.0, 'pll_bw_meas_Hz': 44.62, 'pll_peak': 1.35, 'iq_rise_REF_ms': 1.5, 'iq_settle5_REF_ms': 9.5, 'iq_settle2_REF_ms': 11.25, 'iq_rise_WEAK_ms': 2.75, 'iq_settle5_WEAK_ms': 32.5, 'iq_settle2_WEAK_ms': 37.25, 'classP_violation_P20': 0.0, 'classP_violation_P30': 0.0, 'classP_violation_P45': 0.008}
+W_S3P_all+SSDC_sat_perf {'objective_R': -0.133, 'J': 0.487, 'J_mean': 0.777, 'n_stable': 25, 'u_gain': 0.562, 'violation': 0.62, 'pll_bw_meas_Hz': 51.684, 'pll_peak': 1.181, 'iq_rise_REF_ms': 4.25, 'iq_settle5_REF_ms': 42.5, 'iq_settle2_REF_ms': 77.0, 'iq_rise_WEAK_ms': 7.25, 'iq_settle5_WEAK_ms': 49.75, 'iq_settle2_WEAK_ms': 84.25, 'classP_violation_P20': 0.0, 'classP_violation_P30': 0.0, 'classP_violation_P45': 0.0}
+W_F5_g+all_zwide {'objective_R': 0.585, 'J': 0.585, 'J_mean': 0.829, 'n_stable': 25, 'u_gain': None, 'violation': 0.0, 'pll_bw_meas_Hz': 49.604, 'pll_peak': 1.072, 'iq_rise_REF_ms': 5.5, 'iq_settle5_REF_ms': 49.0, 'iq_settle2_REF_ms': 85.5, 'iq_rise_WEAK_ms': 10.0, 'iq_settle5_WEAK_ms': 15.75, 'iq_settle2_WEAK_ms': 98.0, 'classP_violation_P20': 0.0, 'classP_violation_P30': 0.0, 'classP_violation_P45': 0.0}
+W_S3_all+SSDC_sat_zwide {'objective_R': 0.573, 'J': 0.573, 'J_mean': 0.832, 'n_stable': 25, 'u_gain': 0.226, 'violation': 0.0, 'pll_bw_meas_Hz': 49.3, 'pll_peak': 1.057, 'iq_rise_REF_ms': 4.75, 'iq_settle5_REF_ms': 45.75, 'iq_settle2_REF_ms': 82.25, 'iq_rise_WEAK_ms': 9.75, 'iq_settle5_WEAK_ms': 14.75, 'iq_settle2_WEAK_ms': 98.75, 'classP_violation_P20': 0.0, 'classP_violation_P30': 0.0, 'classP_violation_P45': 0.0}
+W_F5P_g+all_perf_zwide {'objective_R': 0.498, 'J': 0.498, 'J_mean': 0.71, 'n_stable': 25, 'u_gain': None, 'violation': 0.0, 'pll_bw_meas_Hz': 65.194, 'pll_peak': 1.191, 'iq_rise_REF_ms': 4.75, 'iq_settle5_REF_ms': 49.75, 'iq_settle2_REF_ms': 85.5, 'iq_rise_WEAK_ms': 7.5, 'iq_settle5_WEAK_ms': 57.0, 'iq_settle2_WEAK_ms': 88.0, 'classP_violation_P20': 0.0, 'classP_violation_P30': 0.0, 'classP_violation_P45': 0.0}
+W_S3P_all+SSDC_sat_perf_zwide {'objective_R': 0.534, 'J': 0.534, 'J_mean': 0.764, 'n_stable': 25, 'u_gain': 0.287, 'violation': 0.0, 'pll_bw_meas_Hz': 60.072, 'pll_peak': 1.174, 'iq_rise_REF_ms': 4.5, 'iq_settle5_REF_ms': 47.25, 'iq_settle2_REF_ms': 82.5, 'iq_rise_WEAK_ms': 7.0, 'iq_settle5_WEAK_ms': 53.75, 'iq_settle2_WEAK_ms': 86.75, 'classP_violation_P20': 0.0, 'classP_violation_P30': 0.0, 'classP_violation_P45': 0.0}
+E_ALL+fixedSSDC    R    s22 best 0.8260 J 0.8260 viol 0.000 fail 0 infeas 405 164s
+E_ALL+fixedSSDC    R    s11 best 0.7738 J 0.7738 viol 0.000 fail 0 infeas 400 164s
+E_ALL+fixedSSDC    R    s33 best 0.8105 J 0.8105 viol 0.000 fail 0 infeas 406 220s
+E_ALL+fixedSSDC    P30  s11 best -1.4679 J 0.1649 viol 1.633 fail 0 infeas 1000 271s
+E_ALL+fixedSSDC    P30  s22 best -2.5777 J 0.3362 viol 2.914 fail 0 infeas 1000 271s
+E_ALL+fixedSSDC    P30  s33 best -1.2799 J 0.2213 viol 1.501 fail 0 infeas 1000 265s
+F_ALL+SSDC         R    s11 best 0.8624 J 0.8624 viol 0.000 fail 0 infeas 101 165s
+F_ALL+SSDC         R    s22 best 0.7652 J 0.7652 viol 0.000 fail 0 infeas 220 157s
+F_ALL+SSDC         R    s33 best 0.7539 J 0.7539 viol 0.000 fail 0 infeas 310 184s
+F_ALL+SSDC         P30  s11 best 0.7629 J 0.7629 viol 0.000 fail 0 infeas 398 181s
+F_ALL+SSDC         P30  s22 best 0.7257 J 0.7257 viol 0.000 fail 0 infeas 613 245s
+F_ALL+SSDC         P30  s33 best -0.3264 J 0.0991 viol 0.425 fail 0 infeas 1000 235s
+G_ALL+schedSSDC    R    s11 best 0.8229 J 0.8229 viol 0.000 fail 0 infeas 155 169s
+G_ALL+schedSSDC    R    s22 best 0.8187 J 0.8187 viol 0.000 fail 0 infeas 132 164s
+G_ALL+schedSSDC    R    s33 best 0.8148 J 0.8148 viol 0.000 fail 0 infeas 111 192s
+G_ALL+schedSSDC    P30  s11 best 0.7885 J 0.7885 viol 0.000 fail 0 infeas 616 241s
+G_ALL+schedSSDC    P30  s22 best 0.5253 J 0.5253 viol 0.000 fail 0 infeas 574 264s
+G_ALL+schedSSDC    P30  s33 best 0.7646 J 0.7646 viol 0.000 fail 0 infeas 608 267s
+F_ALL+SSDC         P20  s11 best 0.7637 J 0.7637 viol 0.000 fail 0 infeas 223 235s
+F_ALL+SSDC         P20  s22 best 0.7300 J 0.7300 viol 0.000 fail 0 infeas 470 238s
+F_ALL+SSDC         P20  s33 best 0.7035 J 0.7035 viol 0.000 fail 0 infeas 487 244s
+F_ALL+SSDC         P45  s11 best 0.7426 J 0.7426 viol 0.000 fail 0 infeas 500 241s
+F_ALL+SSDC         P45  s22 best 0.6831 J 0.6831 viol 0.000 fail 0 infeas 537 230s
+A_g                R    s11 best 0.5820 J 0.5820 viol 0.000 fail 0 infeas 0 63s
+F_ALL+SSDC         P45  s33 best -3.7287 J 0.1389 viol 3.868 fail 0 infeas 1000 223s
+A_g                R    s22 best 0.5805 J 0.5805 viol 0.000 fail 0 infeas 0 53s
+A_g                R    s33 best 0.5830 J 0.5830 viol 0.000 fail 0 infeas 0 52s
+A_g                P30  s11 best 0.4461 J 0.4461 viol 0.000 fail 0 infeas 399 148s
+A_g                P30  s22 best 0.4557 J 0.4557 viol 0.000 fail 0 infeas 330 151s
+B_g+PLLfilter      R    s11 best 0.6098 J 0.6098 viol 0.000 fail 0 infeas 0 77s
+A_g                P30  s33 best 0.4547 J 0.4547 viol 0.000 fail 0 infeas 344 115s
+B_g+PLLfilter      R    s22 best 0.6444 J 0.6444 viol 0.000 fail 0 infeas 0 63s
+B_g+PLLfilter      R    s33 best 0.6075 J 0.6075 viol 0.000 fail 0 infeas 0 61s
+B_g+PLLfilter      P30  s11 best 0.4847 J 0.4847 viol 0.000 fail 0 infeas 448 146s
+B_g+PLLfilter      P30  s22 best 0.4802 J 0.4802 viol 0.000 fail 0 infeas 381 153s
+C_g+Rv             R    s11 best 0.6114 J 0.6114 viol 0.000 fail 0 infeas 0 67s
+B_g+PLLfilter      P30  s33 best 0.4956 J 0.4956 viol 0.000 fail 0 infeas 308 134s
+C_g+Rv             R    s22 best 0.6077 J 0.6077 viol 0.000 fail 0 infeas 0 58s
+C_g+Rv             R    s33 best 0.5855 J 0.5855 viol 0.000 fail 0 infeas 0 60s
+C_g+Rv             P30  s11 best 0.4597 J 0.4597 viol 0.000 fail 0 infeas 417 141s
+C_g+Rv             P30  s22 best 0.4703 J 0.4703 viol 0.000 fail 0 infeas 358 151s
+D_g+pred           R    s11 best 0.7758 J 0.7758 viol 0.000 fail 0 infeas 0 74s
+C_g+Rv             P30  s33 best 0.4683 J 0.4683 viol 0.000 fail 0 infeas 469 124s
+D_g+pred           R    s22 best 0.7652 J 0.7652 viol 0.000 fail 0 infeas 0 56s
+D_g+pred           R    s33 best 0.7780 J 0.7780 viol 0.000 fail 0 infeas 0 54s
+D_g+pred           P30  s11 best 0.7037 J 0.7037 viol 0.000 fail 0 infeas 271 152s
+D_g+pred           P30  s22 best 0.7110 J 0.7110 viol 0.000 fail 0 infeas 246 153s
+ALL_SSDCfree       R    s11 best 0.7851 J 0.7851 viol 0.000 fail 0 infeas 0 72s
+D_g+pred           P30  s33 best 0.7104 J 0.7104 viol 0.000 fail 0 infeas 274 127s
+ALL_SSDCfree       R    s22 best 0.7991 J 0.7991 viol 0.000 fail 0 infeas 0 66s
+ALL_SSDCfree       R    s33 best 0.8072 J 0.8072 viol 0.000 fail 0 infeas 0 70s
+ALL_SSDCfree       P30  s11 best 0.7475 J 0.7475 viol 0.000 fail 0 infeas 292 142s
+ALL_SSDCfree       P30  s22 best 0.6882 J 0.6882 viol 0.000 fail 0 infeas 479 155s
+ALL_SSDCfree       P30  s33 best 0.7681 J 0.7681 viol 0.000 fail 0 infeas 371 155s
+ALL_SSDCfree       P20  s11 best 0.7089 J 0.7089 viol 0.000 fail 0 infeas 276 155s
+ALL_SSDCfree       P20  s22 best 0.7599 J 0.7599 viol 0.000 fail 0 infeas 250 155s
+ALL_SSDCfree       P20  s33 best 0.7099 J 0.7099 viol 0.000 fail 0 infeas 364 156s
+ALL_SSDCfree       P45  s11 best 0.7371 J 0.7371 viol 0.000 fail 0 infeas 412 156s
+ALL_SSDCfree       P45  s22 best 0.7157 J 0.7157 viol 0.000 fail 0 infeas 453 157s
+ALL_SSDCfree       P45  s33 best 0.6414 J 0.6414 viol 0.000 fail 0 infeas 453 116s
+wall 4636.869464874268

@@ -1,0 +1,793 @@
+% ============================================================================
+% IEEE Access manuscript - full draft (decision to draft taken by the PI; the prewriting gate was CONDITIONAL GO - OUTLINE ONLY,
+% novelty B). Every number is taken from the Phase-O records (evidence_register.json) and the claim matrix; claims outside
+% IEEE_ACCESS_CLAIM_EVIDENCE_MATRIX.csv are not made. Open conditions of the gate are listed in Section VI-E.
+% Template: ieeeaccess.cls (official). Figures: figures/ (manifest.json). Tables: tab_runs.tex, tab_sets.tex (generated).
+% ============================================================================
+\documentclass{ieeeaccess}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{float}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage[caption=false,font=normalsize,labelfont=sf,textfont=sf]{subfig}
+\graphicspath{{figures/}}
+% --- resubmission markup: \rev{...} marks new or changed text (yellow in the highlighted PDF when highlight.flag exists, plain otherwise)
+\makeatletter
+\newif\ifhighlight \highlightfalse
+\IfFileExists{highlight.flag}{\highlighttrue}{}
+\newcommand{\revword}[1]{{\setlength{\fboxsep}{1pt}\colorbox{yellow}{\strut #1}}}
+\def\rev@loop#1 #2\@nil{\revword{#1}\ifx\relax#2\relax\else\space\rev@loop#2\@nil\fi}
+\newcommand{\rev}[1]{\ifhighlight\rev@loop#1 \relax\@nil\else#1\fi}
+\makeatother
+
+\begin{document}
+\vol{xx}\year{2026}
+\newlength{\xfigwd}
+\setlength{\xfigwd}{\columnwidth}
+\history{Date of publication xxxx 00, 0000, date of current version xxxx 00, 0000.}
+\doi{10.1109/ACCESS.2024.DOI}
+
+\title{Model-Fidelity-Aware Robust Tuning of Digitally Controlled Grid-Following Converters: Sampled-Data Stability and Delay Sensitivity}
+
+\author{
+\uppercase{Thananan Chooseang}\authorrefmark{1},
+\uppercase{Kritphon Phanrattanachai}\authorrefmark{2},
+\IEEEmembership{Member, IEEE},
+\uppercase{Prakasit Prabpal}\authorrefmark{3},
+\uppercase{Somchat Sonasang}\authorrefmark{4},
+\IEEEmembership{Member, IEEE},
+\uppercase{Niwat Angkawisittpan}\authorrefmark{5},
+\IEEEmembership{Member, IEEE},
+\uppercase{THUNYAPUT KITTIPHOTIKLANG}\authorrefmark{6,$*$},
+and
+\uppercase{Krischonme Bhumkittipich}\authorrefmark{7}
+\IEEEmembership{Senior Member, IEEE}
+}
+
+
+\address[1]{Department of Electronic Technology,
+Pathum Thani Technical College,
+Institute of Vocational Education Central Region 1,
+Pathum Thani 12000, Thailand,(e-mail: thananan@pttc.ac.th)}
+
+
+\address[2]{Department of Electronics and Automation
+Engineering, Faculty of Agricultural and Industrial
+Technology, Phetchabun Rajabhat University,
+Phetchabun 67000, Thailand ,e-mail: kritphon.ai@pcru.ac.th)}
+
+
+\address[3]{Department of Electrical Technology,
+Udon Thani Technical College,
+Institute of Vocational Education Northeastern Region 1,
+Udon Thani 41000, Thailand ,(e-mail: prakasit.pra@udontech.ac.th)}
+
+\address[4]{Electrical Engineering and Wireless
+Communication Research Unit (EEWDU),
+Faculty of Industrial Technology,
+Nakhon Phanom University,
+Nakhon Phanom 48000, Thailand , (e-mail: somchat.s@npu.ac.th)}
+
+\address[5]{Research Unit for Electromagnetic
+Compatibility and Electromagnetic Technology (RECENT),
+Faculty of Engineering,
+Mahasarakham University,
+Maha Sarakham 44150, Thailand, (e-mail: niwat.a@msu.ac.th)}
+
+\address[6]{Department of Electrical Technology,
+Institute of Vocational Education Eastern Region,
+Rayong 21000, Thailand , (e-mail: thunyaput.k@technicrayong.ac.th)}
+
+
+\address[7]{Department of Electrical Engineering,
+Faculty of Engineering,
+Rajamangala University of Technology Thanyaburi,
+Pathum Thani 12110, Thailand , (e-mail: krischonme.b@en.rmutt.ac.th)}
+
+
+\tfootnote{Funding information will be provided
+following confirmation of the supporting institution
+and grant number.}
+
+\markboth{
+Chooseang \headeretal:
+Model-Fidelity-Aware Robust Tuning of Digitally
+Controlled GFL Converters
+}{
+Chooseang \headeretal:
+Model-Fidelity-Aware Robust Tuning of Digitally
+Controlled GFL Converters
+}
+
+\corresp{Corresponding author:
+Thunyaput Kittiphotiklang
+(e-mail: thunyaput.k@technicrayong.ac.th).}
+
+
+\begin{abstract}
+Optimisation-based tuning of grid-following (GFL) converter controllers for weak grids relies on a stability model that is fixed before the optimisation starts. This paper asks whether that choice is a second-order detail or whether it decides the outcome. For a digitally controlled GFL converter with a synchronous-reference-frame phase-locked loop (PLL), a $dq$ proportional--integral current controller with a first-order delay predictor and point-of-common-coupling (PCC) voltage feed-forward, we construct a linearised one-sample sampled-data map of the switching-cycle-averaged converter that integrates the plant exactly over each sampling period, represents a fractional computation delay, and includes the period-averaged PCC-voltage measurement of the digital controller. The map is verified against an independently coded averaged electromagnetic-transient (EMT) model (normalised root-mean-square error below 0.044 over 40 cases; 37 of 37 lightly damped modes within 5\,\% in frequency and 0.03 in damping ratio), and its LCL-filter branch reproduces the published stability classification and the $\omega_s/6$ boundary of a grid-current-feedback benchmark. \rev{A differential-evolution campaign under an internally frozen protocol (hash-stamped before the first run, every later change time-stamped in a change log)} (four controller architectures, ten seeds, 4\,000 evaluations each, 28 training conditions spanning short-circuit ratio and delay) is then run with the sampled-data objective and compared, optimiser against optimiser with identical settings, bounds, training conditions and budget, with the same campaign run with a continuous exact-delay objective. The objective model moves the optimum to a different region of the design space and changes the robustness of the result on \rev{192 hold-out evaluations (183 distinct unseen conditions)}, most of all at the delays beyond the training range: the median hold-out minimum damping ratio rises from 0.09 to 0.22--0.30 (Hodges--Lehmann shift $+0.14$ to $+0.21$ per architecture, bootstrap intervals excluding zero, $+0.11$ to $+0.16$ when scored with the continuous model itself, and $+0.14$ to $+0.21$ when both objectives are driven by CMA-ES instead; the same design region and a shift of $+0.10$ are found at 10\,kHz). The gain is concentrated on the near-Nyquist branch; the minimum damping of modes below 2\,kHz rises from 0.17 to 0.25--0.35 for the designs in the main basin, and the decay of the dominant low-frequency mode, hence the settling time, is unchanged. \rev{The computation delay at which each design loses stability, found by continuation in the delay, is 100 to 150~$\mu$s larger for the sampled-objective designs of the reference architecture at short-circuit ratios of 2 to 5 and the same within resolution for the other two strictly matched architectures; in all 80 designs the mode that crosses the unit circle first is a 150 to 370~Hz mode, so the near-Nyquist damping gain is a gain in modal margin inside the operating range rather than in the ultimate delay tolerance.} The least-damped mode of the continuous-objective designs is shown to be the sampled continuation of a continuous chain root that a Nyquist-truncated continuous objective cannot see and that an untruncated one places at the wrong frequency. A supplementary sub-synchronous damping branch gives no measurable benefit on the global metric. All validation is simulation-based: switching EMT simulations confirm stability, equilibria\rev{, transients and the predicted stability boundary (the delay at which the switching converter enters a limiter-bounded limit cycle lies within 0.1 sample of the delay at which the spectral radius of the map reaches one, at the frequency of the map's first unstable mode)} but not switching-level damping values, \rev{which decay within one to four samples and cannot be identified from records sampled at the controller rate,} and no hardware validation is claimed.
+\end{abstract}
+
+\begin{keywords}
+Grid-following converter, sampled-data stability, digital control delay, weak grid, robust tuning, model fidelity, active damping.
+\end{keywords}
+
+\titlepgskip=-15pt
+\maketitle
+
+% ============================================================================
+\section{Introduction}
+\label{sec:intro}
+
+\PARstart{G}{rid-following} converters synchronised by a phase-locked loop (PLL) remain the dominant interface for photovoltaic, wind and battery plants, and their small-signal behaviour in weak grids has been analysed extensively through impedance and eigenvalue models \cite{sun2011impedance,wang2018unified,zhou2014impact,wu2020designoriented}; the same converters increasingly serve storage and electric-vehicle charging assets that provide frequency and voltage support in distribution grids \cite{rattanakam2026bess,yosrueangsak2023v2g}. The interaction between the PLL, the current loop and the grid impedance is well understood in the continuous-time domain, and the control delay of the digital implementation is usually represented by a rational or exponential delay term \cite{wang2016delaydependent,gao2022impact,lu2018graphical}. At the same time, a separate body of work has shown that the digitally controlled converter is a sampled-data system whose $z$-domain model predicts instabilities that the averaged continuous model misses \cite{zhang2013smallsignal,kukkola2015observer,pirsto2021intersample}, that the sampling and acquisition scheme changes the behaviour close to the Nyquist frequency \cite{freijedo2019multivariable,petric2022multisampled,he2022review}, and that discrete poles on the negative real axis, i.e. oscillations at half the sampling frequency, are invisible to continuous analysis \cite{ribeiro2018fulldiscrete,debosio2017discrete}.
+
+Controller tuning for weak grids has, in parallel, moved from analytical rules towards optimisation, following the wider use of metaheuristics for the siting and sizing of converter-interfaced resources at the system level \cite{chooseang2026pv}. Eigenvalue-based direct search \cite{freijedo2017rootlocus}, genetic algorithms on a Pad\'e-delay model with off-design checks across short-circuit ratios \cite{ebrahimzadeh2019optimum}, particle-swarm tuning with a Kharitonov certificate under grid-inductance uncertainty \cite{osorio2020automatic}, surrogate optimisation of the outer loops for transient stability \cite{taul2021optimal}, $H_\infty$ admittance shaping \cite{perez2017hinf}, and metaheuristics combined with discrete-time linear-matrix-inequality certificates that include the computation delay as an augmented state \cite{borin2021realimentacao,koch2023robust,maccari2014lmi} have all been reported. In every one of these studies the stability model inside the objective is chosen once and not questioned afterwards. Braga \emph{et al.} \cite{braga2017robust} observed that the accuracy of the discretisation changes a robust-stability certificate, and Petric \emph{et al.} \cite{petric2022passivation} that the ranking of two damping remedies depends on the frequency band considered, but neither work tunes a controller on two models and compares the outcomes.
+
+The question addressed here is therefore the following: \emph{how does the choice of the stability model and of the optimisation objective affect the robustness of a digitally controlled GFL converter under delay and weak-grid uncertainty?} The question matters because an optimiser exploits every feature of the model it is given. If the model represents the near-Nyquist dynamics of the digital controller incorrectly, the optimiser will tune the controller towards the artefacts of the model rather than towards the behaviour of the converter.
+
+The delay range considered, 100 to 700\,$\mu$s at 5\,kHz sampling, spans half a sample to three and a half samples: from the ideal single-update implementation to the one or two additional samples that measurement filtering, protection logic or communication with a plant controller may introduce, which is the range in which the published discrete analyses report half-sampling-frequency phenomena \cite{ribeiro2018fulldiscrete,debosio2017discrete,freijedo2019multivariable}. The short-circuit ratios, 1.1 to 5, span very weak to moderately strong connections. The two ranges are explored jointly because the PLL coupling that dominates on weak grids and the delay-dependent current-loop dynamics that dominate on stiff grids limit the same controller in different corners of the operating space.
+
+The study is built around a controlled comparison. The same controller family, the same parameter bounds, the same physical performance constraints, the same training set of short-circuit ratio (SCR) and delay conditions and the same differential-evolution (DE) optimiser are used with two stability objectives: a continuous exact-delay objective, in which the characteristic roots of a delay-differential model are computed without approximation, and a sampled-data objective, in which the eigenvalues of a linearised one-sample map of the averaged digital converter are used. The resulting designs are evaluated on a hold-out set of 192 conditions that was never used for tuning, re-scored under every model, and cross-validated against an independently coded EMT model in both averaged and switching form. The contributions are:
+\begin{enumerate}
+\item A linearised one-sample sampled-data map of the averaged GFL converter that integrates the plant exactly over the sampling period, represents a fractional computation delay, the period-averaged PCC-voltage measurement, the predictor and the feed-forward path, with a \rev{verification chain fixed in the frozen protocol} (averaged-EMT twin\rev{, switching-level stability-boundary test}, sampling-period continuation, external benchmark). The modelling elements are individually known \cite{zhang2013smallsignal,kukkola2015observer,pirsto2021intersample}; their combination as a tuning objective, and its verification, are the methodological element of this work.
+\item A matched comparison, differential evolution against differential evolution with identical settings, bounds, training conditions and budget, \rev{reported separately for the three architectures that are identical in both arms (A, B, C) and for the fourth, where the arms differ (D against $\mathrm{D}_N$), and confirmed by a seed-matched arm,} showing that the objective model moves the optimum to a different region of the design space and raises the hold-out minimum damping ratio by $+0.14$ to $+0.21$ per architecture (medians 0.09 against 0.22--0.30), with the gain concentrated on the near-Nyquist branch and at the delays beyond the training range (0.17 to 0.25--0.35 for modes below 2\,kHz in the main basin; no change in the decay of the dominant mode), with the within-set ranking of existing designs left unchanged, and with the effect reproduced under a second optimiser (CMA-ES) and at a second switching frequency (10\,kHz).
+\item An explanation of the mechanism: the least-damped mode of the continuous-objective designs is the sampled continuation of a continuous chain root pinned at half the sampling frequency; a continuous objective truncated at the Nyquist frequency does not see it, and an untruncated one places it at the wrong frequency with a design-dependent damping error. The period-averaged measurement changes its damping in a delay-dependent way.
+\item Supporting evidence on model fidelity: a one-at-a-time attribution over filter capacitance, delay, feed-forward, measurement averaging, sensor location and PLL coupling, a co-design with capacitor-current active damping on an LCL plant, and a scoped negative result for a supplementary sub-synchronous damping branch.
+\end{enumerate}
+
+What is \emph{not} claimed should be stated with equal clarity. No new stability theory and no new controller structure are proposed; the sampled-data modelling of digitally controlled converters is established. The damping values are validated at the level of an averaged EMT model; the switching EMT confirms stability, equilibria and transients only, and there is no hardware validation. The continuous exact-delay model is not inaccurate in general: it ranks the existing designs in the same order as the sampled map, and its deficiency is confined to one branch of the spectrum. The results are those of one converter class at one switching frequency.
+
+The paper is organised as follows. Section~\ref{sec:model} defines the converter, the digital controller and the timing. Section~\ref{sec:sampled} derives the sampled-data map, its stability criterion and the objective. Section~\ref{sec:protocol} describes the \rev{tuning protocol and how it was frozen}. Section~\ref{sec:results} reports the hold-out results, the mechanism and the EMT and benchmark validation. Section~\ref{sec:discussion} discusses model fidelity, rankings and limitations, and Section~\ref{sec:conclusion} concludes.
+
+% ============================================================================
+\section{Grid-Following Converter and Digital Control Model}
+\label{sec:model}
+
+\subsection{Plant}
+Fig.~\ref{fig:system} shows the system. The reference plant is a three-phase two-level voltage-source converter connected through an $L$ filter ($X_f = 0.15$\,pu, $R_f = 0.005$\,pu) to a Th\'evenin grid of short-circuit ratio SCR and reactance-to-resistance ratio $X/R = 10$. Per-unit quantities refer to $S_b = 1$\,MVA and $V_{LL} = 690$\,V at 50\,Hz. The converter-side current $i$ and the PCC voltage $v$ are the measured quantities. For the model-fidelity study of Section~\ref{sec:fidelity} two further topologies are used with the same converter and grid: a shunt capacitor of susceptance $B_c = 0.05$\,pu at the measurement node, and an LCL filter with $X_1 = 0.10$\,pu, $X_2 = 0.05$\,pu and $B_c = 0.05$\,pu, chosen so that $X_1 + X_2$ equals the reference reactance and the capacitor follows the 5\,\% reactive-power rule of Liserre \emph{et al.} \cite{liserre2005design}; a series damping resistor $R_d = 0.3$\,pu (one third of the capacitor impedance at resonance) defines the passively damped variant. The undamped resonance of the LCL filter is 1\,225\,Hz against a stiff grid and 748, 794 and 837\,Hz at SCR 1.25, 3 and 5 once the grid inductance is included. In the complex $\alpha\beta$ frame each plant is a linear state-space system
+\begin{equation}
+\begin{aligned}
+\dot{\mathbf{x}} &= \mathbf{A}\mathbf{x} + \mathbf{B}_v v_x + \mathbf{B}_e e,\\
+i_m &= \mathbf{C}_i\mathbf{x},\qquad v_m = \mathbf{C}_v\mathbf{x} + D_v v_x + D_e e,
+\end{aligned}
+\label{eq:plant}
+\end{equation}
+with $v_x$ the converter voltage, $e$ the grid electromotive force, $i_m$ the measured current ($i$, $i_1$ or $i_2$) and $v_m$ the measured voltage. Every parameter value and its provenance (published design rule, inherited assumption or design variable) is listed in the supplementary provenance table.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.9\textwidth]{F0_system}
+\caption{System under study. A two-level voltage-source converter with a stiff dc link feeds the point of common coupling (PCC) through the converter-side filter; the dashed branch is present only on the shunt-capacitor and LCL plants, and the grid-side reactance $X_2$ only on the LCL plant. The grid is a Th\'evenin equivalent whose reactance sets the short-circuit ratio. The digital controller samples the current at the carrier valley, averages the PCC voltage over the preceding sampling period and applies each command after the computation delay $\tau$ for one period.}
+\label{fig:system}
+\end{figure*}
+
+The dc link is stiff in the map of Section~\ref{sec:sampled} and a regulated capacitor in the EMT model, so the dc-link contribution to the error between the two can be observed (Section~\ref{sec:emt}); $i$ is the controlled current on the $L$ plant and, as $i_1$, by default on the LCL plant, $i_2$ serves the grid-side-sensing variant and $i_c$ the active-damping loop (Section~\ref{sec:fidelity}).
+
+\subsection{Digital controller}
+The controller is the one implemented in the EMT model of Section~\ref{sec:emt}, line by line. At each sampling instant $t_k = kT_s$, $T_s = 200\,\mu$s ($f_s = 5$\,kHz, equal to the switching frequency, single update at the carrier valley), the converter current is sampled instantaneously and the PCC voltage is taken as the average over the preceding period, rotated by $+\omega_b T_s/2$ to compensate the group delay of the average. Both are transformed to the PLL frame of angle $\theta$. A synchronous-reference-frame PLL with an optional first-order prefilter of corner frequency $f_{pf}$ (Tustin), a trapezoidal integrator and a trapezoidal angle update produces $\theta$; its proportional and integral gains follow from a natural frequency $f_{n,\mathrm{PLL}}$ and damping $\zeta_{\mathrm{PLL}}$. The current reference is $i^* = i_d^* + j i_q^*$ with $i_d^*$ and $i_q^*$ from the operating point (unity current with regulated PCC voltage). The current controller is a complex proportional--integral law with trapezoidal integrator, cross-coupling decoupling, a virtual resistance $R_v$, a PCC-voltage feed-forward of gain $g$ and a first-order predictor of time constant $T_p$:
+\begin{align}
+\hat{\imath}[k] &= i[k] + \tfrac{T_p\omega_b}{X_c}\bigl(v_{\mathrm{prev}}[k] - v[k] - (R_f + jX_c)i[k]\bigr), \label{eq:pred}\\
+v_{\mathrm{cmd}}[k] &= K_p(i^* - \hat{\imath}[k]) + K_i\gamma[k] + g\,v[k]\nonumber\\
+&\quad + (jX_c - R_v)\hat{\imath}[k], \label{eq:pi}
+\end{align}
+where $\gamma$ is the trapezoidal integral of the current error, $X_c$ is the controller's inductance parameter ($X_f$; $X_1$ or $X_1+X_2$ on the LCL plant depending on the sensed current) and $v_{\mathrm{prev}}$ is the voltage command actually applied during the preceding period. The predictor of (\ref{eq:pred}) is the first-order compensation of the delay-induced current error discussed in \cite{lu2018graphical}; together with the feed-forward it creates a feed-through from the applied voltage to the next command that plays a central role in what follows. The proportional and integral gains follow from a current-loop bandwidth $f_{c}$ and an integrator corner $f_{z}$. The command is limited in magnitude (1.25\,pu, with conditional integration as anti-windup), the reference current to 1.1\,pu with reactive priority, and the modulator normalises by the measured dc-link voltage.
+
+Four controller architectures are compared (Table~\ref{tab:arch}). Architecture A is the baseline just described, with eight tuning variables. Architecture B adds a supplementary sub-synchronous damping controller (SSDC): the PLL frequency deviation passes through a washout, a low-pass filter, a 1\,ms delay and a lead--lag stage, and a gain $K$ adds the result to $i_d^*$ (limited to $\pm0.1$\,pu). Architecture C adds a lead compensator inside the PLL (internal damping). Architecture D adds a first-order low-pass filter on the feed-forward path and a trim of the delay-compensation angle; it is the delay/feed-forward-compensated variant. All four share the same bounds for the common variables.
+
+The four architectures of Table~\ref{tab:arch} isolate one question each: A is the reference; B adds the SSDC whose benefit the primary endpoint tests, a classical supplementary damping controller acting on the PLL frequency; C adds a lead inside the PLL, changing its phase margin without its bandwidth, to address the PLL coupling that dominates on weak grids; D adds a feed-forward filter and a delay-compensation trim, the two elements acting directly on the feed-through chain, to test whether the near-Nyquist branch can be addressed by shaping that chain. The eight common variables cover the current loop, the PLL and the two damping terms; none is fixed by hand, so the optimiser decides, for instance, whether the predictor is used at full strength or reduced.
+
+\begin{table}[!t]
+\caption{Controller architectures and tuning variables.}
+\label{tab:arch}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l p{0.74\columnwidth} c@{}}
+\toprule
+arch. & elements added to the common set\newline $\{f_c, f_z, f_{n,\mathrm{PLL}}, \zeta_{\mathrm{PLL}}, g, f_{pf}, R_v, T_p\}$ & vars. \\
+\midrule
+A & none (SSDC-free baseline) & 8 \\
+B & SSDC on $i_d^*$: gain $K$, lead--lag phase $\phi$, centre frequency $f_{ll}$ & 11 \\
+C & PLL-internal lead: phase $\phi_P$, centre frequency $f_P$ & 10 \\
+D & feed-forward low-pass $f_{ff}$, delay-compensation angle trim $k_\theta$ & 10 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Timing}
+Fig.~\ref{fig:arch} shows the timing. The command computed at $t_k$ is applied, as a held period-averaged voltage, from $t_k + \tau$ to $t_{k+1} + \tau$ with $\tau = (m + f)T_s$, $m \in \mathbb{N}$, $0 \le f < 1$. The equivalent total delay used throughout the paper is $T_{di} = \tau + T_s/2$, so that $T_{di} = 300\,\mu$s is the nominal one-sample computation delay plus the half-period modulation delay, and $T_{di} = 500$, 600 and 700\,$\mu$s correspond to one, one and a half and two additional samples. A fractional $f$ is represented exactly (Section~\ref{sec:sampled}). Values of $T_{di}$ below $T_s/2$ cannot be realised with single-update modulation; the nine hold-out conditions at 50\,$\mu$s inherited from the earlier protocol are evaluated at 100\,$\mu$s and flagged. The delay-compensation angle applied at the output is $\omega_b T_{di}$ (plus $k_\theta T_s\omega_b$ for architecture D).
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.85\textwidth]{F1_architecture}
+\caption{Digital control structure and timing. The PCC voltage is period-averaged, the current is sampled instantaneously, the command is applied after $\tau=(m+f)T_s$ and held for one period, and the predictor uses the command actually applied during the previous period.}
+\label{fig:arch}
+\end{figure*}
+
+Fig.~\ref{fig:arch} is read along two paths. The forward path runs from the PLL, which delivers the transformation angle $\theta$, through the current controller, which produces the command $v_{\mathrm{cmd}}[k]$, into the delay-and-modulation block, which holds the command as the converter voltage $v_x(t)$ for one period, and into the plant. The measurement path runs from the plant back to the controller and is the part that distinguishes the digital converter from its continuous idealisation: the current is a sample taken at the carrier valley $t_k$, whereas the PCC voltage is the average over the preceding period $[t_{k-1}, t_k]$, rotated by $+\omega_b T_s/2$ so that its phase refers to the sampling instant. The averaged voltage $v[k]$ is used by the PLL and, through the frame transformation, by the feed-forward term of the current controller (the second use is not drawn). The two loops that act through the delay are drawn explicitly. The predictor receives $v_{\mathrm{prev}}$, the command that was actually applied during the period just ended, rather than the command computed at the previous step; with a fractional delay the two differ, and the map of Section~\ref{sec:sampled} keeps the distinction. The SSDC branch of architecture B takes the PLL frequency deviation $\Delta\omega_{\mathrm{PLL}}$, filters it through a washout, a low-pass stage, a 1\,ms delay and a lead--lag stage, and adds $K$ times the result to the $d$-axis current reference; it therefore acts on the slow PLL dynamics and has no direct path to the current loop. The lead compensator of architecture C sits inside the PLL block, and the feed-forward low-pass filter and angle trim of architecture D sit inside the controller block. Everything to the left of the delay block is computed once per sampling period from the samples at $t_k$; everything to the right of it evolves in continuous time.
+
+% ============================================================================
+\section{Sampled-Data Stability Formulation}
+\label{sec:sampled}
+
+\subsection{One-sample map of the averaged converter}
+The object analysed is the switching-cycle-averaged converter: the pulse-width-modulated voltage is replaced by its period average, which is the standard averaged model of a digitally controlled converter \cite{maksimovic2007smallsignal}. For this system the controller is a difference equation and the plant is linear between controller updates, so the exact evolution over one sampling period is available in closed form. Let $\mathbf{z}[k]$ collect the plant state $\mathbf{x}(t_k)$ expressed in a frame rotated by $-\omega_b t_k$, the averaged measurement, the PLL angle $\delta = \theta - \omega_b t_k$ and its states, the current-controller states, the SSDC states and buffer, and a short history of the applied commands and PLL angles. The rotation by $-\omega_b t_k$ makes the map time-invariant: the grid electromotive force appears as the constant $E e^{j\varphi}$ and all sampled quantities are stationary at the equilibrium.
+
+Within one period the plant is driven by the held command and the rotating electromotive force. Both are represented by an augmented state $\boldsymbol{\xi} = [\mathbf{x};\, e;\, y;\, V]$ in which $e$ rotates at $j\omega_b$, $y$ integrates the measured voltage and $V$ is the held command, so that
+\begin{equation}
+\dot{\boldsymbol{\xi}} = \mathbf{A}_a\boldsymbol{\xi},\quad
+\mathbf{A}_a = \begin{bmatrix}\mathbf{A} & \mathbf{B}_e & \mathbf{0} & \mathbf{B}_v\\ \mathbf{0} & j\omega_b & 0 & 0\\ \mathbf{C}_v & D_e & 0 & D_v\\ \mathbf{0} & 0 & 0 & 0\end{bmatrix},
+\label{eq:aug}
+\end{equation}
+and the period is integrated by $\boldsymbol{\Phi}_1 = e^{\mathbf{A}_a f T_s}$ over $[t_k, t_k + fT_s]$, during which the command computed $m+1$ samples earlier is applied, followed by $\boldsymbol{\Phi}_2 = e^{\mathbf{A}_a(1-f)T_s}$ with the command computed $m$ samples earlier. A fractional delay therefore costs one additional matrix exponential and no approximation. The integral $y$ delivers the period average of the measured voltage exactly. The controller equations (\ref{eq:pred})--(\ref{eq:pi}), the PLL, the filters and the SSDC are applied as implemented, and the state is rotated back by $e^{-j\omega_b T_s}$ at the end of the period. The result is a nonlinear map $\mathbf{z}[k+1] = \mathbf{F}(\mathbf{z}[k], \mathbf{w}[k])$ with exogenous inputs $\mathbf{w}$ (grid phase and amplitude, reference steps).
+
+The structure of (\ref{eq:aug}) is worth spelling out, because it is what makes the map exact for the averaged converter. The first block row is the plant of (\ref{eq:plant}) driven by the held converter voltage $V$ and by the grid electromotive force $e$. The second block row generates $e$: in the frame rotated by $-\omega_b t_k$ the grid voltage is a phasor turning at $j\omega_b$, so it is produced exactly by a one-state oscillator instead of being supplied as an external sinusoid. The third block row is the integrator $y$ of the measured voltage $\mathbf{C}_v\mathbf{x} + D_v V + D_e e$; dividing $y$ by $T_s$ at the end of the period gives the period average that the controller reads, with the group delay and the attenuation of the averaging filter represented without any approximation. The fourth block row is the held command, constant within each sub-interval, so that the exponential of $\mathbf{A}_a$ propagates the plant, the grid oscillator and the integrator under a constant input in closed form. Within one period the operations are executed in the order of the implementation: sample $i(t_k)$, read the average $y/T_s$ and rotate it, update the PLL state and angle, transform to the $dq$ frame, update the integrators of (\ref{eq:pi}) and the SSDC states, compute $v_{\mathrm{cmd}}[k]$, shift the command buffer, propagate the plant by $\boldsymbol{\Phi}_1$ with the older command and by $\boldsymbol{\Phi}_2$ with the newer one, reset the integrator $y$, and rotate the state by $e^{-j\omega_b T_s}$. The model is thus not a discretisation of a continuous closed loop; it is the closed loop as the digital controller sees it, with only the plant between two controller updates integrated analytically.
+
+The equilibrium $\mathbf{z}_0 = \mathbf{F}(\mathbf{z}_0, \mathbf{0})$ is found by Newton iteration started from the continuous-model equilibrium (residual below $3\times10^{-13}$ in every case reported), and the current and voltage limits are checked to be inactive there. The discrete state matrix is the Jacobian $\mathbf{A}_d = \partial\mathbf{F}/\partial\mathbf{z}$ at $\mathbf{z}_0$, obtained by central differences, together with the input and output matrices for the PLL-tracking, current-tracking and SSDC-effort transfer functions.
+
+The model is therefore classified as a \emph{linearised discrete-time model that is exact for the averaged converter}. It is not a model of the switching converter: pulse-width-modulation sidebands \cite{yang2017sideband} and the aliasing of switching ripple into the controller \cite{petric2022multisampled} are outside it, and they are assessed separately in Section~\ref{sec:emt}. It is also not a lifted periodic model; the averaged converter with single-update modulation is time-invariant in the rotated frame, so lifting is not required. The predictor and the feed-forward act through the applied command of the preceding period, so the map contains no algebraic loop; the well-posedness condition that a continuous formulation of the same feed-through requires \cite{wang2018unified} is contained in the eigenvalue condition below.
+
+\subsection{Stability criterion and modal quantities}
+The linearised sampled system is asymptotically stable if and only if
+\begin{equation}
+\rho(\mathbf{A}_d) = \max_i |z_i| < 1 ,
+\label{eq:rho}
+\end{equation}
+where $z_i$ are the eigenvalues of $\mathbf{A}_d$. No eigenvalue is excluded from (\ref{eq:rho}). For the description of the modes, the deadbeat eigenvalues of the delay buffers ($|z_i| < 10^{-8}$) are excluded, and each remaining eigenvalue is mapped to a continuous-equivalent root on the \emph{principal branch},
+\begin{equation}
+s_i = \frac{\ln z_i}{T_s},\qquad |\mathrm{Im}\,s_i| \le \frac{\pi}{T_s},
+\label{eq:branch}
+\end{equation}
+with damping ratio $\zeta_i = -\mathrm{Re}\,s_i/|s_i|$ and frequency $f_i = |\mathrm{Im}\,s_i|/2\pi$. Eigenvalues with $\mathrm{Im}\,z_i > 0$ are oscillatory; a negative real eigenvalue is an oscillation at the Nyquist frequency $f_s/2$ with $\zeta = -\ln|z|/\sqrt{\ln^2|z| + \pi^2}$. The frequency $f_i$ is alias-ambiguous, since $f_i$ and $k f_s \pm f_i$ give the same $z_i$; the physical branch is identified by continuation in the delay and in the sampling period (Section~\ref{sec:mechanism}), not assumed. Five quantities are kept separate throughout: discrete-time stability (\ref{eq:rho}); the minimum damping ratio over the oscillatory modes; its frequency; the real-pole decay $-\max_i \mathrm{Re}\,s_i$; and the tracking performance (PLL bandwidth and peak from the discrete transfer function of grid phase to PLL angle, $i_q$ step rise and settling times, $i_d$ bandwidth), which is computed from $(\mathbf{A}_d, \mathbf{B}, \mathbf{C}, \mathbf{D})$ at $z = e^{j\omega T_s}$ or by discrete step simulation. Because the SSDC washout ($0.5$\,s) places a real eigenvalue at $z = 0.9996$ in every architecture, $\rho$ is used as a stability test only; margins are expressed by damping and decay.
+
+A remark on the damping ratio of a near-Nyquist mode is necessary because it carries the main result. For $z$ close to the negative real axis the modulus $|z|$ is the decay per sample and $\zeta$ is of the order of $-\ln|z|/\pi$: a mode with $|z| = 0.76$ decays to $1/e$ in 3.6 samples (0.7\,ms) and has $\zeta = 0.087$; a mode with $|z| = 0.37$ decays in one sample and has $\zeta = 0.30$. Both are fast in absolute time. The damping-ratio floor on this branch is nevertheless a meaningful design requirement, because a negative-real-axis pole approaching the unit circle is the half-sampling-frequency oscillation that appears when the delay compensation is mismatched \cite{ribeiro2018fulldiscrete,debosio2017discrete}, and because the branch is exactly the one that the continuous objective mis-estimates. The results of Section~\ref{sec:results} are therefore reported both on the full principal-branch spectrum and restricted to modes below 2\,kHz, and the modulus of the slowest oscillatory mode is reported alongside.
+
+\subsection{Objective and constraints}
+The robust objective is the minimum over a set of training conditions $\mathcal{T}$ of the per-condition damping ratio,
+\begin{equation}
+J(\mathbf{p}) = \min_{c \in \mathcal{T}} \zeta_c(\mathbf{p}),\qquad
+\zeta_c = \begin{cases}\min_i \zeta_i & \rho(\mathbf{A}_d) < 1\\ -\min(\rho, 2) & \text{otherwise},\end{cases}
+\label{eq:J}
+\end{equation}
+so that an unstable condition contributes a value at or below $-1$ with a gradient towards stability, and a failed equilibrium contributes $-2$. The objective maximised is $J - \nu(\mathbf{p})$, where the penalty $\nu$ collects: one unit for each training condition with an active limit; ten times the Class-P violation, i.e. the normalised shortfall of the PLL bandwidth below 30\,Hz, the excess of the PLL tracking peak above 2, the excess of the $i_q$ rise time above 30\,ms and of the 5\,\% settling time above 60\,ms at SCR 3 and SCR 1.25, and the shortfall of the $i_d$ bandwidth below 50\,Hz; and, for the SSDC architecture, ten times the excess of the effort gain $\max_{1\text{--}1000\,\mathrm{Hz}}|H_{E\to u}|$ above 0.5. The continuous exact-delay objective used for comparison has the same structure and thresholds, with $\zeta_c$ computed from the exact characteristic roots of the delay-differential model below the Nyquist frequency (the ``cut'' variant) or from all converged roots (the ``no-cut'' variant), and the Class-P metrics computed from the continuous model. One evaluation of (\ref{eq:J}) over 28 conditions costs 0.15--0.2\,s on one core.
+
+Two properties of (\ref{eq:J}) matter for the interpretation of the results. The objective is a minimum, not an average: a design is scored by its worst training condition, so the optimiser is rewarded only for raising the damping of whichever condition and mode currently limits the design, and the limiting condition changes along the search. This is what makes the objective sensitive to the model: if the model misplaces the least-damped mode of some region of the design space, the optimiser is drawn into that region by a false worst case or kept out of it by a false one, and the error is not averaged away. The penalties, on the other hand, are soft and one-sided: a design that violates a Class-P requirement is not discarded but pushed back by a term proportional to the violation, so that the search can cross an infeasible region, and the 870 to 2\,758 infeasible evaluations per run recorded in Section~\ref{sec:holdout} are the trace of such crossings. All winners reported are feasible, and the Class-P metrics of every winner are provided with the data.
+
+% ============================================================================
+\section{Robust Controller Tuning Protocol}
+\label{sec:protocol}
+
+The protocol was frozen, with a cryptographic hash, before the first optimisation run, and every later change is dated in a change log that ships with the data; the two changes made after the freeze (the sign range of the active-damping gain and the grid-side-sensing variant of Section~\ref{sec:fidelity}) were declared before the affected runs. \rev{We call the protocol internally frozen rather than pre-registered: the freeze is evidenced by the hash of the protocol file and by the time stamps of the change log, both produced by the authors and shipped in the reproducibility package; no independent registry was used, and the arms added for this revision (Section~\ref{sec:posthoc}) were declared in the same change log before they were run.}
+
+\textit{Training set.} $\mathcal{T}$ contains 28 conditions, enumerated in Table~\ref{tab:train}: 16 grid conditions, SCR $\in\{1.25,$ $1.6,$ $2.0,$ $3.0\}$ combined with $T_{di} \in \{100,$ $200,$ $300,$ $450\}\,\mu$s; three further grid conditions at SCR 4.5 (100, 300 and 450\,$\mu$s); eight plant--controller mismatch conditions, the four combinations of the current-loop gains and the PLL gains scaled by $0.8$ or $1.2$ at each of SCR 1.25/300\,$\mu$s and SCR 2.0/450\,$\mu$s; and one unity-power-factor operating point at SCR 1.6/300\,$\mu$s. The set is identical to that of the earlier continuous-objective campaign and is stored, in this order, in the frozen protocol file.
+
+\begin{table}[!t]
+\caption{The 28 training conditions.}
+\label{tab:train}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{0.42\columnwidth}p{0.22\columnwidth}p{0.2\columnwidth}c@{}}
+\toprule
+group & SCR & $T_{di}$ ($\mu$s) & no. \\
+\midrule
+grid & 1.25, 1.6, 2.0, 3.0 & 100, 200, 300, 450 & 16 \\
+grid, stiff & 4.5 & 100, 300, 450 & 3 \\
+gain mismatch, $(m_{cl}, m_{\mathrm{PLL}}) \in \{0.8, 1.2\}^2$ & 1.25 & 300 & 4 \\
+gain mismatch, same four combinations & 2.0 & 450 & 4 \\
+unity power factor & 1.6 & 300 & 1 \\
+\midrule
+total & & & 28 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\textit{Hold-out set.} 192 conditions never used during tuning: a 9-SCR $\times$ 6-delay grid (SCR 1.1--5, $T_{di}$ 50--600\,$\mu$s, 54 cases), gain and filter-inductance variations ($\pm 20$\,\%), grid $X/R$ from 3 to 30, operating points from 0.3 to 1\,pu current and PCC voltage from 0.95 to 1.05\,pu, SSDC delays of 0.5 and 2\,ms and predictor-delay errors of $\pm 30$\,\%, the latter groups at SCR 1.3, 1.8 and 2.5 and delays 250 and 400\,$\mu$s. Nine of the 54 grid cases (50\,$\mu$s) are re-evaluations of the realisable 100\,$\mu$s case, so 183 conditions are distinct. \rev{Throughout the paper, ``192 hold-out evaluations'' denotes the full set and ``183 distinct conditions'' the set without the nine repeated rows; every minimum reported over the 192 equals the minimum over the 183, because each repeated row carries the value of the 100~$\mu$s row it duplicates.} The five groups test different things: the 54 grid conditions test interpolation and extrapolation in the two primary uncertainties, the 48 parameter-mismatch conditions test sensitivity to a plant whose inductance and gains differ from the controller's assumptions, the 36 $X/R$ conditions test the resistive part of the grid, which the training set holds fixed, the 30 operating-point conditions test the linearisation point, and the 24 conditions of the last two groups test the two elements, the SSDC delay and the predictor time constant, whose implementation values are least certain. The groups are evaluated with the same map and the same modal quantities as the training set, and the hold-out minimum reported throughout is the minimum over all 192; the group in which it occurs is recorded for every design and is the SCR--delay grid in 35 of the 40 cases. The training delays (100--450\,$\mu$s) deliberately do not cover the longest hold-out delays (500--600\,$\mu$s), which turns part of the hold-out into a delay-extrapolation test; the consequences are discussed in Section~\ref{sec:discussion}. A further 24-condition validation set (SCR 1.4, 2.2, 3.5; 150 and 550\,$\mu$s) is reported in the supplementary material.
+
+\textit{Optimiser.} Differential evolution, rand/1/bin, $F = 0.7$, $CR = 0.9$, population 24 on the unit cube with Latin-hypercube initialisation, 4\,000 objective evaluations per run, ten seeds per architecture, checkpointed. The bounds are those of the earlier phases of the project: $f_c \in [100, 500]$\,Hz, $f_z \in [1, 60]$\,Hz, $f_{n,\mathrm{PLL}} \in [2, 50]$\,Hz, $\zeta_{\mathrm{PLL}} \in [0.5, 4]$, $g \in [0, 1.2]$, $f_{pf} \in [5, 1000]$\,Hz (log), $R_v \in [0, 0.5]$\,pu, $T_p \in [50, 1000]\,\mu$s, $K \in [0, 6]$, $\phi \in [-75^\circ, 75^\circ]$, $f_{ll} \in [5, 80]$\,Hz, $\phi_P \in [0, 75^\circ]$, $f_P \in [1, 80]$\,Hz, $f_{ff} \in [50, 2500]$\,Hz (log), $k_\theta \in [-0.5, 0.5]$ samples. A run is \emph{plateaued} if the best objective improves by less than 0.01 in the last quarter of the budget; this is a stagnation criterion, not a proof of convergence. A secondary covariance-matrix-adaptation arm foreseen in the protocol was not run for lack of computing time, and nothing is inferred about it.
+
+\textit{Cost.} One run of 4\,000 evaluations takes 10 to 33\,min on one core (median 11\,min; 8.3 core-hours for the campaign), including the Newton equilibrium and the central-difference Jacobian at each of the 28 conditions; the budget was set by the time available, which is why a plateau statistic is reported rather than a convergence claim.
+
+\textit{Endpoints.} The primary endpoint is the hold-out minimum damping of architecture B against the strongest SSDC-free architecture (the one with the highest training median), summarised by the Hodges--Lehmann shift over the ten seeds with a 10\,000-resample bootstrap 95\,\% confidence interval; secondary endpoints are the same statistic restricted to modes below 100\,Hz (the band in which the SSDC acts) and to the training delay envelope, and the number of stable hold-out conditions. The practical-significance threshold of 0.025 in damping ratio is used to call a pairwise ranking reversal meaningful.
+Ten seeds is a small sample and the two basins make the distribution of the hold-out minimum bimodal, so the Hodges--Lehmann shift (median of the pairwise differences) and its bootstrap interval are used rather than a $t$-test; the 0.025 threshold is the resolution at which the twin confirms the model's damping ratios (0.03), rounded down.
+
+\textit{Comparison across objectives.} The comparison has a matched core and a wider secondary set. The matched core is DE against DE: the earlier continuous-objective campaign of this project ran the same optimiser code with the same settings (rand/1/bin, $F = 0.7$, $CR = 0.9$, population 24, Latin-hypercube start), the same bounds, the same 28 training conditions, the same constraints and the same 4\,000-evaluation budget for ten seeds of each of architectures A, B, C and the lead-plus-notch architecture $\mathrm{D}_N$, with the continuous exact-delay objective (Nyquist cut) in place of (\ref{eq:J}); the 40 runs of this paper repeat that design of experiment with the sampled objective. The two arms differ in the random seeds (3001--3010 against 6001--6010), in the objective, and in the fourth architecture ($\mathrm{D}_N$ against D), and in nothing else. \rev{Architectures A, B and C are therefore strictly matched: identical structure, bounds, training set, constraints, optimiser and budget, with only the seeds and the objective differing. The comparison of D with $\mathrm{D}_N$ is not, because the two differ in structure (feed-forward filter and delay-compensation trim against lead-plus-notch), and it is reported separately wherever the results are summarised. A seed-matched arm, in which the continuous objective is run again for architecture A with the first five seeds of the sampled arm (6001--6005), removes the remaining difference in seeds; it is reported in Section~\ref{sec:posthoc}.} The secondary set adds the 18 further feasible designs that the earlier campaign produced with covariance-matrix adaptation and Nelder--Mead refinement, giving 58 continuous-objective designs in all. All designs of both sets are re-scored on the same 192 hold-out conditions under three metrics: the sampled map, the continuous exact-delay objective with the Nyquist cut, and the original Pad\'e-based in-band metric of the project's first phases. Three post-hoc arms, each declared in the change log before execution, complete the design: the no-cut arm (architecture A, five seeds, continuous objective without the Nyquist cut\rev{; extended to B and C with five seeds each for this revision}), and, after a pre-submission review, a CMA-ES arm on the sampled objective (A and B, five seeds, against the ten-seed CMA-ES arm of the earlier campaign) and a 10\,kHz arm (DE on the sampled objective with $T_s = 100\,\mu$s, A and B, five seeds, against the continuous-objective DE designs re-scored on the 10\,kHz map). The hypotheses of the last two were fixed before the runs: a shift above 0.025 for the CMA-ES comparison, and winners with $T_p \le 55\,\mu$s and a shift above 0.025 at 10\,kHz.
+
+\textit{Stop rules.} Optimisation was conditional on the verification of the objective (Section~\ref{sec:verification}); SSDC variants on the LCL plant were conditional on a positive primary endpoint and were not run.
+
+% ============================================================================
+\section{Numerical and EMT Validation}
+\label{sec:results}
+
+\subsection{Verification of the sampled-data map}
+\label{sec:verification}
+An EMT model written independently of the map (three-phase $abc$ network integrated with the trapezoidal rule at 100 sub-steps per sampling period, explicit dc link with a regulating source, sinusoidal pulse-width modulation at 5\,kHz, and the discrete controller of Section~\ref{sec:model}) serves two purposes. Run with the modulation replaced by its average (the \emph{twin}), it is a second implementation of the averaged converter that shares the controller equations but not the plant integration, the frame or the dc-link treatment; run with switching, it is the reference for Section~\ref{sec:emt}. The twin was extended, with a regression test showing bit-identical results at integer delays, to realise a fractional delay by sub-step switching of the held reference, so that the 600\,$\mu$s case is simulated with the same timing as modelled.
+
+Fig.~\ref{fig:verify} and Table~\ref{tab:verify} summarise the \rev{protocol-fixed} checks for the training-selected designs of the earlier campaign (architectures A, B, C and the lead-plus-notch variant) and the best covariance-matrix-adaptation design, at SCR 1.25 and 5 and $T_{di}$ 300, 500, 600 and 700\,$\mu$s. For a $0.5^\circ$ grid-phase step the nonlinear map and the twin agree to a normalised root-mean-square error of at most 0.044 in $i_d$, $i_q$ and the command over 40 cases, with the pre-event operating points within 0.001\,pu; the linear map agrees with the nonlinear map to 0.5\,\%. Modes identified from the twin response by the matrix-pencil method agree with the eigenvalues of $\mathbf{A}_d$ within 5\,\% in frequency and 0.03 in damping for all 37 identified components with $\zeta < 0.3$, including the 2\,467\,Hz near-Nyquist mode of the B design at 500\,$\mu$s ($\zeta$ 0.088 identified, 0.088 modelled), the 480\,Hz mode at 600\,$\mu$s (0.160 vs 0.168) and the 428\,Hz mode at 700\,$\mu$s (0.059 vs 0.063). The well-damped modes below 25\,Hz are not resolvable in the 30\,ms identification window and are checked through the time-domain error instead. As the sampling period is reduced at fixed delay, each tracked mode converges to the corresponding root of the continuous exact-delay model (median relative distance 0.026 at $T_s = 200\,\mu$s, 0.010 at 50\,$\mu$s and 0.007 at 20\,$\mu$s), which ties the map to the continuous model in the limit; the global minimum damping does not converge, because the feed-through chain re-appears at each new Nyquist frequency, as the continuous theory requires. On the LCL plant the map agrees with the twin to a normalised error of at most 0.018 in the stable configurations tested, and in all 23 configurations with $\rho \ge 1$ the twin has no stationary operating point; a deliberate sign reversal of the active-damping gain in the twin produces a 1.1\,kHz limit cycle, confirming the sign and delay conventions of that path.
+
+Fig.~\ref{fig:verify}(a) shows the time-domain part of this comparison for the case that is also used in Section~\ref{sec:mechanism}: design A of the earlier campaign at SCR 5 with $T_{di} = 600\,\mu$s, a fractional delay of one and a half samples. The $0.5^\circ$ phase step drives the $q$-axis current to $-5.3\times10^{-3}$\,pu within the first millisecond, after which a ringing of roughly 2\,ms period, i.e. of the order of 480\,Hz, is superimposed on a slower recovery that overshoots to $+0.6\times10^{-3}$\,pu near 12\,ms and settles within 40\,ms. The twin (solid) and the map (dashed) are indistinguishable at the resolution of the figure in all three phases of the response: the fast ringing, which is the 479\,Hz mode discussed in Section~\ref{sec:mechanism}; the overshoot, which is governed by the current loop and the feed-forward; and the slow tail, which is the PLL mode. The normalised error of this trace is $7\times10^{-4}$ in $i_q$; over the 40 cases the largest error in any channel, 0.044, occurs for the covariance-matrix-adaptation B design on the weakest grid, SCR 1.25, and the smallest, 0.003, for the lead-plus-notch design at SCR 5. Fig.~\ref{fig:verify}(b) collects every lightly damped component ($\zeta < 0.3$) that the matrix-pencil method identifies in the 40 twin responses and places it against the eigenvalue of $\mathbf{A}_d$ that it matches. Three groups are visible. Between 350 and 600\,Hz lie the modes that limit the designs at 600 and 700\,$\mu$s, with damping ratios from 0.06 to 0.3; around 1.2\,kHz lies a well-damped pair; and between 1.9 and 2.5\,kHz, close to the Nyquist frequency of 2.5\,kHz, lies the near-Nyquist group with damping ratios between 0.09 and 0.22, which contains the 2\,467\,Hz mode at 500\,$\mu$s. In every group the identified cross sits within 0.03 of its model circle and within 5\,\% of its frequency, which at the logarithmic scale of the axis is less than the width of a marker. There is no systematic bias in either direction, which is the property required of a model that is to be placed inside an objective: an optimiser cannot exploit an error that is not there.
+
+Table~\ref{tab:verify} lists the eight checks in the order in which they were \rev{fixed in the frozen protocol}: a regression test of the EMT extension at integer delays; the time-domain, linearisation and modal checks just described; the sampling-period continuation, in which each tracked mode approaches its continuous exact-delay root as $T_s$ is reduced, establishing that map and continuous model describe the same system and differ only in what the sampling adds; the two LCL checks, including the absence of a stationary operating point in every configuration the map calls unstable; and the external benchmark of Section~\ref{sec:benchmark}. No tolerance was widened after the corresponding run.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{F3_verification}
+\caption{Verification of the sampled-data map against the averaged EMT twin. (a) $i_q$ response to a $0.5^\circ$ grid-phase step, design A of the earlier campaign, SCR 5, $T_{di}=600\,\mu$s (fractional delay). (b) Lightly damped modes ($\zeta<0.3$) identified from the twin for 40 cases against the eigenvalues of $\mathbf{A}_d$ on the principal branch.}
+\label{fig:verify}
+\end{figure}
+
+\begin{table}[!t]
+\caption{Verification of the sampled-data map (checks fixed in the frozen protocol before the optimisation runs).}
+\label{tab:verify}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.40\columnwidth} p{0.22\columnwidth} p{0.32\columnwidth}@{}}
+\toprule
+check & criterion & result \\
+\midrule
+EMT extension vs original at integer delays & identical & max. difference 0 (4 runs) \\
+nonlinear map vs averaged twin, $0.5^\circ$ step, 40 cases & NRMSE $\le 0.05$ & $\le 0.044$ \\
+linear vs nonlinear map & --- & $\le 0.5$\,\% \\
+identified twin modes vs $\mathbf{A}_d$, $\zeta<0.3$ & 5\,\%, 0.03 & 37/37 \\
+$T_s\to0$ continuation to continuous roots & converges per mode & 0.026 / 0.010 / 0.007 \\
+LCL, stable configurations vs twin & NRMSE $\le 0.05$ & $\le 0.018$ (5/5) \\
+LCL, $\rho\ge1$ configurations & twin non-stationary & 23/23 \\
+external benchmark (Section~\ref{sec:benchmark}) & published classification & 4/4; boundary 0.1665 vs 0.1667 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Hold-out robustness of the four architectures}
+\label{sec:holdout}
+All 40 runs completed; none of the 160\,000 objective evaluations failed, 870 to 2\,758 evaluations per run were infeasible (penalised and kept in the traces), and all 40 winners satisfy the constraints. Table~\ref{tab:runs} and Fig.~\ref{fig:holdout} summarise the outcome. Every winner is stable in all \rev{192 hold-out evaluations (183 distinct conditions)}. The hold-out minimum damping ratio has a median of 0.298 for architecture A (range 0.18--0.30), 0.270 for B (0.13--0.30), 0.222 for C (0.13--0.28) and 0.237 for D (0.22--0.27). The optimiser finds two basins for architectures A and B: in the first \rev{(eight A and five B seeds, defined by $R_v < 0.05$\,pu) $R_v \approx 0$, $g = 0.12$--$0.14$, the hold-out minimum is 0.26--0.30} and the limiting condition is SCR 1.1 at 600\,$\mu$s on the near-Nyquist branch; in the second ($R_v = 0.25$--$0.5$, $g$ up to 0.19) the hold-out minimum is 0.13--0.26 and the limiting condition is SCR 5 at 600\,$\mu$s on a 320--390\,Hz mode. For architectures C and D the hold-out minimum is set by a 316--385\,Hz mode at SCR 5/600\,$\mu$s and by a 14--88\,Hz mode at SCR 1.1--1.3 respectively; the feed-forward filter of D moves the worst case into the PLL band. In 35 of the 40 runs (all A, B and C seeds, five D seeds) the hold-out minimum occurs at 500 or 600\,$\mu$s, outside the training envelope. The plateau criterion is met by 5, 8, 3 and 8 of the ten seeds of A, B, C and D; the comparison between architectures is therefore one at equal budget, not between converged optima.
+
+Fig.~\ref{fig:holdout} displays the hold-out minimum of every design of the three sets, architecture by architecture, under the two damping metrics of Section~\ref{sec:sampled}. In panel (a), which uses the full principal-branch spectrum, the ten sampled-objective seeds of architecture A (circles) split into the two basins just described: a tight group of seven designs at 0.30 and three designs between 0.18 and 0.26. Architecture B shows the same structure with five designs at 0.30 and five between 0.13 and 0.24. Architecture C is spread between 0.13 and 0.28 with no plateau, consistent with its three plateaued seeds, and architecture D forms the tightest group of all four, 0.22 to 0.27, despite having the lowest training medians. Below the circles, the designs of the earlier campaign (crosses) lie between 0.07 and 0.13 for every architecture without exception; the separation between the lowest circle and the highest cross is at least 0.05 for A and D, whereas for B and C the second-basin circles and the best crosses overlap near 0.13. The \rev{fifteen} post-hoc no-cut designs (squares\rev{; five seeds for each of A, B and C}) sit between the two, at 0.14 to 0.22\rev{ for every architecture}. Panel (b) restricts the metric to modes below 2\,kHz and therefore removes the near-Nyquist branch from the comparison. The crosses rise to 0.15--0.22, the first-basin circles of A and B rise to 0.30--0.35 and the second-basin circles stay where they were, so that the vertical ordering of the sets is preserved for the first basin and lost for the second; the no-cut designs rise to 0.25--0.28 for four of the five \rev{A} seeds and remain at 0.14 for the fifth\rev{, and the B and C no-cut designs behave in the same way (0.27--0.30 for four B seeds, 0.21--0.29 for four C seeds, 0.16 for the fifth of each)}. The two panels express the central qualification of this paper: the largest part of the gain is on the near-Nyquist branch, a smaller part is present below 2\,kHz for the first basin, and the second basin gains nothing below 2\,kHz.
+
+The columns of Table~\ref{tab:runs} follow the same logic. The first three give the feasibility, the plateau count and the median training objective of the ten seeds, the next three give the hold-out minimum under the global metric (median and range), under the 2\,kHz-restricted metric, and the modulus of the slowest oscillatory mode, and the last two give the number of seeds whose predictor time constant lies at the lower bound and the number of seeds stable in all 192 conditions. The slowest-mode modulus, 0.9942 to 0.9950, corresponds to a 7--10\,Hz PLL mode decaying with a time constant of 35--40\,ms, and it is the same for all four architectures because it is set by the 30\,Hz PLL-bandwidth constraint rather than by the optimiser. The footnote of the table carries the three SSDC endpoints, which are discussed below.
+
+Fig.~\ref{fig:conv} shows the ten seeds approaching their final values in steps of decreasing height after a steep rise in the first 500 evaluations; the two plateau levels of A and B are the two basins, and one C seed stalls at 0.27 from about evaluation 2\,000.
+
+Fig.~\ref{fig:grid} shows where on the SCR--delay grid the hold-out minimum of two individual designs arises: the continuous-objective DE design with the best hold-out score under its own objective (seed 3009) and the first-basin sampled-objective design of seed 6002, both of architecture A and both evaluated with the sampled map on the 54 grid conditions. For the continuous-objective design the damping ratio is 0.49--0.70 at 50 and 250\,$\mu$s, limited by the 9--10\,Hz PLL mode on the weakest grids and by a 1.1--2.5\,kHz mode on the others; from 350\,$\mu$s every curve falls, the stiff grids fastest, to 0.092 at SCR 5 and 0.114 at SCR 4 at 500\,$\mu$s (limiting mode 2\,465--2\,467\,Hz), and recovers partly at 600\,$\mu$s (0.168 at SCR 5 on a 473\,Hz mode; 0.22--0.41 elsewhere on a 1.93--2.2\,kHz mode). The dip and recovery are the passage of the chain branch through the Nyquist line that Fig.~\ref{fig:cont} follows; the weak grids, SCR 1.1--1.3, retain 0.35--0.39 at 500\,$\mu$s, and it is the stiff grid, where the current loop is fastest, that exposes the branch. For the sampled-objective design the damping ratio at short delays is lower on the weakest grid (0.36 against 0.49, PLL damping traded for near-Nyquist damping within the 30\,Hz bandwidth constraint) and higher on the stiff grids (0.70), and the curves are flat: 0.30--0.42 at 500\,$\mu$s and 0.30--0.40 at 600\,$\mu$s, with the minimum, 0.301, at SCR 1.1 on the 2\,476\,Hz mode. Two points follow that the summary statistics cannot give: the gain of the sampled objective is a gain at the long delays the training set does not cover, obtained at a small cost at the short delays it does cover; and the near-Nyquist branch is a stiff-grid phenomenon, which a hold-out set stopping at SCR 2.5 would have understated.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{F11_holdout_grid}
+\caption{Minimum damping ratio of the sampled map in each of the 54 SCR--delay hold-out conditions (the 50\,$\mu$s column is evaluated at the realisable 100\,$\mu$s, Section~\ref{sec:model}). (a) Design of the earlier campaign tuned on the continuous exact-delay objective (architecture A, DE seed 3009). (b) First-basin design tuned on the sampled-data objective (architecture A, DE seed 6002). Both designs are frozen; the figure is a re-scoring, not a new optimisation.}
+\label{fig:grid}
+\end{figure}
+
+\input{tab_runs}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{F5_holdout}
+\caption{Hold-out minimum damping ratio over the 192 conditions for the ten seeds of each architecture tuned on the sampled-data objective (circles), for the designs of the earlier campaign tuned on the continuous exact-delay objective with the Nyquist cut (crosses; the lead-plus-notch architecture $\mathrm{D}_N$ in place of D) and for the post-hoc no-cut arm (squares\rev{; A, B and C}). (a) All oscillatory modes on the principal branch. (b) Modes below 2\,kHz.}
+\label{fig:holdout}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{F10_convergence}
+\caption{Best objective so far against evaluations for the ten seeds of each architecture (sampled-data objective). The two basins of architectures A and B are visible as the two plateau levels.}
+\label{fig:conv}
+\end{figure}
+
+The SSDC branch produces no measurable benefit. With A the strongest SSDC-free architecture by training median (0.387 against 0.362 for C and 0.297 for D), the Hodges--Lehmann shift of the hold-out minimum of B relative to A is $-0.002$ with a bootstrap 95\,\% interval of $[-0.131, +0.002]$; the wide negative bound reflects the two basins rather than an SSDC effect. Restricted to the training delay envelope the shift is $-0.009$ $[-0.021, +0.002]$, and restricted to modes below 100\,Hz, the band in which the SSDC acts, it is $-0.004$ $[-0.013, +0.005]$. The SSDC gain collapses in the optimisation: $K < 0.06$ in seven of the ten B winners, and the training-selected B design has $K = 0$. Two qualifications apply. The training objective is the global minimum damping, which for every A and B winner is the near-Nyquist mode of the mismatched-gain condition at SCR 1.25 and 300\,$\mu$s, a mode that the SSDC gain, phase and centre frequency cannot influence; the optimiser therefore had no incentive to use the SSDC, and the sub-100\,Hz endpoint is a reported, not an optimised, quantity. The result is a negative result for this SSDC structure under the global metric; it says nothing about an SSDC designed for its own band, which was not attempted.
+
+\subsection{Dependence of the optimum on the objective model}
+\label{sec:objective}
+The designs of the earlier campaign, tuned on the continuous exact-delay objective with the Nyquist cut, and the designs of this paper differ in where they sit in the design space. All 20 A and B winners of the sampled-data objective have the predictor time constant at its lower bound ($T_p \le 52.3\,\mu$s; the predictor remains enabled and its gain is reduced about four-fold), $R_v \approx 0$ in the first basin and $f_c$ between 390 and 500\,Hz, whereas the ten DE winners of architecture A under the continuous-cut objective have $T_p \approx 217\,\mu$s, $R_v \approx 0.49$ and $f_c = 500$\,Hz. The difference is not a property of the DE arm alone: the best-scoring designs of the earlier campaign (three covariance-matrix-adaptation seeds of architecture B, $T_p$ 51--54\,$\mu$s, $g \approx 0.001$) already sit near the same bound, and the post-hoc no-cut arm drives $T_p$ to the bound in all \rev{fifteen seeds of A, B and C (50.0--57.7~$\mu$s)}, with $g$ reduced to \rev{0.015--0.031}. The change is thus a joint re-tuning of $T_p$, $R_v$, $f_c$ and $g$ that any objective which sees the feed-through chain produces, and not a removal of the predictor; setting $T_p = 50\,\mu$s or disabling the predictor in the continuous-cut A design alone makes its 600\,$\mu$s mode worse (0.108 and 0.071 against 0.168).
+
+Fig.~\ref{fig:space} shows the two design sets in the two planes where they differ most. In panel (a) the 20 sampled-objective winners of A and B (circles) occupy a vertical line at $T_p = 50$--$52\,\mu$s, split along it into the two basins (13 at $R_v < 0.05$\,pu, six at 0.43--0.50\,pu, one at 0.25\,pu), whereas the 42 designs of the earlier campaign (crosses; DE, CMA-ES and Nelder--Mead) spread from 51 to 692\,$\mu$s, 36 of them at $T_p \ge 150\,\mu$s and 30 at $R_v > 0.4$\,pu; the three crosses at the bound are the CMA-ES designs of B already mentioned. In panel (b) the circles are confined to $f_c = 386$--$500$\,Hz and $g = 0.12$--$0.19$, whereas 37 of the 42 crosses sit at the $f_c$ bound of 500\,Hz with $g$ anywhere from 0 to 0.47. The two objectives return different regions of a four-dimensional sub-space, not different values of one parameter, and the first basin, which combines the shortest predictor, no virtual resistance, a bandwidth below the bound and a small feed-forward gain, is the region in which the gain of the feed-through chain from the applied voltage back to the next command is smallest; it is this chain whose root the continuous-cut objective does not see.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{F12_design_space}
+\caption{Where the two objectives place the designs of architectures A and B. Circles: the 20 winners tuned on the sampled-data objective. Crosses: the 42 designs of the earlier campaign tuned on the continuous exact-delay objective (DE, covariance-matrix adaptation and Nelder--Mead refinements). (a) Predictor time constant (log scale; lower bound 50\,$\mu$s) against virtual resistance. (b) Current-loop bandwidth against feed-forward gain.}
+\label{fig:space}
+\end{figure}
+
+Table~\ref{tab:matched} gives the matched DE-against-DE comparison architecture by architecture\rev{, in two groups: the strictly matched architectures A, B and C, on which the claim rests, and the fourth row, D against $\mathrm{D}_N$, which compares two different structures tuned on two different objectives and is kept for completeness only}. Under the sampled map the ten continuous-objective seeds of every architecture have a median hold-out minimum of 0.088--0.090 and the ten sampled-objective seeds 0.222--0.298; the Hodges--Lehmann shift is $+0.209$ $[+0.173, +0.212]$ for A, $+0.170$ $[+0.066, +0.211]$ for B, $+0.137$ $[+0.095, +0.176]$ for C and $+0.145$ $[+0.128, +0.163]$ for D against $\mathrm{D}_N$, every interval excluding zero by more than the 0.025 threshold\rev{; the last figure mixes the effect of the objective with that of the architecture and is not used in any conclusion about model fidelity}. The same comparison under the continuous exact-delay metric, i.e. scored with the model that the continuous arm was tuned on, gives $+0.160$ $[+0.127, +0.164]$, $+0.115$ $[+0.017, +0.162]$ and $+0.105$ $[+0.057, +0.130]$ for A, B and C: the sampled-objective designs are better on the hold-out even by the other objective's own measure. The lower bound for B is the smallest because the sampled-objective B seeds split between the two basins. This is the comparison on which the claim of Section~\ref{sec:intro} rests; everything that follows widens it to the secondary set. Table~\ref{tab:sets} and Fig.~\ref{fig:cross} compare the three design sets on the hold-out under the three metrics. Under the sampled map the 58 feasible continuous-cut designs have a median hold-out minimum of 0.088 (0.065--0.186), the 40 sampled-objective designs 0.246 (0.126--0.301; 0.30 for the first basin) and the \rev{fifteen} no-cut designs \rev{0.205 (0.142--0.217; medians 0.212, 0.205 and 0.184 for A, B and C)}. Restricted to modes below 2\,kHz the medians are 0.165, 0.246 and 0.252, and the ranges overlap: the second-basin sampled-objective designs (0.13--0.26) are no better than the continuous-cut designs (0.14--0.28). Within the training delay envelope the medians are 0.233 against 0.348. The modulus of the slowest oscillatory mode, which is the 7--10\,Hz PLL mode bounded by the 30\,Hz bandwidth constraint, is unchanged (0.9932 against 0.9945). The gain is therefore a gain in the minimum damping ratio, concentrated on the near-Nyquist branch and, for the first basin, present below 2\,kHz as well; it is not a gain in the settling time of the dominant mode.
+The four rows of Table~\ref{tab:sets} are four ways of asking how robust a design set is, and they do not agree: the global metric separates the sets most, the 2\,kHz-restricted metric halves the separation, the within-envelope metric keeps a separation of 0.11 in the medians, and the slowest-mode modulus shows no difference, which rules out the reading that the sampled objective produces faster converters.
+
+\input{tab_sets}
+\input{tab_matched}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figO3_cross_model}
+\caption{Hold-out minimum damping ratio of 94 designs under the original Pad\'e in-band objective (left) and the continuous exact-delay objective with the Nyquist cut (right) against the sampled-data map. Crosses: designs tuned on the continuous objective; circles: designs tuned on the sampled-data objective.}
+\label{fig:cross}
+\end{figure}
+
+Fig.~\ref{fig:cross} places all 94 designs on two scatter plots whose vertical axis is the hold-out minimum under the sampled map and whose horizontal axis is the same quantity under one of the two continuous metrics. The left panel, against the original Pad\'e in-band objective, shows two separate clouds with no common trend: the bulk of the continuous-objective designs (crosses) are rated 0.40--0.52 by the Pad\'e metric and 0.07--0.10 by the sampled map, and the sampled-objective designs (circles) are rated 0.12--0.35 by the Pad\'e metric and 0.13--0.30 by the sampled map, so that the metric which rates a design highest is the one under which it is actually worst. Within the circles alone the relation is monotone, which is why the Pad\'e metric is not simply noise; it is the comparison across the two regions of the design space that it gets wrong. The right panel, against the continuous exact-delay objective with the Nyquist cut, shows a single band close to the diagonal that contains both sets in their correct order. The band is not centred on the diagonal, and the offset has a sign that depends on the set: for the continuous-objective designs the cut metric is above the sampled value by 0.013 to 0.075 (median 0.043), because the branch it omits is their least-damped one, whereas for the sampled-objective designs the two metrics agree within $-0.028$ to $+0.015$ (median $+0.004$), because their near-Nyquist branch is damped above the modes that both metrics see. The same comparison therefore shows that the continuous exact-delay model is not inaccurate in general. Over the 94 designs the Kendall rank correlation between the hold-out scores of the continuous-cut objective and the sampled map is 0.91, with no pair of continuous-cut designs reversed by more than 0.025 under both metrics; the continuous model ranks existing designs correctly and over-rates only those whose least-damped mode lies on the branch it omits, by at most 0.08. The original Pad\'e-based objective of the project's first phases, by contrast, correlates with the sampled map at $-0.20$ ($-0.31$ over the 88 natively feasible designs), with 2\,069 of 4\,371 pairs reversed by more than 0.025, and it rates the continuous-cut designs (median 0.439) far above the sampled-objective designs (0.265). A truncated rational delay approximation is the one representation among the three that is unsafe for ranking. Feasibility is itself model-dependent: six of the 30 sampled-objective designs violate the 30\,Hz PLL-bandwidth constraint by about 4\,\% when re-evaluated on the continuous model, and seven of the 58 continuous-cut designs violate it on the sampled map, because both optimisers push that constraint to its boundary.
+
+\subsection{Optimiser and sampling-frequency transfer}
+\label{sec:posthoc}
+Table~\ref{tab:posthoc} reports the two arms added after the pre-submission review. With CMA-ES in place of DE, the five sampled-objective seeds of architecture A reach a hold-out minimum of 0.302 in four cases and 0.127 in one (the second basin, $R_v = 0.45$), and the five seeds of B reach 0.270--0.302; against the natively feasible CMA-ES seeds of the earlier campaign (eight of ten for A, seven of ten for B; the others are unstable on the hold-out), the shifts are $+0.213$ $[+0.055, +0.226]$ and $+0.141$ $[+0.107, +0.209]$, and all ten winners have $T_p$ within 7\,$\mu$s of the lower bound. The objective-model effect is therefore not a property of differential evolution. At a switching and sampling frequency of 10\,kHz, with the same bounds, training conditions and budget, the five sampled-objective winners of each architecture again sit at $T_p = 50$--$52\,\mu$s with $R_v \le 0.05$\,pu, $f_c$ 363--471\,Hz and $g$ 0.09--0.12, i.e. in the first basin of Fig.~\ref{fig:space}; their hold-out minimum is 0.213 (A) and 0.209 (B) against 0.107 and 0.106 for the continuous-objective DE designs re-scored on the 10\,kHz map, shifts of $+0.106$ $[+0.093, +0.108]$ and $+0.098$ $[+0.074, +0.107]$, with the limiting condition again at SCR 1.1 and 600\,$\mu$s on a 4.4\,kHz mode close to the new Nyquist frequency. The 5\,kHz winners re-scored at 10\,kHz reach 0.197 and 0.193, within 0.016 of the 10\,kHz-tuned designs, so the design region found at 5\,kHz transfers to 10\,kHz almost unchanged, while the continuous-objective designs do not. The absolute damping levels are lower at 10\,kHz because the same hold-out delays now span up to six samples; the ordering, the basin and the limiting branch are the same. \rev{Both hypotheses, fixed in the change log before the runs, are met.}
+
+\rev{Two further arms were added for this revision and declared in the same change log before they were run (Table~\ref{tab:revision}). The seed-matched arm removes the last difference between the two campaigns for architecture A: the continuous exact-delay objective with the Nyquist cut was run again, with the optimiser, bounds, training set, constraints and budget unchanged, using the first five seeds of the sampled arm (6001--6005). Its five winners sit where the 3001--3010 seeds of the earlier campaign sat, at $T_p = 217$--$275$~$\mu$s, $R_v = 0.36$--$0.50$\,pu and $f_c = 490$--$500$\,Hz, with hold-out minima of 0.072--0.088 under the sampled map and 0.108--0.132 under their own metric. Against the five sampled-arm winners of the same seeds the shift is $+0.210$ $[+0.107, +0.218]$ under the sampled map and $+0.160$ $[+0.073, +0.176]$ under the continuous-cut metric, and the five seed-paired differences are all positive, $+0.091$ to $+0.218$, the smallest being seed 6005, whose sampled-arm run is in the second basin. With the seeds matched, the two arms differ in the objective only, and the design region and the hold-out difference are unchanged from Table~\ref{tab:matched}. The no-cut arm, previously run for A only, was extended to B and C with the same protocol (last rows of Table~\ref{tab:revision}). Its fifteen winners all sit at the predictor bound ($T_p$ 50.0--57.7~$\mu$s) with the feed-forward gain reduced to 0.015--0.031 and $R_v$ anywhere between 0 and 0.5\,pu, and their hold-out minima are 0.142--0.217 for A, 0.162--0.211 for B and 0.165--0.212 for C (medians 0.212, 0.205 and 0.184), against 0.088--0.090 for the cut objective and 0.222--0.298 for the sampled objective; in eight of the ten B and C winners the limiting condition is the near-Nyquist branch at SCR 5 and 500~$\mu$s (2\,462--2\,472\,Hz). The hypothesis fixed before the runs, that the no-cut winners would sit at the bound and within 0.05 of the sampled-objective winners, is met in its first part for all fifteen and in its second part for C only (median differences 0.086, 0.065 and 0.038 for A, B and C; the shift intervals for B and C include zero because the sampled-arm seeds split between two basins). The attribution is therefore the same for the three strictly matched architectures: seeing the feed-through chain at all, which the no-cut continuous objective does, moves the optimum to the right region and recovers most of the gain; placing the chain root at the right frequency, which only the sampled map does, accounts for the remaining 0.03--0.09.}
+
+\input{tab_posthoc}
+\input{tab_revision}
+
+\subsection{Mechanism: the near-Nyquist branch}
+\label{sec:mechanism}
+Fig.~\ref{fig:cont} follows the modes of the continuous-cut A design at SCR 5 as the delay is varied in 10\,$\mu$s steps, with the exact roots of the continuous model overlaid. The continuous model has a chain of roots above the Nyquist frequency (2.85--2.92\,kHz at 500\,$\mu$s, $\zeta$ 0.133--0.139), the neutral chain created by the predictor-plus-feed-forward feed-through through the delay. In the sampled map this chain continues as a single pair that the discrete controller places at 2\,467\,Hz with $\zeta = 0.089$ at 500\,$\mu$s, that reaches the negative real axis (the Nyquist line) near 525\,$\mu$s, splits into two real negative eigenvalues, and re-emerges as two complex pairs that move down from 2.3\,kHz to 1.8\,kHz between 550 and 700\,$\mu$s. The identity of the branches is established in two ways: by continuation in the delay, and by continuation in the sampling period, which shows that the 2\,467\,Hz sampled mode converges to the 2\,850\,Hz continuous root (relative distance 0.147 at $T_s = 200\,\mu$s, 0.011 at 25\,$\mu$s) and that the 1.96--1.97\,kHz pairs at 600\,$\mu$s converge to the 2.41\,kHz continuous root (0.183 to 0.019). The continuous root at 2.85\,kHz is thus not a folded image at $f_s - f$ (which would be 2.15\,kHz) but the same branch pulled below the Nyquist frequency and de-damped by the discrete controller. No branch other than the principal one was needed: every sampled mode continues to a continuous root below 3\,kHz, so aliasing of the averaged system's own modes is not the mechanism.
+
+The left panel of Fig.~\ref{fig:cont} maps the principal-branch spectrum against delay, each sampled mode drawn at its frequency and coloured by damping ratio from dark (0) to light (0.5 and above), each continuous exact-delay root as a cross. Four families can be followed: well-damped modes descending from 1.8 to 1.2\,kHz with no lightly damped counterpart; a family descending from 1.0--1.3\,kHz to 350--450\,Hz that darkens to $\zeta$ 0.1--0.2 above 550\,$\mu$s, with the continuous roots lying on it at every delay; real or very-low-frequency modes along the bottom axis; and the chain branch, which runs just below the 2.5\,kHz Nyquist line, darkens from about 0.3 at 350\,$\mu$s to 0.09 at 500\,$\mu$s as it approaches the line, touches it between 500 and 550\,$\mu$s, and leaves it as two pairs descending to 2.1 and 1.8\,kHz by 700\,$\mu$s while their damping recovers. The continuous roots of this family are the crosses above the Nyquist line at 2.85--3.2\,kHz: the continuous model places the chain above the line, where the cut objective cannot see it, while the digital controller pulls the same branch below the line and de-damps it. The right panel reduces this to the minimum damping ratio: 0.30 at 300\,$\mu$s, a maximum of 0.38 at 350\,$\mu$s, an almost linear fall to 0.088 at 500\,$\mu$s, a jump back to 0.22 at 550\,$\mu$s when the branch splits into two better-damped pairs, and a slower fall to 0.07 at 700\,$\mu$s as the second family takes over. The squares are the twin's identified damping ratios: at 600 and 700\,$\mu$s they bracket the curve (0.16, 0.20, 0.25 against 0.17; 0.06, 0.09, 0.14 against 0.07), the lowest square being the limiting mode; at 500\,$\mu$s the square lies at 0.22 because the twin record of design A at that delay did not resolve the near-Nyquist mode, whose 0.088 was confirmed for the equivalent design B of the earlier campaign (Section~\ref{sec:verification}). The non-monotonic curve is the practical content: a delay margin read at 350 or 550\,$\mu$s would overstate the robustness at 500\,$\mu$s by a factor of three to four, and a continuous model that places the chain above the Nyquist frequency produces no such curve at all.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figO1_delay_continuation}
+\caption{Delay continuation for the continuous-cut A design at SCR 5. Left: sampled-map modes (frequency on the principal branch, coloured by damping ratio) with the continuous exact-delay roots (crosses) and the Nyquist frequency (dashed). Right: minimum damping ratio of the sampled map against delay, with values identified from the averaged twin (squares).}
+\label{fig:cont}
+\end{figure}
+
+This explains the two failure modes of the continuous objective. With the Nyquist cut, the chain is excluded from the objective as a property of the continuous idealisation and the design is rated at 0.52 on training, against 0.09 on the sampled map and 0.088 in the twin; the objective is blind to the branch and the optimiser is free to raise $T_p$ and $R_v$ into the region where that branch is poorly damped. Without the cut, the chain is counted at its continuous frequency and damping: for the sampled-objective design A the no-cut objective gives 0.193 against 0.394 (over-pessimistic), while for its own five optima it gives 0.266--0.318 against sampled values of 0.227--0.275 (over-optimistic by about 0.04). The sign of the error is design-dependent; what is common is that the frequency and damping of the branch are those of the continuous idealisation, not of the digital controller, and only the sampled map agrees with the averaged twin in every tested case.
+
+At 600\,$\mu$s the discrepancy between the continuous and the sampled model that motivated this study is one of branch identity rather than numerics. The continuous model's least-damped root (2.41\,kHz, 0.133) corresponds to the well-damped 1.96\,kHz sampled pairs (0.20), while the least-damped sampled mode is a different branch at 479\,Hz (0.168) that the continuous model also has (480\,Hz) but with $\zeta = 0.242$; the twin confirms 484\,Hz at 0.160. The period-averaged measurement is part of this picture: replacing the average by an instantaneous sample leaves the 500\,$\mu$s near-Nyquist mode unchanged (0.0889 against 0.0888) but lowers the 479\,Hz and 1.83\,kHz modes at 600\,$\mu$s to $\zeta$ 0.035 and 0.051, which the twin reproduces (0.032 and 0.050). The averaging filter is therefore worth $+0.13$ in damping at 600\,$\mu$s and nothing at 500\,$\mu$s; a model that omits it, as all continuous models and the project's earlier zero-order-hold discretisation of the continuous model did, is wrong in a delay-dependent way. The earlier discretisation, which kept the controller continuous and sampled only the actuation path, rated the 500\,$\mu$s mode at 0.153, confirming that the near-Nyquist damping is set by the discrete controller itself.
+
+\subsection{Switching EMT cross-validation}
+\label{sec:emt}
+The switching EMT is run for six training-selected designs (A, B, C and D of this paper, and A and the best B of the earlier campaign) at SCR 1.25 and 5 and $T_{di}$ 300--700\,$\mu$s, with a $10^\circ$ grid-phase step; smaller steps give responses of the order of the modulation ripple. Each switching run with the event is paired with an identical run without it, so that the deterministic ripple can be subtracted. The results are in Table~\ref{tab:emt} and Fig.~\ref{fig:emt}. The one-cycle fundamental phasors of the switching converter before the event agree with the equilibrium of the map within 0.0034\,pu in active and reactive power, voltage and current for 55 of the 56 $L$-filter cases; one case of the D design reaches 0.014\,pu, above the 0.01\,pu tolerance, and is reported as a failed equilibrium check\rev{ (SCR 1.25, 600~$\mu$s; the voltage limiter acts in 0.04\,\% of the samples and the peak current is 1.035\,pu). This is the weakest grid, the design with the largest twin-to-map error, and an operating point where the one-cycle phasors of the switching converter include a modulation-ripple and dc-link contribution that the stiff-dc, ripple-free map does not represent; the offset is therefore read as a limit of the averaged small-signal model at the edge of the operating range, not as a stability disagreement, and the case is stable in both models}; all 56 cases are stable in both the map and the switching converter; the reference current limiter never acts, although the measured peak current of the D design exceeds 1.1\,pu at 600--700\,$\mu$s. The $i_q$ response of the switching converter agrees with that of the averaged twin to a normalised error of 0.04--0.09 (0.115 for the D design), and this error halves each time the integration step is halved (0.078, 0.052 and 0.022 at 50, 100 and 200 sub-steps per period), showing that the switching response converges towards the averaged model. At a switching and sampling frequency of 10\,kHz the map re-evaluated with $T_s = 100\,\mu$s predicts $\zeta_{\min}$ 0.25--0.28 at 4.07--4.33\,kHz and the switching converter agrees with the twin to 0.035--0.048. A 0.3\,pu voltage sag of 100\,ms at SCR 3 is survived by all six designs with recovery of active power within 0.002\,pu.
+
+Fig.~\ref{fig:emt}(a) compares the switching converter and the twin on the $q$-axis voltage command for the continuous-cut A design at SCR 5 and 600\,$\mu$s, the case of Fig.~\ref{fig:verify}(a) at twenty times the step amplitude. The twin response (smooth line) jumps to 0.30\,pu within the first sample, drops to a second peak of 0.21\,pu near 3\,ms, decays through zero at 15\,ms to a minimum of $-0.04$\,pu at 30\,ms and recovers slowly thereafter; this is the same sequence of fast ringing, overshoot and slow tail as at $0.5^\circ$, scaled by the step. The ripple-cancelled switching response follows this envelope at every stage with a superimposed oscillation of about $\pm 0.02$\,pu whose period is 2--3\,ms, i.e. of the order of the 300--600\,Hz band, and which does not visibly decay between 20 and 60\,ms. Panel (b) quantifies this residual by the root-mean-square content of the 300--600\,Hz band in successive 10\,ms windows. The twin's band content falls from $4\times10^{-2}$\,pu in the first window to the numerical floor of $10^{-6}$\,pu by 40\,ms, a decay of four decades, consistent with a damping ratio of 0.16 at 480\,Hz. The switching converter's band content falls from the same initial value to a floor of about $10^{-2}$\,pu by 20\,ms and stays there, fluctuating between $0.8$ and $2\times10^{-2}$\,pu, for the rest of the record; the dashed line, at $4\times10^{-3}$\,pu, is the band content of the identical run without the event. The floor is therefore not the decaying mode but a stationary component that the cancellation leaves behind, and a decay rate fitted to the switching record would measure the floor rather than the mode. Panel (c) shows the normalised error between the switching converter and the twin for the four sampled-objective designs at SCR 5 and 500\,$\mu$s against the number of sub-steps per sampling period: 0.065--0.079 at 50, 0.043--0.053 at 100 and 0.021--0.027 at 200, approximately halving with each doubling for all four designs, so the residual at the campaign resolution of 100 sub-steps is a time-step effect rather than a modelling difference.
+
+Table~\ref{tab:emt} summarises the switching-level checks: equilibrium and stability agreement over the 56 cases; the transient agreement and its time-step convergence; the repetition at 10\,kHz, which tests the map's dependence on $T_s$ rather than a calibration at one frequency; the sag test; the modal agreement at 700\,$\mu$s, the one delay at which both design sets have lightly damped modes resolvable in the record; the statement that no damping ratio is claimed from switching records; and the LCL equilibrium check, passed in 13 of 18 cases, with the two model-stable failures discussed in Section~\ref{sec:fidelity}\rev{; and, added for this revision, the stability-boundary test and the grid-phase ensemble described next}.
+
+\rev{Two switching-level computations were added after review, both declared with their acceptance criteria in the change log before execution. The first asks whether the switching converter loses stability at the delay the map predicts. For the A winners of both arms the smallest unstable delay of the sampled map was found by continuation (Section~\ref{sec:interp}; 810 and 1\,020~$\mu$s for the continuous-arm design at SCR 5 and 3, 1\,000 and 1\,200~$\mu$s for the sampled-arm design), and switching runs with a $10^\circ$ step were made at that delay $-60$, $-20$, $+20$ and $+60$~$\mu$s, recorded for 1.5\,s. On the stable side the 100--400\,Hz content of the record settles at the ripple floor (0.019--0.038\,pu) with the voltage limiter inactive ($\le 0.35$\,\% of the samples); on the unstable side the converter settles within the first 100\,ms into a limiter-bounded limit cycle of 0.16--0.24\,pu with the limiter active in 4--32\,\% of the samples, at 366, 236, 274 and 186\,Hz against 360, 233, 269 and 182\,Hz for the map's first unstable mode. In all four (design, SCR) pairs the transition lies between $-20$ and $+20$~$\mu$s of the prediction, i.e.\ the map locates the switching-level stability boundary to within 0.1 sample, and the boundary of the sampled-arm design lies 190 and 180~$\mu$s beyond that of the continuous-arm design at switching level, as the map predicts. The declared classification rule (growth of the band envelope over the record) proved unusable because the oscillation saturates within the first window; the rule used, amplitude above three times the stable-side floor together with limiter activity above 1\,\%, is recorded in the change log with the reason, and it separates the cases with one intermediate point (sampled-arm design, SCR 3, $+20$~$\mu$s, spectral radius 1.003: limiter active in 1.2\,\% of the samples, intermittent oscillation).}
+
+\rev{The second computation tests whether averaging over the grid phase lowers the ripple floor of Fig.~\ref{fig:emt}(b) far enough to expose the near-Nyquist transient. Ten event times spaced by 2\,ms (ten samples) over one fundamental period were run for the same two designs at SCR 1.1 and 5 and 600~$\mu$s, each paired with its no-event run, and the ten residuals were averaged. The floor falls by a factor of 1.6 to 3.7, close to the $\sqrt{10}$ expected for an incoherent residual, to $8\times10^{-5}$--$4\times10^{-3}$\,pu depending on band and case, which meets the declared threshold of $3\times10^{-3}$\,pu in seven of eight band-and-case combinations. The test is nevertheless uninformative about the near-Nyquist damping, for the reason anticipated when it was declared: the twin's content in the 1.5--2.45\,kHz band falls by three to four decades within the first 10\,ms window (for instance from $2.5\times10^{-3}$ to $7\times10^{-7}$\,pu for the continuous-arm design at SCR 5), because a mode with $\zeta = 0.09$--$0.37$ at 2.2--2.5\,kHz decays within one to four samples, and no decay rate can be fitted to a transient that is over within one window. The switching-level evidence for the near-Nyquist branch is therefore the stability-boundary test above and the convergence of Fig.~\ref{fig:emt}(c), not a measured damping ratio; this is stated as such in Section~\ref{sec:limitations}.}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{F7_emt}
+\caption{Switching EMT against the averaged twin for the continuous-cut A design at SCR 5, $T_{di}=600\,\mu$s, $10^\circ$ step. (a) Ripple-cancelled switching response and twin response of the $q$-axis command. (b) Band-limited (300--600\,Hz) RMS in 10\,ms windows: the twin decays to zero within 20\,ms, the switching converter settles on a stationary floor equal to the no-event ripple floor. (c) Normalised error between switching converter and twin against the number of integration sub-steps per sampling period, four designs at SCR 5, 500\,$\mu$s.}
+\label{fig:emt}
+\end{figure}
+
+\begin{table}[!t]
+\caption{Switching-EMT cross-validation ($L$ filter unless stated).}
+\label{tab:emt}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.40\columnwidth} p{0.14\columnwidth} p{0.40\columnwidth}@{}}
+\toprule
+quantity & tolerance & result \\
+\midrule
+equilibrium $P$, $Q$, $|V|$, $|I|$ (56 cases) & 0.01\,pu & $\le 0.0034$ (one case 0.014) \\
+stability classification & identical & 56/56 \\
+$i_q$ response, switching vs twin & --- & NRMSE 0.04--0.09 (D: 0.115) \\
+time-step convergence (sub-steps 50/100/200) & monotone & 0.078 / 0.052 / 0.022 \\
+10\,kHz switching and sampling & --- & 4/4 stable, NRMSE 0.035--0.048 \\
+0.3\,pu sag, 100\,ms, SCR 3 & recovery & 6/6, peak current 1.14--1.22\,pu \\
+twin modes vs map, SCR 5 / 700\,$\mu$s & 5\,\%, 0.03 & 285--304\,Hz: 0.18--0.24 vs 0.17--0.23; 424--428\,Hz: 0.056--0.063 vs 0.060--0.063 \\
+damping from the switching record & --- & not identifiable (stationary ripple content\rev{; grid-phase ensemble of 10 lowers the floor by 1.6--3.7 but the transient is over within one window}) \\
+\rev{stability boundary, switching vs map (A winners of both arms, SCR 3 and 5)} & \rev{$\pm 60$~$\mu$s} & \rev{transition within $\pm 20$~$\mu$s (0.1 sample) in 4/4; limit-cycle frequency within 2\,\% of the map's first unstable mode} \\
+LCL designs: equilibrium reached & 0.04\,pu & 13/18 (two model-stable cases not reached) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Two limits of this validation are stated explicitly. First, the ripple cancellation does not remove everything: the switching converter carries a stationary 300--600\,Hz content, of the order of 1\,\% of the response, that depends on the operating point and does not decay (Fig.~\ref{fig:emt}(b)); it is attributed to switching-ripple components aliased by the valley sampling, which neither the map nor the twin represents. As a consequence the damping of individual modes cannot be identified from the switching records, and the damping values of this paper are validated against the averaged twin only. Second, the ordering of the two design sets by the twin is established at 700\,$\mu$s, outside the hold-out range: there the twin identifies 285--304\,Hz modes with $\zeta$ 0.18--0.24 for the sampled-objective designs and 424--428\,Hz modes with $\zeta$ 0.056--0.063 for the continuous-cut designs, in agreement with the map; at 600\,$\mu$s the twin confirms the continuous-cut A design at 0.160, and the near-Nyquist mode of that design at 500\,$\mu$s was resolved for the equivalent B design only.
+
+\subsection{External benchmark}
+\label{sec:benchmark}
+No published benchmark covers the PLL--predictor--feed-forward configuration studied here. The LCL, grid-current-feedback and delay part of the map was therefore tested against the grid-current-feedback study of Wang, Blaabjerg and Loh \cite{wang2014analysis,wang2016gridcurrent}, whose parameters are published in full ($L_1 = 1.8$\,mH, $L_2 = 1$\,mH, $L_g = 0.8$\,mH, 400\,V, 10\,kHz sampling and switching, proportional--resonant gains 16/600, 12/600 and 9/600 for $C_f = 4.7$, 9.4 and 14.1\,$\mu$F) and which reports, for the undamped loop, one stable case confirmed by experiment, one unstable case stated in the text and one unstable case from the authors' $z$-domain analysis, together with the analytical condition that the loop is stable without damping only if $\omega_{res} > \omega_s/6$. With the project's assumptions stated and not tuned (the $dq$ PI equivalent of the $\alpha\beta$ resonant controller, inductor resistances at the project's $R/X$, the project's 10.5\,Hz PLL, the operating point at the end of the published current step, no predictor and no feed-forward), the map reproduces the published classification of all three cases (and of a fourth value printed inconsistently in the paper's parameter table). The stability boundary in $\omega_{res}/\omega_s$ against the proportional gain, Fig.~\ref{fig:wang}, lies at 0.219 for $k_p = 16$ and converges to 0.1665 as $k_p \to 0$ once the project's decoupling term, which the paper's single-loop controller does not have, is removed, against the analytical 0.1667. A first mapping that retained the decoupling term did not converge; the correction was identified by an internal review and is reported as such.
+
+Fig.~\ref{fig:wang} shows the three successive mappings against the analytical boundary. The first mapping (upper curve) is not monotone in the proportional gain: it starts at 0.236 for $k_p = 1$, falls to a minimum of 0.190 near $k_p = 6$ and rises again to 0.216 at $k_p = 16$. A boundary that moves away from $\omega_s/6$ as $k_p \to 0$ cannot be the boundary of the benchmark loop, whose analytical limit is independent of the gain in that direction, and this shape is what identified the cross-coupling decoupling term, present in the project's $dq$ controller but absent from the single-loop resonant controller of the benchmark, as a foreign element. With the decoupling removed (middle curve) the boundary becomes monotone, from 0.155 at $k_p = 0.5$ to 0.219 at $k_p = 16$; the low-gain value lies slightly below $\omega_s/6$ because the integral action of the $dq$ PI equivalent still differs from a pure proportional loop at low frequency. With the loop reduced to its proportional part (lower curve at low gain), the boundary is 0.1665 at $k_p = 0.5$ against the analytical 0.1667, and it coincides with the previous curve above $k_p \approx 9$, where the proportional term dominates. The convergence of the mapped boundary to the published limit as the mapped controller is reduced to the published one, with the residual at the fourth decimal place, is the strongest external check available for this part of the model. It should be stated again that the benchmark exercises the LCL plant, the grid-current feedback and the delay representation of the map, and not the PLL, the predictor or the feed-forward, for which no published $z$-domain benchmark with complete parameters was found.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figO6_wang_benchmark}
+\caption{Stability boundary $\omega_{res}/\omega_s$ of the undamped grid-current loop against the proportional gain for the benchmark of \cite{wang2014analysis}: first mapping (decoupling term retained), decoupling removed, and decoupling removed with a proportional-only loop, against the analytical $\omega_s/6$.}
+\label{fig:wang}
+\end{figure}
+
+% ============================================================================
+\section{Discussion: Model Fidelity, Controller Rankings and Limitations}
+\label{sec:discussion}
+
+\subsection{Filter dynamics and active damping}
+\label{sec:fidelity}
+The sampled map extends without change to the shunt-capacitor and LCL plants, and the fidelity question can be asked for the filter as well as for the delay. Every $L$-filter-tuned design, from either objective, is unstable on the capacitor and LCL plants: the sampled-objective A design is stable in 12, 9 and 16 of the 28 training conditions on the capacitor, the undamped LCL and the passively damped LCL plant, the continuous-cut A design in 4, 0 and 0. Re-tuning on those plants with the same protocol (five seeds, 2\,000 evaluations, $f_c$ bound lowered to 20\,Hz) finds no feasible design without active damping: all 15 runs on the three plants are unstable in 5--10 of the 28 training conditions, the filter resonance at 950--1\,100\,Hz being the unstable mode, and passive damping with $R_d = 0.3$\,pu extends the stable delay only to 400\,$\mu$s. Capacitor-current feedback, $v_{\mathrm{cmd}} \leftarrow v_{\mathrm{cmd}} - K_{ad}\,i_c$ with $i_c$ sampled at the carrier valley and passed through the same computation delay and modulation as the current controller, gives 28 of 28 stable training conditions in nine of ten runs (converter-side current control with $K_{ad} = -1.0$ to $-1.05$\,pu, and grid-side current control with $K_{ad} = -0.7$ to $-0.9$\,pu), hold-out stability in 169--183 of 192 conditions, and a largest stable delay of 450--500\,$\mu$s at SCR 5; all active-damping designs are unstable at 550--600\,$\mu$s at 1.0--1.07\,kHz. This is the delay-dependent limit of capacitor-current damping with the resonance close to $f_s/6$ \cite{parker2014regions,wang2014design,wang2015virtualrc,wang2016delaydependent}, reproduced rather than discovered. For converter-current control the undamped-stable region lies below $f_{crit} = 1/(4T_d)$, which is 555\,Hz for the longest training delay and therefore below the resonance; this is why the undamped converter-current designs fail inside the training envelope and recover when the delay is halved. Variations of $\pm 30$\,\% in the capacitor and in the grid-side inductance change the number of stable hold-out grid cases of the best active-damping design from 45 of 54 to 36--45 and leave the conclusions unchanged. The switching EMT confirms the active-damping designs at 300\,$\mu$s for SCR 3 and 5 and at 500\,$\mu$s for SCR 3 and 5; at SCR 1.25 the equilibria are reached within 0.02--0.035\,pu at 300\,$\mu$s, and in two cases (the passively damped design at 300\,$\mu$s and the grid-side active-damping design at 500\,$\mu$s) the EMT settles in a voltage-limited state that is not the modelled equilibrium, a large-signal discrepancy that the small-signal map cannot address. The SSDC variants on the LCL plant were not run, by the stop rule, so whether an SSDC adds anything after active damping is not answered here.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{F8_fidelity}
+\caption{Model fidelity on the capacitor and LCL plants. (a) Training objective of the re-tuned designs with and without active damping (AD), five seeds each. (b) Largest stable delay at SCR 5. (c) Number of stable training conditions (of 28) under one-at-a-time ablations for the sampled-objective $L$-filter design and four LCL designs.}
+\label{fig:fidelity}
+\end{figure}
+
+Fig.~\ref{fig:fidelity}(a) shows the training objective of the five seeds of each re-tuning run on the capacitive plants. Without active damping every seed ends between $-1.0$ and $-1.13$, i.e. with at least one training condition unstable, and the seeds of each run are tightly grouped, so the result is a property of the plant and not of the search; the two active-damping runs end at $+0.04$ to $+0.09$ (converter-side sensing, one seed at $-1.05$) and $+0.08$ to $+0.09$ (grid-side sensing), small positive values that reflect the delay-limited nature of capacitor-current damping. Panel (b) converts the best designs into a delay margin on the SCR 5 row: 300\,$\mu$s undamped, 350\,$\mu$s with the shunt capacitor, 400\,$\mu$s passively damped, 450--500\,$\mu$s with active damping, against the longest training delay of 450\,$\mu$s (dashed). Panel (c) is the attribution matrix, one design per column, one modification per row with the design's parameters left unchanged, and the number of stable training conditions (of 28) in each cell; it is read column by column for the robustness of a design and row by row for the importance of an element.
+
+The rows of Fig.~\ref{fig:fidelity}(c) support the following attribution on the 28 training conditions. The filter capacitance and its resonance dominate: the $L$-filter design keeps 12, 9 and 16 conditions on the shunt-capacitor, undamped-LCL and passively damped plants, and the LCL designs keep all 28 or lose 8--9 when moved to the $L$ plant, so no design transfers between the $L$ and the capacitive plants in either direction. The digital delay is second: halving the delay restores all 28 conditions for every undamped LCL design, and the active-damping designs fail above 450--550\,$\mu$s. The PCC-voltage feed-forward, at $g \approx 0.85$--$1.0$ in every capacitive-plant design against 0.12--0.19 on the $L$ plant, is third: removing it leaves 0, 3, 0 and 0 stable conditions for the four LCL designs, including those with active damping, so that on these plants the near-unity voltage feed-forward is itself the principal damping path, the grid-voltage-feed-forward damping of \cite{wang2016gridcurrent,lu2018benchmarking}, and the capacitor-current feedback is what extends the delay margin to the training envelope; on the $L$ plant the same removal costs nothing in stability and 0.13 in the training objective. The period-averaged measurement is fourth: replacing it by an instantaneous sample leaves the sampled-objective $L$-filter design stable in all 28 conditions but reduces its training objective from 0.39 to 0.14, destabilises the continuous-cut $L$-filter design of the earlier campaign in 9 of 28 conditions (not shown in the matrix), and costs the two active-damping designs 8 and 6 conditions; its omission from a model is therefore a stability matter on some designs and a damping matter on all. Removing the active damping from the two designs that have it leaves 11 conditions each, which is fewer than the 18 of the undamped design tuned without it, because the active-damping designs were tuned with a feed-forward and a bandwidth that rely on it. The current-sensor location matters only with active damping, whose gain is configuration-specific (15 conditions when the converter-side design is run with the grid-side sensor, 27 in the opposite case); halving the PLL gains or stiffening the grid to SCR 10 changes damping but not stability for the $L$ and active-damping designs and changes the count of the undamped LCL designs by at most two; and the predictor and the virtual resistance are minor on every plant except through the near-Nyquist branch discussed in Section~\ref{sec:mechanism}, the passively damped LCL design even gaining three conditions without the predictor. The SSDC is not a factor in any row.
+
+\subsection{Attribution}
+\label{sec:attribution}
+The ordering that emerges from the attribution matrix is: filter capacitance and resonance first, digital delay second, voltage feed-forward third, measurement averaging fourth, with sensor location conditional on active damping and the remaining elements minor. It is the ordering of the effects that a stability model must represent correctly if it is to rank controllers for these plants. It is consistent with the delay analysis of Section~\ref{sec:mechanism} in that the two elements specific to the digital implementation, the delay and the measurement averaging, enter at the second and fourth positions, above the controller parameters that tuning studies usually vary.
+
+\subsection{What the ranking results mean for tuning practice}
+Three statements follow from Sections~\ref{sec:objective}--\ref{sec:mechanism}, and they should be kept apart. First, an exact-delay continuous model ranks existing designs in the same order as the sampled map and is adequate for comparing candidates whose near-Nyquist branch is already well damped. Second, the same model is not adequate as an \emph{optimisation objective} for a controller that contains a feed-through through the delay, because the optimiser will move into the region where the model's treatment of that branch is wrong, in whichever direction the truncation makes it wrong; the designs it returns are worse on unseen delays by 0.1--0.2 in minimum damping ratio under both the sampled and the continuous metric. Third, a rational (Pad\'e) delay approximation with in-band truncation is unsafe even for ranking. These are statements about one converter class, one switching frequency and one optimiser, and about an objective built on the minimum damping ratio; whether a settling-time objective would show the same sensitivity has not been tested.
+
+For a practitioner who tunes a digitally controlled converter by optimisation, the results translate into four checks that cost little relative to the optimisation itself: the stability model inside the objective should contain the sampling, the delay as an exact number of samples and the measurement filter as implemented, since the averaging alone changes the limiting damping by 0.13 at one delay and by nothing at another; the hold-out set should extend beyond the training set in the delay direction, since 35 of the 40 designs find their worst case there; the result should be reported on more than one modal metric, as in Table~\ref{tab:sets}, because a damping ratio of 0.3 on a mode that decays in one sample and on a 300\,Hz mode are different engineering quantities; and a candidate design should be continued in the delay before acceptance, since the right panel of Fig.~\ref{fig:cont} costs about forty map evaluations and reveals a non-monotonic margin that no single-delay evaluation can.
+
+\rev{\subsection{Optimisation variability and repeatability}}
+\rev{The two basins of Section~\ref{sec:results} bear on the repeatability of the selected parameters. Of the 20 A and B seeds tuned on the sampled objective, 13 (eight A, five B) end in the first basin, $R_v < 0.05$\,pu, $T_p$ within 1~$\mu$s of its bound, $f_c$ 386--500\,Hz and $g$ 0.12--0.14, with hold-out minima of 0.26--0.30; the other seven end at $R_v = 0.25$--$0.50$\,pu with $g$ up to 0.19 and hold-out minima of 0.13--0.24. The two basins are distinguished by one parameter, the virtual resistance, and are separated in hold-out robustness by about 0.1, so a single optimisation run has a probability of roughly one in three of returning the weaker design. The CMA-ES arm shows the same split (four of five A seeds in the first basin). For a practitioner this means that the parameters of the first basin are repeatable across seeds and optimisers to within the ranges just quoted, that the training objective of the first-basin seeds is higher by only 0.02 to 0.05, so that selecting the best of several seeds by training objective does land in the first basin but understates by a factor of two to five how much the basins differ in robustness, which only the hold-out set reveals, and that five seeds are a minimum for this problem. The plateau criterion (Table~\ref{tab:runs}) is met by 5, 8, 3 and 8 of the ten seeds of A, B, C and D, so part of the spread within each basin is unconverged search rather than a property of the landscape; a larger budget could move individual seeds but, since both basins contain plateaued seeds, would not remove the split.}
+
+\rev{\subsection{Engineering interpretation of the near-Nyquist damping gain}}
+\rev{\label{sec:interp}}
+\rev{The headline gain of Table~\ref{tab:matched} is a gain in the damping ratio of the least-damped mode, concentrated on the near-Nyquist branch, while the decay of the dominant low-frequency mode and hence the settling time are unchanged. To state what this gain buys in engineering terms, two further quantities were computed for the 80 DE winners of both arms with the sampled map, both declared in the change log before they were run. The first is the smallest computation delay at which the design loses stability, found by continuation in $T_{di}$ in 10~$\mu$s steps from 100 to 1\,500~$\mu$s at six short-circuit ratios (Table~\ref{tab:margin}). The second is the damping at two corner conditions under $\pm 20$\,\% drift of the grid inductance, the current-loop gain and the filter inductance.}
+
+\rev{Three results follow. First, the delay-to-instability of the two design sets is close: for architecture A the sampled-objective designs tolerate 100 to 150~$\mu$s more delay at SCR 2 to 5 (Hodges--Lehmann shift $+110$ $[+70, +140]$~$\mu$s at SCR 2 and $+150$ $[+90, +170]$~$\mu$s at SCR 5), for B and C the shift is within the seed spread ($+55$ $[-55, +130]$ and $-40$ $[-150, +20]$~$\mu$s at SCR 2), and below SCR 1.6 both sets remain stable up to the 1\,500~$\mu$s limit of the scan. Second, in every one of the 80 designs the mode that first reaches the unit circle is a low-frequency mode, 144--281\,Hz for the sampled-arm designs and 173--371\,Hz for the continuous-arm designs of A, B and C, and never the near-Nyquist branch. Third, the large difference for D against $\mathrm{D}_N$ (the D designs remain stable to 1\,500~$\mu$s at SCR 2--5 in most seeds, $\mathrm{D}_N$ to 825--1\,320~$\mu$s) is an effect of the feed-forward filter, i.e.\ of the architecture, and is listed in the table for that reason only.}
+
+\rev{The interpretation is therefore the following. The near-Nyquist damping gain is a gain in the modal margin of the branch that is least damped \emph{inside} the operating and delay range for which the converter is specified; it raises the smallest damping ratio that a disturbance at any of the 183 conditions will excite from about 0.09 to 0.22--0.30, which is the quantity a damping-ratio specification or a grid-code oscillation-damping requirement is written against. It is not a gain in the ultimate delay tolerance, which is bounded by a different mode whose delay sensitivity differs little between the two sets, and it is not a gain in settling time. A design office whose specification is written in terms of settling time, or in terms of the largest tolerable delay, would see a difference of at most 150~$\mu$s between the two design sets; one whose specification requires a minimum damping ratio across the delay and grid-strength range would see the difference reported in Table~\ref{tab:matched}. Under drift, the two sets fail in opposite directions: at the training corner (SCR 1.25, 450~$\mu$s) the sampled-arm A designs lose damping when the grid weakens further (0.418 to 0.304 for $+20$\,\% grid inductance, which is SCR 1.04) because their limiting mode is the PLL-band mode on the weakest grid, whereas the continuous-arm designs lose damping when the loop gain or the grid strength rises (0.389 to 0.349 for $+20$\,\% loop gain; 0.163 to 0.078 at SCR 5, 600~$\mu$s) because their limiting mode is the near-Nyquist chain on the strongest grid; no drift case takes any design to instability at either corner.}
+
+\begin{table}[!t]
+\caption{Smallest computation delay (µs) at which the sampled map of each design becomes unstable, continuation in 10~$\mu$s steps up to 1\,500~$\mu$s; median over the DE seeds of each arm that lose stability below 1\,500~$\mu$s, with the number of seeds (of ten) still stable at 1\,500~$\mu$s in parentheses; the shifts quoted in the text treat those seeds as 1\,500~$\mu$s. Sampled arm (S) against continuous-cut arm (C); the D row compares different architectures. Frequency of the first unstable mode in the last column (median, Hz).}
+\label{tab:margin}
+\centering\scriptsize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llcccccc}\hline
+Arch. & arm & SCR 1.3 & 1.6 & 2 & 3 & 5 & $f$ at SCR 5 \\\hline
+A & S & $>$1500 (10) & 1470 (4) & 1355 & 1155 & 955 & 247 \\
+A & C & 1495 (8) & 1385 & 1240 & 1020 & 810 & 371 \\
+B & S & 1430 (8) & 1385 (4) & 1365 & 1150 & 935 & 261 \\
+B & C & 1480 (7) & 1400 (1) & 1250 (1) & 1040 & 820 & 362 \\
+C & S & 1465 (6) & 1410 & 1285 & 1070 & 870 & 281 \\
+C & C & 1500 (9) & 1420 (3) & 1290 & 1065 & 825 & 371 \\
+D & S & $>$1500 (10) & 1470 (9) & 1455 (8) & 1400 (8) & 1415 (6) & 94 \\
+D$_N$ & C & $>$1500 (10) & 1415 (4) & 1320 & 1055 & 825 & 363 \\
+\hline\end{tabular}\end{table}
+
+\subsection{Relation to prior work}
+Table~\ref{tab:prior} sets the present study against the closest prior work along the methodological dimensions that distinguish it: the class of stability model, the treatment of the delay, whether the PLL and a weak grid are in the model, whether the feed-through paths (feed-forward, predictor) and the measurement averaging are represented, whether gains are optimised, whether two model classes are compared on the same design task, and whether an unseen hold-out set is used. \rev{The entries are taken from the full texts, abstracts or dataset records as indicated in the last column; no entry rests on a title alone.} The modelling elements of Section~\ref{sec:sampled} are individually established: hold-equivalent discrete models with the delay as an augmented state \cite{kukkola2015observer}, intersample admittance models with a linearised PLL and a one-sample delay validated above the Nyquist frequency \cite{pirsto2021intersample}, $z$-domain models of LCL inverters \cite{zhang2013smallsignal}, and the use of discrete delay-augmented models as certificates inside metaheuristic tuning \cite{borin2021realimentacao,koch2023robust}. The observation that discrete poles on the negative real axis escape continuous analysis and that predictor mismatch produces half-sampling-frequency oscillation was made for grid-forming converters in \cite{ribeiro2018fulldiscrete}. What was not found in the verified literature is the controlled two-objective comparison of Section~\ref{sec:objective}, the joint SCR-and-fractional-delay training set with a large hold-out, the quantified effect of the period-averaged measurement in a GFL model with PLL and feed-forward, and the chain-root continuation of Section~\ref{sec:mechanism} for this configuration. \rev{These statements were checked by a systematic search of the OpenAlex index (title, abstract and keyword fields, 2005 to 2026) with two queries whose terms and counts are listed in the reproducibility package: grid-connected or grid-following converter terms combined with discrete-time or sampled-data terms and with optimisation-based tuning terms returned 115 records, of which the 50 most relevant were screened and six were found to place a discrete model inside a metaheuristic tuning loop; converter terms combined with discrete and continuous or Pad\'e model terms and with delay, weak-grid or PLL terms returned 54 records, of which four compare the two model classes for a fixed controller. None of the screened records compares two stability-model classes inside the same tuning task, and none scores the tuned designs on an unseen hold-out set in the delay direction. The closest works are the following. Navarro-Patr\'on \emph{et al.} \cite{navarropatron2024discrete,navarropatron2025structured} design a structured state-feedback current controller directly in discrete time for an LCL grid-following converter, with the computation and modulation delay and the PLL uncertainty in the model, by iterative linear-matrix-inequality synthesis with an $H_\infty$ sensitivity bound and a decay-rate constraint, and compare it with a PI controller with decoupling and feed-forward on weak grids; the design is a synthesis, not a tuning of a given PI-and-PLL structure, one model class is used, and no hold-out is reported. Guillam\'on-Ferrer \emph{et al.} \cite{guillamonferrer2026design}, from the same group, analyse in discrete time with a two-sample delay the consequences of the usual $L$-equivalent simplification of the LCL filter for a PI controller with decoupling and PCC-voltage feed-forward over a range of grid impedances and find that the feed-forward worsens the oscillatory behaviour and the $H_\infty$ norm on weak grids, an independent, analysis-only observation that agrees with the attribution of Section~\ref{sec:attribution}. Koch \emph{et al.} \cite{koch2020design} combine LMI-based robust state feedback for an uncertain grid with a genetic algorithm that tunes the design parameters of the LMI problem and validate experimentally; Maccari \emph{et al.} \cite{maccari2014lmi} place the digital delay as an augmented state in a polytopic discrete model with grid-inductance uncertainty and design by LMI pole placement; both use one model class and report no hold-out. Qin \emph{et al.} \cite{qin2025datadriven} tune the current-loop and PLL gains of a grid-following inverter for changing weak grids by particle-swarm optimisation on a detailed circuit model and retune on line with a learned model; the objective is a time-domain one and no small-signal model class is compared. The dataset of Rajak \cite{rajak2026joint} documents a joint design of an LCL filter, a predictor-compensated capacitor-current active-damping loop and a proportional-resonant controller over SCR 3 to infinity and computation delays of 0.5 to 1 sample by particle-swarm and multi-objective evolutionary optimisation on an exact sampled-data model with fractional delay, verified by switching-level simulation; it is the nearest work in modelling and in reproducibility practice, uses one model class, does not include the PLL dynamics in the description, and covers a delay range that ends where the present hold-out begins. What the present paper adds to this body of work is therefore not a controller or a stability result but methodological evidence: the demonstration, under a frozen protocol and on an unseen hold-out, that the model class inside the objective decides the design region and the out-of-sample damping, with the mechanism identified by continuation.}
+
+\begin{table*}[!t]
+\caption{Closest prior work along the methodological dimensions of this study ($\bullet$ present, $\circ$ absent, ? not determinable; text read: \rev{a = abstract or dataset record}, f = full). ``Model vs model'': two model classes compared on the same tuning task.}
+\label{tab:prior}
+\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}p{0.19\textwidth}p{0.16\textwidth}p{0.07\textwidth}p{0.07\textwidth}p{0.07\textwidth}p{0.06\textwidth}p{0.09\textwidth}p{0.12\textwidth}p{0.08\textwidth}c@{}}
+\toprule
+work & stability model & delay & PLL / weak grid & FF / pred. & meas. avg. & optimised gains & model vs model & hold-out & text \\
+\midrule
+Zhang \emph{et al.} 2013 \cite{zhang2013smallsignal} & $z$-domain LCL & $\bullet$ & $\circ$ & $\circ$ & $\circ$ & $\circ$ & cont.\ vs disc.\ analysis & $\circ$ & t \\
+Maccari \emph{et al.} 2014 \cite{maccari2014lmi} & \rev{discrete polytopic, delay as augmented state} & $\bullet$ & $\circ$ & $\circ$ & $\circ$ & LMI pole placement & $\circ$ & $\circ$ & \rev{a} \\
+Kukkola \emph{et al.} 2015 \cite{kukkola2015observer} & hold-equiv.\ state space & $\bullet$ & $\circ$ & $\circ$ & $\circ$ & pole placement & $\circ$ & $\circ$ & f \\
+De Bosio \emph{et al.} 2017 \cite{debosio2017discrete} & discrete LC & $\bullet$ & $\circ$ & Smith pred. & $\circ$ & $\circ$ & $\circ$ & $\circ$ & a \\
+Braga \emph{et al.} 2017 \cite{braga2017robust} & Taylor-discretised + LMI & $\bullet$ & $\circ$ & $\circ$ & $\circ$ & $\circ$ & discretisation vs certificate & $\circ$ & a \\
+Freijedo \emph{et al.} 2017 \cite{freijedo2017rootlocus} & continuous, Pad\'e/ZOH & approx. & $\circ$ & $\circ$ & $\circ$ & direct search & $\circ$ & $\circ$ & f \\
+Ribeiro \emph{et al.} 2018 \cite{ribeiro2018fulldiscrete} & full discrete (grid-forming) & $\bullet$ & $\circ$ & Smith pred. & $\circ$ & $\circ$ & Pad\'e vs discrete analysis & $\circ$ & f \\
+Ebrahimzadeh \emph{et al.} 2019 \cite{ebrahimzadeh2019optimum} & continuous, Pad\'e delay & approx. & ? / $\bullet$ & $\circ$ & $\circ$ & GA & $\circ$ & off-design SCR check & f \\
+Osorio \emph{et al.} 2020 \cite{osorio2020automatic} & continuous, no delay & $\circ$ & $\circ$ & $\circ$ & $\circ$ & PSO + Kharitonov & $\circ$ & $\circ$ & f \\
+Koch \emph{et al.} 2020 \cite{koch2020design} & \rev{discrete, uncertain grid, LMI $H_\infty$} & $\bullet$ & ? / $\bullet$ & $\circ$ & $\circ$ & GA on LMI parameters & $\circ$ & $\circ$ (experimental) & \rev{a} \\
+Pirsto \emph{et al.} 2021 \cite{pirsto2021intersample} & intersample admittance & $\bullet$ & $\bullet$ / $\circ$ & $\circ$ & analog filter & $\circ$ & $\circ$ & $\circ$ & f \\
+Borin \emph{et al.} 2021 \cite{borin2021realimentacao} & discrete + LMI certificate & $\bullet$ & $\circ$ & $\circ$ & $\circ$ & PSO & $\circ$ & $\circ$ & f \\
+Taul \emph{et al.} 2021 \cite{taul2021optimal} & reduced-order large-signal & $\circ$ & $\bullet$ & $\circ$ & $\circ$ & surrogate & $\circ$ & $\circ$ & a \\
+Koch \emph{et al.} 2023 \cite{koch2023robust} & discrete polytopic LMI & $\bullet$ & $\circ$ & $\circ$ & $\circ$ & LMI synthesis & $\circ$ & $\circ$ & a \\
+Navarro-Patr\'on \emph{et al.} 2024/25 \cite{navarropatron2024discrete,navarropatron2025structured} & \rev{direct discrete structured state feedback, LMI} & $\bullet$ & $\bullet$ / $\bullet$ & FF in baseline only & ? & LMI synthesis & $\circ$ & $\circ$ & \rev{a} \\
+\rev{Qin \emph{et al.} 2025 \cite{qin2025datadriven}} & \rev{detailed circuit model, time domain} & \rev{$\bullet$} & \rev{$\bullet$ / $\bullet$} & \rev{$\circ$} & \rev{$\circ$} & \rev{PSO + learned retuning} & \rev{$\circ$} & \rev{on-line grid changes} & \rev{a} \\
+\rev{Rajak 2026 \cite{rajak2026joint}} & \rev{exact sampled-data, LCL + AD + PR} & \rev{$\bullet$ fractional (0.5--1 sample)} & \rev{? / $\bullet$ (SCR $\ge 3$)} & \rev{predictor in AD} & \rev{?} & \rev{PSO, NSGA-II, MOPSO} & \rev{$\circ$} & \rev{Monte Carlo within envelope} & \rev{a (dataset record)} \\
+\rev{Guillam\'on-Ferrer \emph{et al.} 2026 \cite{guillamonferrer2026design}} & \rev{discrete, two-sample delay, $L$ vs LCL} & \rev{$\bullet$} & \rev{$\circ$ / $\bullet$} & \rev{$\bullet$ / $\circ$} & \rev{$\circ$} & \rev{$\circ$} & \rev{simplification vs full (analysis)} & \rev{$\circ$} & \rev{a} \\
+this work & one-sample map, averaged & $\bullet$ fractional & $\bullet$ / $\bullet$ & $\bullet$ / $\bullet$ & $\bullet$ & DE, matched arms & $\bullet$ (3 metrics) & $\bullet$ \rev{(183 distinct)} & --- \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Limitations}
+\label{sec:limitations}
+(i) Damping values are validated against the averaged EMT twin; the switching converter confirms stability, equilibria and transients only, and no hardware validation exists. The damping ratios of this paper are therefore properties of the averaged model, and the claim that the switching converter possesses the same ones rests on the convergence of Fig.~\ref{fig:emt}(c)\rev{ and on the agreement of the switching-level stability boundary and limit-cycle frequency with the map (Section~\ref{sec:emt})}, not on a direct measurement\rev{; a direct measurement of near-Nyquist damping is not possible from records sampled at the controller rate, and would require a hardware or real-time platform with intersample acquisition, which was not available for this study}. (ii) The training delays do not cover the hold-out delays that decide the minimum in 35 of 40 runs; the within-envelope results are weaker in magnitude (0.233 against 0.348 in the set medians), and a reader who requires robustness only inside a known delay range should use the within-envelope figures. (iii) The plateau criterion is met in 5, 8, 3 and 8 of ten DE seeds and two basins exist; the CMA-ES arm reproduces the result with five seeds per architecture, but the comparison between architectures remains one at equal budget, and a larger budget could move the second-basin seeds. (iv) The headline gain is a damping-ratio gain concentrated on the near-Nyquist branch; the decay of the dominant low-frequency mode is unchanged, and an application whose specification is written in terms of settling time would see no difference between the two design sets\rev{; the delay-to-instability differs by at most 150~$\mu$s between the strictly matched sets (Section~\ref{sec:interp})}. (v) Feasibility under the physical constraints is model-dependent at the few-percent level, so a design accepted under one model may marginally violate a constraint under another; the constraint margins should be checked on the model of record before implementation. (vi) The map omits the dc link, which is visible at $10^\circ$ steps on very weak grids (twin-to-map error up to 0.115), and the modulation sidebands; a dc-link voltage loop with a bandwidth comparable to the PLL would require an extended state. (vii) The external benchmark validates the LCL, grid-current and delay part of the map, not the PLL--predictor--feed-forward mechanism, for which the averaged twin is the only independent check. (viii) The results concern one controller family; the 10\,kHz arm of Section~\ref{sec:posthoc} reproduces the design region and the ordering with five seeds, but the EMT cross-validation at 10\,kHz covers four cases only. \rev{(ix) The literature positioning of Section~\ref{sec:discussion} rests on a systematic search of one index (OpenAlex) and on record-level reading; the IEEE conference and journal items of Table~\ref{tab:prior} were read at abstract level, so a controlled model-class comparison buried in the body of a paper whose abstract does not announce it could have been missed.}
+
+% ============================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+For a digitally controlled grid-following converter with a PLL, a delay predictor and PCC-voltage feed-forward, the stability model placed inside a robust tuning objective decides which region of the design space the optimiser returns and how robust the result is on conditions it has not seen. A linearised one-sample map of the averaged converter, with exact plant integration, fractional delay and the period-averaged measurement, agrees with an independently coded averaged EMT model to within 0.044 in normalised error and 0.03 in damping for all 37 lightly damped modes tested, and reproduces a published LCL benchmark\rev{, and the switching converter loses stability within 0.1 sample of the delay at which the map's spectral radius reaches one, at the frequency of the map's first unstable mode}. Tuned on this map, under \rev{an internally frozen protocol} with identical bounds, constraints, training conditions and budget, the four architectures studied reach a median hold-out minimum damping ratio of 0.22--0.30 against 0.09 for the same optimiser run on a continuous exact-delay objective (shifts of $+0.14$ to $+0.21$, and $+0.11$ to $+0.16$ when scored with the continuous model), the gain lying on the near-Nyquist branch and at the delays beyond the training range, with 0.25--0.35 against 0.17 below 2\,kHz for the main basin, and reproduced with CMA-ES and at 10\,kHz; the dominant low-frequency mode decays at the same rate in both. The least-damped mode of the continuous-objective designs is the sampled continuation of a continuous chain root pinned at half the sampling frequency, which the continuous objective either does not see or places at the wrong frequency, and whose damping depends on the measurement averaging in a delay-dependent way. The continuous exact-delay model remains adequate for ranking existing designs; the Pad\'e in-band objective does not. On capacitive and LCL plants no $L$-tuned design survives, active damping is required and delay-limited, and the feed-forward is the main damping path. A supplementary sub-synchronous damping branch gives no benefit on the global metric. The results are model-level results for one converter class; their extension to the switching level and to hardware, and a systematic confirmation of their novelty against the recent discrete-design literature, are the open items.
+
+\section*{Data Availability}
+\rev{The reproducibility package is public. The source code (sampled-data map, objective, optimiser, EMT twin and switching model, verification and analysis scripts), the frozen protocol file with its hash, the complete time-stamped change log including the arms added for this revision, the parameter-provenance tables, all run records including the infeasible evaluations and the optimiser checkpoints, the per-condition hold-out results of every design, the EMT and benchmark results, the figure-to-data manifest and a SHA-256 manifest of every file are in the GitHub repository \url{https://github.com/kenoto99/gfl-model-fidelity-tuning} and archived on Zenodo under \textcolor{red}{DOI 10.5281/zenodo.XXXXXXX [to be minted by the corresponding author before upload]}. The archive hashes are \textcolor{red}{[SHA-256 of the deposited archives]}. A single script (run\_phaseO.sh) regenerates every table and figure of the paper from the run records; the optimisation campaigns themselves take about eight core-hours.}
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+
+% ============================================================
+% AUTHOR BIOGRAPHIES
+% IEEE Access
+% Author order: 1--7
+% Required image files: Author1.png ... Author7.png
+% ============================================================
+
+\begin{IEEEbiography}
+[{\includegraphics[width=1in,height=1.25in,
+clip,keepaspectratio]{A1.png}}]
+{THANANAN CHOOSEANG}
+is with the Department of Electronic Technology,
+Pathum Thani Technical College, Institute of
+Vocational Education Central Region 1,
+Pathum Thani, Thailand.
+
+His research has addressed photovoltaic system
+sizing and placement, coordinated Volt--Var
+control, unified power flow controller (UPFC)
+applications, and particle swarm optimization
+for active distribution networks. His current
+research interests include power-system analysis,
+renewable-energy integration, smart grids,
+energy-storage systems, vehicle-to-grid
+integration, and computational optimization
+for modern electrical power systems.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}
+[{\includegraphics[width=1in,height=1.25in,
+clip,keepaspectratio]{A2.jpg}}]
+{KRITPHON PHANRATTANACHAI}
+(Member, IEEE)
+received the B.Sc. degree in Electrical Industry
+from Phetchabun Rajabhat University, Thailand,
+in 2002, the master's degree in Electrical
+Technology from King Mongkut's University of
+Technology North Bangkok, Thailand, in 2009,
+and the Ph.D. degree in Information Technology
+from the same university in 2019.
+
+He is currently an Assistant Professor with
+the Faculty of Agricultural and Industrial
+Technology, Phetchabun Rajabhat University,
+Thailand, and serves as Director of the
+Research and Development Institute.
+
+His research interests include electrical
+circuit synthesis, modeling and simulation
+of linear and nonlinear systems, the Internet
+of Things, communication networks, and
+computational methods for engineering
+applications.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}
+[{\includegraphics[width=1in,height=1.25in,
+clip,keepaspectratio]{A3.png}}]
+{PRAKASIT PRABPAL}
+received the B.Eng. degree in Electrical
+Engineering from Khon Kaen University,
+Thailand, in 2008, the M.Eng. degree in
+Electrical and Computer Engineering from
+Mahasarakham University, Thailand, in 2011,
+and the D.Eng. degree in Electrical Engineering
+from Rajamangala University of Technology
+Thanyaburi, Thailand, in 2021.
+
+He is currently with the Department of
+Electrical Technology, Udon Thani Technical
+College, Institute of Vocational Education
+Northeastern Region 1, Udon Thani, Thailand.
+
+His research interests include electrical
+power systems, power-system dynamics and
+stability, battery energy-storage systems,
+electric vehicles, vehicle-to-grid integration,
+smart-grid operation, and optimization
+techniques for modern power networks.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}
+[{\includegraphics[width=1in,height=1.25in,
+clip,keepaspectratio]{A4.png}}]
+{SOMCHAT SONASANG}
+(Member, IEEE)
+received the B.Eng. degree in Electronics
+and Telecommunication Engineering from
+Rajamangala University of Technology Isan,
+Nakhon Ratchasima Campus, Thailand, in 2006,
+the M.Eng. degree in Electrical Engineering
+from Khon Kaen University, Thailand, in 2009,
+and the Ph.D. degree in Electrical and
+Computer Engineering from Mahasarakham
+University, Thailand, in 2021.
+
+He is currently an Associate Professor with
+the Faculty of Industrial Technology,
+Nakhon Phanom University, Thailand, and is
+affiliated with the Electrical Elements and
+Wireless Devices Unit (EEWDU).
+
+His research interests include RF and
+microwave circuits, coupled transmission
+lines, microwave sensing, electromagnetic
+material characterization, renewable-energy
+systems, electric vehicles, smart-grid
+applications, and intelligent optimization.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}
+[{\includegraphics[width=1in,height=1.25in,
+clip,keepaspectratio]{A5.png}}]
+{NIWAT ANGKAWISITTPAN}
+(Member, IEEE)
+received the B.Eng. degree (Hons.) in
+Electrical Engineering from Khon Kaen
+University, Thailand, in 1997, the M.Sc.
+degree in Electrical and Computer Engineering
+from Purdue University, USA, in 2003, and
+the Ph.D. degree in Electrical Engineering
+from the University of Massachusetts Lowell,
+USA, in 2009.
+
+He is currently an Associate Professor with
+the Faculty of Engineering, Mahasarakham
+University, Thailand, and is affiliated
+with the Research Unit for Electrical and
+Computer Engineering Technology (RECENT).
+
+His research interests include artificial
+intelligence, machine learning, neural
+networks, image processing, compact RF and
+microwave devices, metamaterial applications,
+and electromagnetic material characterization.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}
+[{\includegraphics[width=1in,height=1.25in,
+clip,keepaspectratio]{A6.png}}]
+{THUNYAPUT KITTIPHOTIKLANG}
+is with the Institute of Vocational Education
+Eastern Region, Rayong, Thailand.
+
+His recent research has addressed the
+integration of electric vehicles and
+battery energy-storage systems into
+distribution networks, including coordinated
+active- and reactive-power control,
+voltage-unbalance mitigation, and intelligent
+control strategies for smart-inverter
+applications. His research interests include
+power-system operation, renewable-energy
+integration, energy-storage control,
+electric-vehicle charging systems, and
+optimization of modern distribution networks.
+\end{IEEEbiography}
+
+% ============================================================
+% Author 7: Krischonme Bhumkittipich
+% ============================================================
+
+\begin{IEEEbiography}
+[{\includegraphics[width=1in,height=1.25in,
+clip,keepaspectratio]{A7.jpg}}]
+{KRISCHONME BHUMKITTIPICH}
+(Senior Member, IEEE)
+received the B.Eng. degree in Electrical
+Power Engineering from Rajamangala University
+of Technology Thanyaburi (RMUTT), Pathum Thani,
+Thailand, in 1997, the M.Eng. degree in
+Electrical Engineering from Chulalongkorn
+University, Bangkok, Thailand, in 2000,
+and the D.Eng. degree in Energy from the
+Asian Institute of Technology (AIT),
+Pathum Thani, Thailand, in 2008.
+
+From 2002 to 2004, he was a Research
+Associate with the Institute for Power
+Electronics and Electrical Drives (ISEA),
+RWTH Aachen University, Aachen, Germany.
+
+He is currently a Professor with the
+Department of Electrical Engineering,
+Faculty of Engineering, Rajamangala
+University of Technology Thanyaburi,
+Pathum Thani, Thailand.
+
+His research interests include electrical
+power systems, power-system dynamics and
+stability, renewable-energy integration,
+electric vehicles, energy-storage systems,
+smart grids, power electronics, energy
+management, and optimization of modern
+power systems.
+\end{IEEEbiography}
+
+
+\EOD
+\end{document}

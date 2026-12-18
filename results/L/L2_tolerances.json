@@ -1,0 +1,15 @@
+{
+  "_declared": "2026-10-09, BEFORE any EMT-vs-dq comparison result was examined (L2B requirement). The only EMT results seen before this declaration were the debugging runs of L2_emt.py with no event (steady-state reached, no comparison metrics computed).",
+  "_reference_model": "K_sim4 (continuous averaged dq model, RK4 dt = 25 us, exact transport delays) with inner delay Tdi = 1.5*Ts, PLL/SSDC delays as in Stage 4; limits on.",
+  "_test_model": "L2_emt.py: three-phase abc switching model, 2-level SPWM at f_sw = 1/Ts, symmetric sampling at the carrier valley, one-sample computation delay, PCC voltage averaged over the previous period, discrete (Tustin/Euler) controller, same limits.",
+  "_windows": "EMT: PLL pre-sync 0.2 s, reference ramp 0.4 s, event at t_e = 1.2 s, simulated to 2.4 s. dq: starts at the analytic equilibrium, event at 0.2 s, simulated to 1.4 s. Pre-event window = 0.2 s before the event; post-event window = 1.2 s after the event; mode-fit window = [t_e + 0.12 s, t_e + 1.1 s].",
+  "equilibrium": {"P_abs_pu": 0.02, "Q_abs_pu": 0.03, "note": "mean of the 1 kHz moving-average EMT P/Q over the pre-event window vs the dq equilibrium (K_sim4 pre-event mean)."},
+  "stability_class": {"rule": "alive/diverged classification must agree in both models; a disagreement is a FAIL of the case regardless of the other metrics."},
+  "peak_dP": {"rel_sag": 0.15, "rel_phase": 0.20, "abs_floor_pu": 0.02, "note": "pass if |peak_EMT - peak_dq| <= max(rel * peak_dq, abs_floor)."},
+  "IAE_P": {"rel": 0.25, "abs_floor_pu_s": 0.005},
+  "dominant_mode": {"f_rel": 0.15, "f_abs_floor_Hz": 1.0, "zeta_abs": 0.10, "note": "matrix-pencil (order 6) fit of P over the mode-fit window; compared only when both fits return a mode with f > 0.5 Hz and the dq amplitude is resolvable (peak dP >= 0.01 pu)."},
+  "peak_current": {"rel": 0.05, "note": "EMT: peak of the sampled (ripple-free, carrier-valley) alpha-beta current magnitude; dq: peak |i|. 5 % instead of 3 % because the EMT samples at 1/Ts and the dq model at 25 us."},
+  "delay_sensitivity": {"rule": "for Ts in {100, 200, 400} us the ordering of peak dP across Ts must be the same in both models, and each Ts point must pass peak_dP."},
+  "ssdc_effect": {"rule": "sign of (peak dP with K) - (peak dP with K = 0) must agree between the models for F_ALL+SSDC|P30A, and |effect_EMT - effect_dq| <= 0.02 pu."},
+  "verdict_rule": "L2B gate COMPLETED only if every case passes equilibrium, stability_class, peak_dP and peak_current, and the mode/IAE metrics pass in >= 80 % of the comparable cases; otherwise the gate is NOT COMPLETED and the discrepancies are reported as-is (no re-tuning of either model after this declaration)."
+}

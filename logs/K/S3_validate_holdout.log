@@ -1,0 +1,110 @@
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+/home/claude/pkgK/src/K_s3_model.py:69: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=6000); r = np.linalg.norm(res(z))
+{
+ "B1_R_fullFF": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.23643516798644904
+ },
+ "B2_Rff_g0.50": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.2952111960766912
+ },
+ "B3_Rff_g0.75": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.2570336569290047
+ },
+ "B4_Rff_g0.75+SSDC": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.45501190223950977
+ },
+ "B5_PLLonly_K3": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.09263200933889269
+ },
+ "B0_ORIG": {
+  "valid": 192,
+  "stable": 124,
+  "min_zeta": -0.4108196142146846
+ },
+ "W_F0_fullFF": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.2455753237220182
+ },
+ "W_F1_g": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.25751958029221467
+ },
+ "W_F2_g+PLLfilter": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.24070781666682142
+ },
+ "W_F3_g+Rv": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.30423443718186394
+ },
+ "W_F4_g+pred": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.4633663358283871
+ },
+ "W_F5_g+all": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.4240487352220474
+ },
+ "W_S1_g+SSDC": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.40991622838972175
+ },
+ "W_S2_g+SSDC_sat": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.37823219638594446
+ },
+ "W_S3_all+SSDC_sat": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.6528077706793058
+ },
+ "W_F1P_g_perf": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.09068005079908113
+ },
+ "W_F5P_g+all_perf": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.22563726095486103
+ },
+ "W_S2P_g+SSDC_sat_perf": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.20059432346548936
+ },
+ "W_S3P_all+SSDC_sat_perf": {
+  "valid": 192,
+  "stable": 192,
+  "min_zeta": 0.5191207506297081
+ }
+}
+holdout wall 185.8

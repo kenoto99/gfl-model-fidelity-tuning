@@ -1,0 +1,44 @@
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+M3b SF_PLEAD s1001 best 0.8222 plateau True at_bound ['fc_cl', 'fz_cl', 'pf', 'Rv', 'Tp_us'] 570s
+M3b SF_PLEAD s1002 best 0.7772 plateau True at_bound ['Tp_us', 'fP'] 571s
+M3b SF_PLEAD s1003 best 0.8226 plateau True at_bound ['fc_cl', 'fz_cl', 'pf', 'Tp_us'] 570s
+M3b SF_PLEAD s1004 best 0.7455 plateau True at_bound ['fz_cl', 'Tp_us', 'phiP'] 574s
+M3b SF_PLEAD s1005 best 0.7477 plateau True at_bound ['fc_cl', 'fz_cl', 'Tp_us'] 579s
+M3b SF_PLUS s1001 best 0.7687 plateau False at_bound ['fc_cl', 'Tp_us', 'fN'] 618s
+M3b SF_PLUS s1002 best 0.7081 plateau True at_bound ['fc_cl', 'fz_cl', 'z_pll', 'pf', 'Rv', 'Tp_us', 'fP', 'zN'] 605s
+M3b SF_PLUS s1003 best 0.8067 plateau False at_bound ['fc_cl', 'fz_cl', 'z_pll'] 608s
+M3b SF_PLUS s1004 best 0.5847 plateau True at_bound ['fc_cl', 'Tp_us', 'fP'] 623s
+M3b SF_PLUS s1005 best 0.8096 plateau False at_bound ['Tp_us'] 603s
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+/home/claude/pkgM/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+SF_PLEAD 1001 train 0.8222 hold 0.6174 val 0.7015 fc_cl;fz_cl;pf;Rv;Tp_us
+SF_PLEAD 1002 train 0.7772 hold 0.5985 val 0.6759 Tp_us;fP
+SF_PLEAD 1003 train 0.8226 hold 0.6162 val 0.7000 fc_cl;fz_cl;pf;Tp_us
+SF_PLEAD 1004 train 0.7455 hold 0.5922 val 0.6622 fz_cl;Tp_us;phiP
+SF_PLEAD 1005 train 0.7477 hold 0.5940 val 0.6640 fc_cl;fz_cl;Tp_us
+SF_PLUS 1001 train 0.7687 hold 0.6077 val 0.6809 fc_cl;Tp_us;fN
+SF_PLUS 1002 train 0.7081 hold 0.5308 val 0.6118 fc_cl;fz_cl;z_pll;pf;Rv;Tp_us;fP;zN
+SF_PLUS 1003 train 0.8067 hold 0.6049 val 0.6876 fc_cl;fz_cl;z_pll
+SF_PLUS 1004 train 0.5847 hold 0.3867 val 0.4744 fc_cl;Tp_us;fP
+SF_PLUS 1005 train 0.8096 hold 0.6054 val 0.6890 Tp_us

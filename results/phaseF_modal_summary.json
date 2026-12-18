@@ -1,0 +1,583 @@
+[
+ {
+  "SCR": 1.25,
+  "case": 0,
+  "case_name": "open_loop",
+  "max_re": 15.030429291716239,
+  "tracked_labels": [
+   "critical_open_loop_mode",
+   "other"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.25,
+  "case": 1,
+  "case_name": "fixed_SSDC",
+  "max_re": -2.0139411218071026,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.25,
+  "case": 2,
+  "case_name": "classical_adaptive",
+  "max_re": -2.0175448836356495,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.25,
+  "case": 3,
+  "case_name": "VQLS_adaptive_statevector",
+  "max_re": -2.017544883606848,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.25,
+  "case": 4,
+  "case_name": "gain_scheduled_4node",
+  "max_re": -2.017551036613811,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.25,
+  "case": 5,
+  "case_name": "gain_scheduled_8node",
+  "max_re": -2.017551036613811,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.25,
+  "case": 6,
+  "case_name": "gain_only_adaptive",
+  "max_re": -2.0190520621798993,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.3,
+  "case": 0,
+  "case_name": "open_loop",
+  "max_re": 3.028034061951839,
+  "tracked_labels": [
+   "critical_open_loop_mode",
+   "other"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.3,
+  "case": 1,
+  "case_name": "fixed_SSDC",
+  "max_re": -2.012600963640028,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.3,
+  "case": 2,
+  "case_name": "classical_adaptive",
+  "max_re": -2.0158653882971733,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.3,
+  "case": 3,
+  "case_name": "VQLS_adaptive_statevector",
+  "max_re": -2.0158653882911213,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.3,
+  "case": 4,
+  "case_name": "gain_scheduled_4node",
+  "max_re": -2.015985393757345,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.3,
+  "case": 5,
+  "case_name": "gain_scheduled_8node",
+  "max_re": -2.015888855181584,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.3,
+  "case": 6,
+  "case_name": "gain_only_adaptive",
+  "max_re": -2.016833850546836,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.4,
+  "case": 0,
+  "case_name": "open_loop",
+  "max_re": -16.27613302893452,
+  "tracked_labels": [
+   "critical_open_loop_mode",
+   "other"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.4,
+  "case": 1,
+  "case_name": "fixed_SSDC",
+  "max_re": -2.010696378593109,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.4,
+  "case": 2,
+  "case_name": "classical_adaptive",
+  "max_re": -2.013590843345194,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.4,
+  "case": 3,
+  "case_name": "VQLS_adaptive_statevector",
+  "max_re": -2.0135908433190752,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.4,
+  "case": 4,
+  "case_name": "gain_scheduled_4node",
+  "max_re": -2.0137772566099605,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.4,
+  "case": 5,
+  "case_name": "gain_scheduled_8node",
+  "max_re": -2.0136751103236197,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.4,
+  "case": 6,
+  "case_name": "gain_only_adaptive",
+  "max_re": -2.013797508759098,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.6,
+  "case": 0,
+  "case_name": "open_loop",
+  "max_re": -42.521506980136444,
+  "tracked_labels": [
+   "critical_open_loop_mode",
+   "other"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.6,
+  "case": 1,
+  "case_name": "fixed_SSDC",
+  "max_re": -2.008399926060011,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.6,
+  "case": 2,
+  "case_name": "classical_adaptive",
+  "max_re": -2.011293211208826,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.6,
+  "case": 3,
+  "case_name": "VQLS_adaptive_statevector",
+  "max_re": -2.011293211209527,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.6,
+  "case": 4,
+  "case_name": "gain_scheduled_4node",
+  "max_re": -2.011349243812123,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.6,
+  "case": 5,
+  "case_name": "gain_scheduled_8node",
+  "max_re": -2.0112874287934543,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 1.6,
+  "case": 6,
+  "case_name": "gain_only_adaptive",
+  "max_re": -2.010393705904706,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 2.0,
+  "case": 0,
+  "case_name": "open_loop",
+  "max_re": -70.05394464790308,
+  "tracked_labels": [
+   "critical_open_loop_mode",
+   "other"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 2.0,
+  "case": 1,
+  "case_name": "fixed_SSDC",
+  "max_re": -2.0060609114490333,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 2.0,
+  "case": 2,
+  "case_name": "classical_adaptive",
+  "max_re": -2.009241656254367,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 2.0,
+  "case": 3,
+  "case_name": "VQLS_adaptive_statevector",
+  "max_re": -2.00924165625621,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 2.0,
+  "case": 4,
+  "case_name": "gain_scheduled_4node",
+  "max_re": -2.0092424336110626,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 2.0,
+  "case": 5,
+  "case_name": "gain_scheduled_8node",
+  "max_re": -2.0092424336110626,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 2.0,
+  "case": 6,
+  "case_name": "gain_only_adaptive",
+  "max_re": -2.0073246952499764,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 2.5,
+  "case": 0,
+  "case_name": "open_loop",
+  "max_re": -85.54877203897773,
+  "tracked_labels": [
+   "critical_open_loop_mode",
+   "other"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 2.5,
+  "case": 1,
+  "case_name": "fixed_SSDC",
+  "max_re": -2.0045821893061864,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 2.5,
+  "case": 2,
+  "case_name": "classical_adaptive",
+  "max_re": -2.0081564511251675,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 2.5,
+  "case": 3,
+  "case_name": "VQLS_adaptive_statevector",
+  "max_re": -2.008156451124687,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 2.5,
+  "case": 4,
+  "case_name": "gain_scheduled_4node",
+  "max_re": -2.00818161993022,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 2.5,
+  "case": 5,
+  "case_name": "gain_scheduled_8node",
+  "max_re": -2.008151559307042,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 2.5,
+  "case": 6,
+  "case_name": "gain_only_adaptive",
+  "max_re": -2.005633768886142,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 3.0,
+  "case": 0,
+  "case_name": "open_loop",
+  "max_re": -93.2135617505638,
+  "tracked_labels": [
+   "critical_open_loop_mode",
+   "other"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 3.0,
+  "case": 1,
+  "case_name": "fixed_SSDC",
+  "max_re": -2.0037119269986516,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 3.0,
+  "case": 2,
+  "case_name": "classical_adaptive",
+  "max_re": -2.0075929715704963,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 3.0,
+  "case": 3,
+  "case_name": "VQLS_adaptive_statevector",
+  "max_re": -2.007592971570338,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 3.0,
+  "case": 4,
+  "case_name": "gain_scheduled_4node",
+  "max_re": -2.0075929715704963,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 3.0,
+  "case": 5,
+  "case_name": "gain_scheduled_8node",
+  "max_re": -2.0075929715704963,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ },
+ {
+  "SCR": 3.0,
+  "case": 6,
+  "case_name": "gain_only_adaptive",
+  "max_re": -2.0047340460935477,
+  "tracked_labels": [
+   "other",
+   "tracked_PLL_mode",
+   "tracked_controller_mode"
+  ],
+  "tracked_mode_identity_ok": true
+ }
+]

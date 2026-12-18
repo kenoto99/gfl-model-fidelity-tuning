@@ -1,0 +1,46 @@
+{
+ "F3_verification.png": [
+  "O1_verify.py re-run (A s3005, SCR 5, 600 us, 0.5 deg)",
+  "O1_verify_V4_modes.csv"
+ ],
+ "F10_convergence.png": [
+  "runs/O1_*.json trace"
+ ],
+ "F5_holdout.png": [
+  "results/R/RF5_holdout_summary.json (RF5_below2k.py: O1 DE, N1 DE, O4nocut A/B/C winners on the 192 hold-out evaluations)"
+ ],
+ "F7_emt.png": [
+  "O3_band_decay.npz",
+  "O3_band_decay.csv",
+  "O3_emt_O1.csv",
+  "O3_emt_O1nsub50.csv",
+  "O3_emt_O1nsub200.csv"
+ ],
+ "F8_fidelity.png": [
+  "O2_Architecture_Comparison.csv",
+  "O2_attribution.csv"
+ ],
+ "figO1_delay_continuation.png": [
+  "O1_Sampled_Data_Roots.csv",
+  "O1_alias_continuation.csv",
+  "O1_alias_emt.csv"
+ ],
+ "figO3_cross_model.png": [
+  "O1_rescore_N.csv",
+  "O1_rescore_O.csv"
+ ],
+ "figO6_wang_benchmark.png": [
+  "O3_benchmark_wang_v2.json"
+ ],
+ "F11_holdout_grid.png": [
+  "O_objective.lin_eval on K_s3_validate.holdout_cases() H1 subset",
+  "runs/O1_SF_ALL_P30A_DE_s6002.json",
+  "results/N/runs/N1_SF_ALL_P30A_DE_s3009.json",
+  "F11_holdout_grid.csv"
+ ],
+ "F12_design_space.png": [
+  "runs/O1_*.json (A, B)",
+  "results/N/runs/N1_*.json (A, B)",
+  "F12_design_space.csv"
+ ]
+}

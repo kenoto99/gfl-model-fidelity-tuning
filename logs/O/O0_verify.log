@@ -1,0 +1,13 @@
+C1 REPRODUCED {'HL': 0.000338012006326896, 'CI95': [-0.006159259487571761, 0.028647788181985726], 'stored_HL': 0.000338012006326896, 'CMA_feasible_HL': 0.0889406469587555}
+C2 PARTIALLY REPRODUCED (numbers reproduce; 'reverse rankings' is an overstatement: the A-B difference changes sign but is not significant under either model) {'rerun_identical_to_N4_record': True}
+C3 REPRODUCED (record): continuous roots at 2.85 kHz (above f_N) fold to 2.15 kHz; EMT shows 2.5 kHz / 1.84 kHz components; continuous and N1_discrete damping 0.14-0.15 vs EMT 0.07-0.09 at SCR 5; at SCR 1.25 neither model matches (EMT 0.48-0.51 vs 0.36-0.38) {}
+C4 PARTIALLY SUPPORTED by Phase N records: the discrepancy exists (C3) but Phase N never isolated its cause; the averaging hypothesis is TESTED in O1 (O1_Aliasing_Investigation) {}
+C5 REPRODUCED (record) {'max_hold_stable_nonL': 72}
+C6 REPRODUCED (record): N2b C05 redesigns reach train J ~0.03 with f_c at the 100 Hz bound, unstable in part of the validation set; no active damping existed in any architecture {}
+C7 PARTIALLY REPRODUCED: equilibrium (L cases) and classification pass; the per-case 'mode_pass' and 'worst_pass' flags in N3_EMT_cases.csv are False for all L cases (the Phase-N report states dominant 7-10 Hz modes within 3 %; the tabulated pass flags use a stricter combined test) -> discrepancy D-O-1 {}
+C8 REPRODUCED (Wu et al. not completed; Burgos-Mellado T1 15/15, T2 0/2) {}
+C9 REPRODUCED (record + recomputed endpoint) {}
+{'item': 'C1 hold-out min zeta, training-selected DE A s3005', 'stored': 0.1327436485267739, 'recomputed': 0.1327436485267739, 'abs_diff': 0.0, 'wall_s': 1.9976415634155273}
+{'item': 'C1 training objective, DE A s3005', 'stored': 0.5191344297397914, 'recomputed': 0.5191344297397914, 'abs_diff': 0.0}
+{'item': 'C1 hold-out min zeta, training-selected DE B s3007', 'stored': 0.1319292645215022, 'recomputed': 0.1319292645215022, 'abs_diff': 0.0, 'wall_s': 2.138794422149658}
+{'item': 'C1 training objective, DE B s3007', 'stored': 0.5149748727709503, 'recomputed': 0.5149748727709503, 'abs_diff': 0.0}

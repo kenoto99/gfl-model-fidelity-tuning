@@ -1,0 +1,101 @@
+config,SCR,delay_margin_us,ap_at_margin_plus_2us,ap_at_margin_minus_2us,note
+full_g1.0|ORIG,1.25,88.76120296852802,2,0,
+full_g1.0|ORIG,1.4,272.7816141557773,2,0,
+full_g1.0|ORIG,1.6,460.62165489671645,2,0,
+full_g1.0|ORIG,2.0,703.7917335776872,2,0,
+full_g1.0|ORIG,3.0,929.8969172870421,2,0,
+full_g1.0|R_ff,1.25,1841.6588533127115,2,0,
+full_g1.0|R_ff,1.4,1815.5530765720819,2,0,
+full_g1.0|R_ff,1.6,1830.6417686352381,2,0,
+full_g1.0|R_ff,2.0,1912.1905105485985,2,0,
+full_g1.0|R_ff,3.0,2115.065391292031,2,0,
+full_g0.75|ORIG,1.25,0.0,,,unstable at zero delay
+full_g0.75|ORIG,1.4,0.0,,,unstable at zero delay
+full_g0.75|ORIG,1.6,0.0,,,unstable at zero delay
+full_g0.75|ORIG,2.0,430.5483930585181,2,0,
+full_g0.75|ORIG,3.0,1158.383925225363,2,0,
+full_g0.75|R_ff,1.25,1837.212920451855,2,0,
+full_g0.75|R_ff,1.4,1825.8996110163569,2,0,
+full_g0.75|R_ff,1.6,1821.7131042647127,2,0,
+full_g0.75|R_ff,2.0,1816.0938777050567,2,0,
+full_g0.75|R_ff,3.0,1787.3222106079465,2,0,
+full_g0.5|ORIG,1.25,0.0,,,unstable at zero delay
+full_g0.5|ORIG,1.4,0.0,,,unstable at zero delay
+full_g0.5|ORIG,1.6,0.0,,,unstable at zero delay
+full_g0.5|ORIG,2.0,0.0,,,unstable at zero delay
+full_g0.5|ORIG,3.0,988.969985798978,2,0,
+full_g0.5|R_ff,1.25,1530.4646650353845,2,0,
+full_g0.5|R_ff,1.4,1493.804897705124,2,0,
+full_g0.5|R_ff,1.6,1450.0,2,0,
+full_g0.5|R_ff,2.0,1376.560201908038,2,0,
+full_g0.5|R_ff,3.0,1247.498237430777,2,0,
+full_g0.25|ORIG,1.25,0.0,,,unstable at zero delay
+full_g0.25|ORIG,1.4,0.0,,,unstable at zero delay
+full_g0.25|ORIG,1.6,0.0,,,unstable at zero delay
+full_g0.25|ORIG,2.0,0.0,,,unstable at zero delay
+full_g0.25|ORIG,3.0,721.6204741130691,2,0,
+full_g0.25|R_ff,1.25,1955.663107624962,2,0,
+full_g0.25|R_ff,1.4,1891.437559827255,2,0,
+full_g0.25|R_ff,1.6,1816.2789764547852,2,0,
+full_g0.25|R_ff,2.0,1693.0228383309586,2,0,
+full_g0.25|R_ff,3.0,1482.6056870673663,2,0,
+filt_50Hz|ORIG,1.25,0.0,,,unstable at zero delay
+filt_50Hz|ORIG,1.4,0.0,,,unstable at zero delay
+filt_50Hz|ORIG,1.6,0.0,,,unstable at zero delay
+filt_50Hz|ORIG,2.0,0.0,,,unstable at zero delay
+filt_50Hz|ORIG,3.0,0.0,,,unstable at zero delay
+filt_50Hz|R_ff,1.25,2292.651964388525,2,0,
+filt_50Hz|R_ff,1.4,2444.0840748731966,2,0,
+filt_50Hz|R_ff,1.6,2642.9720768755756,2,0,
+filt_50Hz|R_ff,2.0,2664.112389521628,2,0,
+filt_50Hz|R_ff,3.0,2203.6176677582534,2,0,
+filt_100Hz|ORIG,1.25,0.0,,,unstable at zero delay
+filt_100Hz|ORIG,1.4,0.0,,,unstable at zero delay
+filt_100Hz|ORIG,1.6,0.0,,,unstable at zero delay
+filt_100Hz|ORIG,2.0,0.0,,,unstable at zero delay
+filt_100Hz|ORIG,3.0,257.0115158628228,2,0,
+filt_100Hz|R_ff,1.25,1358.0544287820728,2,0,
+filt_100Hz|R_ff,1.4,1557.425353956754,2,0,
+filt_100Hz|R_ff,1.6,1713.546953432608,2,0,
+filt_100Hz|R_ff,2.0,1906.4645309665593,2,0,
+filt_100Hz|R_ff,3.0,2091.2749714072947,2,0,
+filt_200Hz|ORIG,1.25,0.0,,,unstable at zero delay
+filt_200Hz|ORIG,1.4,0.0,,,unstable at zero delay
+filt_200Hz|ORIG,1.6,0.0,,,unstable at zero delay
+filt_200Hz|ORIG,2.0,95.00670420614476,2,0,
+filt_200Hz|ORIG,3.0,532.6969480165418,2,0,
+filt_200Hz|R_ff,1.25,1559.311246860697,2,0,
+filt_200Hz|R_ff,1.4,1614.470478985067,2,0,
+filt_200Hz|R_ff,1.6,1606.035772086727,2,0,
+filt_200Hz|R_ff,2.0,1621.0938116516454,2,0,
+filt_200Hz|R_ff,3.0,1683.0709147200414,2,0,
+filt_400Hz|ORIG,1.25,0.0,,,unstable at zero delay
+filt_400Hz|ORIG,1.4,15.819714671949619,2,0,
+filt_400Hz|ORIG,1.6,165.5764732863261,2,0,
+filt_400Hz|ORIG,2.0,382.49599444330113,2,0,
+filt_400Hz|ORIG,3.0,707.5744680576425,2,0,
+filt_400Hz|R_ff,1.25,1327.6865134336829,2,0,
+filt_400Hz|R_ff,1.4,1406.458203734011,2,0,
+filt_400Hz|R_ff,1.6,1497.9196970353253,2,0,
+filt_400Hz|R_ff,2.0,1672.3063877558714,2,0,
+filt_400Hz|R_ff,3.0,2009.1421937729049,2,0,
+filt_800Hz|ORIG,1.25,0.0,,,unstable at zero delay
+filt_800Hz|ORIG,1.4,153.568167971922,2,0,
+filt_800Hz|ORIG,1.6,320.26196189589933,2,0,
+filt_800Hz|ORIG,2.0,541.2135099811595,2,0,
+filt_800Hz|ORIG,3.0,810.709176413334,2,0,
+filt_800Hz|R_ff,1.25,1511.5653886101136,2,0,
+filt_800Hz|R_ff,1.4,1588.148609061357,2,0,
+filt_800Hz|R_ff,1.6,1661.6569379012612,2,0,
+filt_800Hz|R_ff,2.0,1797.250044484233,2,0,
+filt_800Hz|R_ff,3.0,2067.149249768875,2,0,
+off|ORIG,1.25,0.0,,,unstable at zero delay
+off|ORIG,1.4,0.0,,,unstable at zero delay
+off|ORIG,1.6,0.0,,,unstable at zero delay
+off|ORIG,2.0,0.0,,,unstable at zero delay
+off|ORIG,3.0,386.51450480536954,2,0,
+off|R_ff,1.25,2351.920050355632,2,0,
+off|R_ff,1.4,2263.1168875601084,2,0,
+off|R_ff,1.6,2159.454815264236,2,0,
+off|R_ff,2.0,1990.0809753144472,2,0,
+off|R_ff,3.0,1703.0815177729392,2,0,

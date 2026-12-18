@@ -1,0 +1,86 @@
+{
+ "other_run": "/home/claude/pkg_rerun/results/",
+ "tolerance": {
+  "rtol": 1e-09,
+  "atol": 1e-12
+ },
+ "files": {
+  "phaseE_model_uncertainty_reference.json": {
+   "n_compared": 448,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseE_schedule_scan.csv": {
+   "n_compared": 1316,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseE_sequence_robustness.csv": {
+   "n_compared": 2940,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseE_summary.json": {
+   "n_compared": 245,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseF_ablation.csv": {
+   "n_compared": 626,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseF_ablation_extra.json": {
+   "n_compared": 77,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseF_robustness.csv": {
+   "n_compared": 3789,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  },
+  "phaseF_robustness_config.json": {
+   "n_compared": 33,
+   "max_rel_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "n_keys_only_in_one_run": 0,
+   "match": true,
+   "expected_documented_differences": []
+  }
+ },
+ "n_files_compared": 8,
+ "n_values_compared": 9474,
+ "max_rel_diff": 0.0,
+ "all_match": true,
+ "wall_time_note": "see logs/run_all.out for stage wall times"
+}

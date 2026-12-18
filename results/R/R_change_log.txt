@@ -1,0 +1,70 @@
+# Resubmission (Access-2026-53483, Reject & Resubmit 2026-12-15) running change log (UTC). Every declaration / post-hoc decision, in order.
+2026-12-18 14:05   R0 workspace rebuilt from the chat-delivered archives after a container reset: Phase_O_Decision_Package.zip (sha256 f368cfc1...9027e),
+                   Phase_O_DATA_O.zip (42e18a5e...0ee5), Phase_O_DATA_N.zip (0a67e52d...2d9f), Phase_O_CHECKPOINTS_MN.zip (ec62818f...6837), submitted LaTeX
+                   package (b37aadbf...ca22; main.tex rev. 5.2). O_SHA256_MANIFEST.txt: 1475/1475 present files verify; the 179 absent entries are all
+                   Phase-M result files (Phase_O_DATA_M.zip not re-supplied; no Phase-O or resubmission script reads results/M).
+2026-12-18 14:10   O_tests.py re-run: 13/16 PASS. The 3 "shipped objective regression" tests fail on the bit-identity criterion only: training objective
+                   identical to 4 dp (0.1570/0.1563/0.2450); hold-out min zeta differs by <= 7e-10 (0.0889962143 vs 0.0889962150 etc.). Environment:
+                   Python 3.13.18 (was 3.13.16), numpy 2.5.3, scipy 1.18.1 (same), cma 4.5.0. Interpreted as floating-point path difference of the new
+                   host; no code change. Tolerance for resubmission regressions set to 1e-8 on min zeta; recorded here, O_tests.py left unchanged.
+2026-12-18 14:17   DECLARED resubmission arms, before execution, in response to the reviewers (R1 = Reviewer 1, R2 = Reviewer 2):
+                   (RA) seed-matched continuous arm [R1-2, R2-2]: N1 continuous exact-delay objective WITH the Nyquist cut (N1_objective unchanged),
+                        architecture A (SF_ALL), DE unchanged (rand/1/bin, F 0.7, CR 0.9, pop 24, LHS start), seeds 6001-6005 = the first five sampled-
+                        objective seeds, 4000 evaluations, bounds/training set/constraints of N1. Hold-out scored with the sampled metric and the N1 metric.
+                        Hypothesis fixed now: the seed-paired difference (sampled-arm minus continuous-arm hold-out min zeta, sampled metric) has HL shift
+                        > 0.025 with a bootstrap 95 % CI excluding zero, and the continuous-arm winners do NOT sit at T_p <= 55 us.
+                   (RB) no-cut arm extended to B (SSDC_F) and C (SF_PLEAD) [R1-6]: O4_nocut protocol unchanged (W_NYQ = inf, seeds 6101-6105, 4000 evals).
+                        Hypothesis: as for A, winners at T_p within 10 us of the bound and hold-out (sampled metric) within 0.05 of the sampled-objective
+                        winners of the same architecture.
+                   (RC) delay-to-instability and drift sensitivity [R1-4]: analysis only (no optimisation). For every O1 and N1 DE winner (80 designs):
+                        at SCR 1.1, 1.3, 1.6, 2, 3, 5 the smallest T_di in 10 us steps (100-1500 us) at which rho >= 1 (sampled map); and the hold-out
+                        min zeta under +/-20 % grid-inductance and +/-20 % current-loop-gain drift at the training-envelope corner (SCR 1.25 / 450 us).
+                        Reported whatever the sign.
+                   (RD) switching-level damping of the near-Nyquist mode [R1-1, R2-4]: carrier-phase ensemble of O_emt switching runs (K = 8 carrier phases,
+                        10 deg step, SCR 1.1 / 600 us and SCR 5 / 600 us) for the A winners of both objectives (O1 s6003, N1 s3005); ensemble mean removes
+                        the deterministic ripple; damping of the 1.8-2.5 kHz mode estimated by matrix pencil on the ensemble mean and compared with the
+                        averaged-twin value. Criterion fixed now: the test is informative only if the ensemble residual floor falls below 3e-3 pu; if it
+                        does not, the manuscript keeps the statement that switching-level damping values are not identifiable here and says so.
+                   (RE) matched-comparison split [R1-2, R2-2]: Table 5 re-derived as (i) strictly matched A, B, C (same architecture, DE vs DE) and
+                        (ii) D vs D_N shown separately with the architectural difference stated; seed pairing reported where seeds coincide (none).
+                   (RF) wording/placeholders [R1-5, R2-6, R2-7, R1-7, R2-1]: 192 evaluations / 183 distinct conditions stated once and used consistently;
+                        "pre-registered" replaced by "internally frozen (hash-stamped protocol and time-stamped change log, not an independent registry)";
+                        Data Availability completed with GitHub (kenoto99) + Zenodo DOI and SHA-256 of the deposited archives.
+                   (RG) novelty [R1-3, R2-5]: systematic OpenAlex search (Q1 115 hits, Q2 54 hits; log in resub/lit/SCREENING_LOG.md) and record-level
+                        reading of Navarro-Patron 2024/2025, Koch 2020, Maccari 2014, Guillamon-Ferrer 2026, Qin 2025, Rajak 2026; Table 9 and the
+                        novelty paragraph rewritten to methodological-evidence scope; all IEEE items read at abstract/record level unless full text
+                        is obtained from the authors' institution.
+                   Compute order: RE, RC (minutes) -> RA, RB (DE, ~10-25 min per run per worker; 15 runs) -> RD (EMT, ~minutes per run x 32 runs).
+2026-12-18 14:20   RC run (RC_delay_margin.py, 80 designs, 54 s). Post-declaration addition before reading the drift results of the second set: a third drift case SCR 5 / 600 us (the limiting condition of the continuous-objective designs) added, because the declared 'hold-out worst case' differs between the two design sets (SCR 1.1/600 for the sampled arm, SCR 5/500-600 for the continuous arm). Margin results read first: see RC_summary.md.
+2026-12-18 14:21   RA launched (R_run.py RA, 2 workers, background with 500-eval checkpoints).
+2026-12-18 14:33   RD refined BEFORE execution (no RD run yet). Reason, from the records: the near-Nyquist modes in question decay within one to four
+                   controller samples (zeta 0.09 at 2.47 kHz: time constant 0.7 ms; zeta 0.30 at 2.48 kHz: 0.2 ms), so no modal identification from a
+                   5 kHz record can resolve them whatever the ripple floor. RD therefore has two parts, both declared now:
+                   (RD1) the carrier/grid-phase ensemble as declared (K = 10 event times spaced 2 ms = 10 samples over one fundamental period, 10 deg
+                         step, designs O1 A s6003 and N1 A s3005, SCR 1.1 and 5, T_di 600 us); outcome reported as the ensemble residual floor in the
+                         300-600 Hz and 1500-2450 Hz bands against the single-run floor and the twin; criterion unchanged (informative only if the
+                         floor falls below 3e-3 pu). Expected to confirm non-identifiability; reported either way.
+                   (RD2) switching-level stability-boundary test: the smallest unstable delay predicted by the sampled map in RC (A: continuous-arm
+                         s3005 810 us, sampled-arm s6003 955 us at SCR 5; 1020 / 1155 us at SCR 3) is bracketed by switching EMT runs at the predicted
+                         delay -60, -20, +20, +60 us (T = 1.5 s after the 10 deg step at 1.0 s), boundedness judged on the last 0.3 s of the record
+                         (growing envelope of the 100-400 Hz band = unstable). Hypothesis fixed now: the switching converter is bounded at
+                         -60 us and diverges at +60 us for both designs, i.e. the map's boundary is right to within +/-60 us (0.3 sample). This is
+                         the switching-level modal check that is identifiable at f_s = 5 kHz; it validates the map's prediction of the instability
+                         delay, which is the quantity Table (margin) reports, not the near-Nyquist damping ratio itself.
+2026-12-18 14:47   RD2 then RD1 launched (RD_switching.py, 1 worker, background).
+2026-12-18 14:48   NOTE: the RD2 declaration quoted the arm medians (955/1155 us) for the sampled-arm design; the design-specific RC values used by the script are O1 A s6003: 1000 us (SCR 5), 1200 us (SCR 3); N1 A s3005: 810 / 1020 us. Offsets +/-20, +/-60 us unchanged.
+2026-12-18 15:01   RA complete (5/5, 14:20-14:58 UTC). RB launched (R_run.py RB, 2 workers).
+2026-12-18 15:12   RD2 complete (16 switching runs, 14:48-15:09 UTC). POST-HOC change of the classification rule, recorded here with the reason: the
+                   declared rule (growth of the 100-400 Hz band envelope between the middle and the last 100 ms of the record) does not separate the
+                   cases, because on the unstable side the oscillation saturates on the voltage limiter within the first 100 ms and then has a constant
+                   envelope (limit cycle), while on the stable side the band content fluctuates at the ripple floor. Rule used instead: unstable if the
+                   band RMS of the last 100 ms exceeds 0.10 pu (three times the largest stable-side floor, 0.0375 pu) AND the voltage limiter acts in
+                   more than 1 % of the samples; both conditions hold in every case classified unstable and neither in any case classified stable
+                   (no intermediate case). The 'verdict' column of RD2_boundary.csv (declared rule) is kept; the amplitude rule is in RD2_summary.md.
+                   Result: floor at -60 us and limit cycle at +60 us for all four (design, SCR) pairs -> hypothesis met; the transition lies between
+                   -20 and +20 us of the sampled-map prediction in all four, and the limit-cycle frequency is within 2 % of the map's first unstable
+                   mode (366/360, 236/233, 274/269, 186/182 Hz).
+2026-12-18 15:10   RD1 complete (10 ensemble runs + twin). Floor reduction 1.6-3.7; criterion (<3e-3 pu) met in 7/8 bands but the near-Nyquist transient decays below the floor within the first 10 ms window -> non-identifiable, as anticipated. See RD1_summary.md.
+2026-12-18 15:11   NOTE: the 'RD2 complete' entry above was written with a typed time stamp of 15:12; the actual write time was about 15:10 UTC (RD2 log ends 15:09). Entries are otherwise written with the container clock.
+2026-12-18 16:09   RB complete (10/10, 15:00-16:09 UTC). See RB_summary.md and tex/tab_revision.tex.
+2026-12-18 16:18   Deliverables assembled (resub/out): Main_Manuscript PDF (24 pp), Highlighted PDF (25 pp), LaTeX zip (compiles standalone, 0 errors), Response docx, repository zip (1571 files, 118 MB unpacked). SHA-256 in SHA256SUMS_deliverables.txt. Open: Zenodo DOI + archive hashes and the funding statement are the two remaining placeholders in main.tex (red); to be filled by the authors before upload.

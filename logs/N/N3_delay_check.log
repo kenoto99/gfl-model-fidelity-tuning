@@ -1,0 +1,27 @@
+EMT 1 159 s
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+{'design': 'A_DE_s3005', 'SCR': 5.0, 'T_di_us': 500.0, 'emt_class': 'stable', 'cont_alpha': -2.0, 'disc_max_z': 1.0, 'emt_f': 2500.0, 'emt_zeta': 0.086, 'emt_amp': 0.006, 'cont_f': 2850.069, 'cont_f_folded': 2149.931, 'cont_zeta': 0.14, 'cont_explains': True, 'disc_f': 2473.43, 'disc_zeta': 0.153, 'disc_explains': True}
+{'design': 'A_DE_s3005', 'SCR': 5.0, 'T_di_us': 500.0, 'emt_class': 'stable', 'cont_alpha': -2.0, 'disc_max_z': 1.0, 'emt_f': 2500.0, 'emt_zeta': 0.074, 'emt_amp': 0.002, 'cont_f': 2850.069, 'cont_f_folded': 2149.931, 'cont_zeta': 0.14, 'cont_explains': True, 'disc_f': 2473.43, 'disc_zeta': 0.153, 'disc_explains': True}
+/home/claude/pkgN/src/M_model.py:80: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  z = fsolve(res, np.concatenate([x, [vact.real, vact.imag, 0.0]]), xtol=1e-14, maxfev=8000); r = np.linalg.norm(res(z))
+{'design': 'A_DE_s3005', 'SCR': 1.25, 'T_di_us': 500.0, 'emt_class': 'stable', 'cont_alpha': -2.0, 'disc_max_z': 1.0, 'emt_f': 2500.0, 'emt_zeta': 0.508, 'emt_amp': 0.003, 'cont_f': 2297.062, 'cont_f_folded': 2297.062, 'cont_zeta': 0.36, 'cont_explains': False, 'disc_f': 1803.784, 'disc_zeta': 0.379, 'disc_explains': False}
+{'design': 'B_DE_s3007', 'SCR': 5.0, 'T_di_us': 500.0, 'emt_class': 'stable', 'cont_alpha': -2.0, 'disc_max_z': 1.0, 'emt_f': 2500.0, 'emt_zeta': 0.087, 'emt_amp': 0.006, 'cont_f': 2850.901, 'cont_f_folded': 2149.099, 'cont_zeta': 0.139, 'cont_explains': True, 'disc_f': 2473.827, 'disc_zeta': 0.152, 'disc_explains': True}
+{'design': 'B_DE_s3007', 'SCR': 5.0, 'T_di_us': 500.0, 'emt_class': 'stable', 'cont_alpha': -2.0, 'disc_max_z': 1.0, 'emt_f': 2500.0, 'emt_zeta': 0.071, 'emt_amp': 0.001, 'cont_f': 2850.901, 'cont_f_folded': 2149.099, 'cont_zeta': 0.139, 'cont_explains': True, 'disc_f': 2473.827, 'disc_zeta': 0.152, 'disc_explains': True}
+{'design': 'B_DE_s3007', 'SCR': 1.25, 'T_di_us': 500.0, 'emt_class': 'stable', 'cont_alpha': -2.0, 'disc_max_z': 1.0, 'emt_f': 2500.0, 'emt_zeta': 0.485, 'emt_amp': 0.003, 'cont_f': 2310.38, 'cont_f_folded': 2310.38, 'cont_zeta': 0.362, 'cont_explains': False, 'disc_f': 1808.816, 'disc_zeta': 0.383, 'disc_explains': False}
+{'design': 'A_CMA_s4006', 'SCR': 5.0, 'T_di_us': 500.0, 'emt_class': 'stable', 'cont_alpha': -2.0, 'disc_max_z': 1.0, 'emt_f': 2500.0, 'emt_zeta': 0.086, 'emt_amp': 0.006, 'cont_f': 2850.325, 'cont_f_folded': 2149.675, 'cont_zeta': 0.139, 'cont_explains': True, 'disc_f': 2473.534, 'disc_zeta': 0.152, 'disc_explains': True}
+{'design': 'A_CMA_s4006', 'SCR': 5.0, 'T_di_us': 500.0, 'emt_class': 'stable', 'cont_alpha': -2.0, 'disc_max_z': 1.0, 'emt_f': 2500.0, 'emt_zeta': 0.073, 'emt_amp': 0.002, 'cont_f': 2850.325, 'cont_f_folded': 2149.675, 'cont_zeta': 0.139, 'cont_explains': True, 'disc_f': 2473.534, 'disc_zeta': 0.152, 'disc_explains': True}
+{'design': 'A_CMA_s4006', 'SCR': 1.25, 'T_di_us': 500.0, 'emt_class': 'stable', 'cont_alpha': -2.0, 'disc_max_z': 1.0, 'emt_f': 2500.0, 'emt_zeta': 0.514, 'emt_amp': 0.004, 'cont_f': 2294.343, 'cont_f_folded': 2294.343, 'cont_zeta': 0.359, 'cont_explains': False, 'disc_f': 1802.823, 'disc_zeta': 0.378, 'disc_explains': False}
+B_CMA_s4009 5.0 500.0 no >1 kHz component stable
+B_CMA_s4009 1.25 500.0 no >1 kHz component stable
+EMT 2 161 s
+{'design': 'A_DE_s3005', 'SCR': 5.0, 'T_di_us': 700.0, 'emt_class': 'stable', 'cont_alpha': -2.0, 'disc_max_z': 1.0, 'emt_f': 1838.841, 'emt_zeta': 0.094, 'emt_amp': 0.003, 'cont_f': 2003.138, 'cont_f_folded': 2003.138, 'cont_zeta': 0.138, 'cont_explains': True, 'disc_f': 1827.767, 'disc_zeta': 0.146, 'disc_explains': True}
+A_DE_s3005 1.25 700.0 no >1 kHz component stable
+{'design': 'B_DE_s3007', 'SCR': 5.0, 'T_di_us': 700.0, 'emt_class': 'stable', 'cont_alpha': -2.0, 'disc_max_z': 1.0, 'emt_f': 1838.939, 'emt_zeta': 0.093, 'emt_amp': 0.003, 'cont_f': 2003.853, 'cont_f_folded': 2003.853, 'cont_zeta': 0.137, 'cont_explains': True, 'disc_f': 1827.835, 'disc_zeta': 0.145, 'disc_explains': True}
+B_DE_s3007 1.25 700.0 no >1 kHz component stable
+{'design': 'A_CMA_s4006', 'SCR': 5.0, 'T_di_us': 700.0, 'emt_class': 'stable', 'cont_alpha': -2.0, 'disc_max_z': 1.0, 'emt_f': 1838.263, 'emt_zeta': 0.092, 'emt_amp': 0.003, 'cont_f': 2003.365, 'cont_f_folded': 2003.365, 'cont_zeta': 0.137, 'cont_explains': True, 'disc_f': 1827.821, 'disc_zeta': 0.145, 'disc_explains': True}
+A_CMA_s4006 1.25 700.0 no >1 kHz component stable
+B_CMA_s4009 5.0 700.0 no >1 kHz component stable
+B_CMA_s4009 1.25 700.0 no >1 kHz component stable

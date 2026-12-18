@@ -1,0 +1,361 @@
+{
+ "objective": "J = min over 30 training cases (SCR {1.25,1.4,1.6,2.0,3.0} x inner delay {0,100,150,200,300,450} us, nominal plant, X/R 10, voltage support, SSDC delay 1 ms) of the minimum damping ratio of oscillatory roots below 400 Hz (Pade-5); an unstable real root counts -1",
+ "constraints": {
+  "limits_inactive_at_all_operating_points": true,
+  "effort": "peak |H(E->u)| <= 0.5 pu/pu over 1-1000 Hz at [(1.25, 300), (1.25, 450), (2.0, 300), (2.0, 450)] (a 10 % grid-voltage step must not drive the supplementary reference beyond 50 % of its +-0.10 pu authority); penalty 10 x excess; applied to the *_sat architectures"
+ },
+ "bounds": {
+  "fc_cl": [
+   100,
+   300
+  ],
+  "fz_cl": [
+   5,
+   40
+  ],
+  "fn_pll": [
+   8,
+   35
+  ],
+  "z_pll": [
+   0.5,
+   1.0
+  ],
+  "g": [
+   0.3,
+   1.0
+  ],
+  "pf": [
+   10,
+   300
+  ],
+  "Rv": [
+   0.0,
+   0.2
+  ],
+  "K": [
+   0.0,
+   3.0
+  ],
+  "phi": [
+   -60,
+   60
+  ],
+  "fll": [
+   15,
+   45
+  ]
+ },
+ "performance_class_bounds": {
+  "fc_cl": [
+   200,
+   300
+  ],
+  "fn_pll": [
+   15,
+   35
+  ]
+ },
+ "architectures": {
+  "F0_fullFF": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll"
+   ],
+   "fixed": {
+    "g": 1.0
+   }
+  },
+  "F1_g": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g"
+   ]
+  },
+  "F2_g+PLLfilter": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "pf"
+   ]
+  },
+  "F3_g+Rv": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "Rv"
+   ]
+  },
+  "F4_g+pred": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g"
+   ],
+   "fixed": {
+    "pred": true
+   }
+  },
+  "F5_g+all": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "pf",
+    "Rv"
+   ],
+   "fixed": {
+    "pred": true
+   }
+  },
+  "S1_g+SSDC": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "K",
+    "phi",
+    "fll"
+   ]
+  },
+  "S2_g+SSDC_sat": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "K",
+    "phi",
+    "fll"
+   ],
+   "effort": true
+  },
+  "S3_all+SSDC_sat": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "pf",
+    "Rv",
+    "K",
+    "phi",
+    "fll"
+   ],
+   "fixed": {
+    "pred": true
+   },
+   "effort": true
+  },
+  "F1P_g_perf": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g"
+   ],
+   "perf": true
+  },
+  "F5P_g+all_perf": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "pf",
+    "Rv"
+   ],
+   "fixed": {
+    "pred": true
+   },
+   "perf": true
+  },
+  "S2P_g+SSDC_sat_perf": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "K",
+    "phi",
+    "fll"
+   ],
+   "effort": true,
+   "perf": true
+  },
+  "S3P_all+SSDC_sat_perf": {
+   "vars": [
+    "fc_cl",
+    "fz_cl",
+    "fn_pll",
+    "z_pll",
+    "g",
+    "pf",
+    "Rv",
+    "K",
+    "phi",
+    "fll"
+   ],
+   "fixed": {
+    "pred": true
+   },
+   "effort": true,
+   "perf": true
+  }
+ },
+ "optimiser": {
+  "method": "differential evolution rand/1/bin",
+  "F": 0.7,
+  "CR": 0.9,
+  "population": 24,
+  "budget_per_run": 1200,
+  "seeds": [
+   11,
+   22,
+   33
+  ],
+  "convergence_check": "2 x budget rerun of F5_g+all and S3_all+SSDC_sat (seed 44)"
+ },
+ "baselines": {
+  "B1_R_fullFF": {
+   "fc_cl": 100,
+   "fz_cl": 5,
+   "fn_pll": 8,
+   "z_pll": 0.5,
+   "g": 1.0
+  },
+  "B2_Rff_g0.50": {
+   "fc_cl": 300,
+   "fz_cl": 40,
+   "fn_pll": 10,
+   "z_pll": 0.707,
+   "g": 0.5
+  },
+  "B3_Rff_g0.75": {
+   "fc_cl": 150,
+   "fz_cl": 20,
+   "fn_pll": 8,
+   "z_pll": 0.707,
+   "g": 0.75
+  },
+  "B4_Rff_g0.75+SSDC": {
+   "fc_cl": 150,
+   "fz_cl": 20,
+   "fn_pll": 8,
+   "z_pll": 0.707,
+   "g": 0.75,
+   "K": 2.7,
+   "phi": -30,
+   "fll": 38.0
+  },
+  "B5_PLLonly_K3": {
+   "fc_cl": 200,
+   "fz_cl": 20,
+   "fn_pll": 20,
+   "z_pll": 0.5,
+   "g": 1.0
+  },
+  "B0_ORIG": {
+   "fc_cl": 200,
+   "fz_cl": 20,
+   "fn_pll": 35,
+   "z_pll": 0.5,
+   "g": 1.0
+  }
+ },
+ "holdout": {
+  "SCR": [
+   1.1,
+   1.15,
+   1.2,
+   1.3,
+   1.5,
+   1.8,
+   2.5,
+   4.0,
+   5.0
+  ],
+  "delay_us": [
+   50,
+   250,
+   350,
+   400,
+   500,
+   600
+  ],
+  "XR": [
+   3,
+   5,
+   7,
+   15,
+   20,
+   30
+  ],
+  "m_cl": [
+   0.8,
+   1.2
+  ],
+  "m_pll": [
+   0.8,
+   1.2
+  ],
+  "xf_plant": [
+   0.85,
+   1.15
+  ],
+  "I_op": [
+   0.3,
+   0.6,
+   1.0
+  ],
+  "V_ref": [
+   0.95,
+   1.05
+  ],
+  "op": [
+   "vs",
+   "upf"
+  ],
+  "ssdc_delay_ms": [
+   0.5,
+   2.0
+  ],
+  "noise": {
+   "sigma_vq": [
+    0.002,
+    0.005
+   ],
+   "sigma_dw": [
+    0.001
+   ]
+  },
+  "predictor_delay_error": [
+   -0.3,
+   0.3
+  ],
+  "note": "never used in optimisation or selection; drawn after the optimisation runs were fixed in this file"
+ },
+ "predictor": "horizon = actual (known) inner delay of each training case"
+}
