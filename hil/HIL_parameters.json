@@ -1,0 +1,138 @@
+{
+ "base": {
+  "S_base_VA": 1000000.0,
+  "V_LL_rms_V": 690.0,
+  "f0_Hz": 50.0,
+  "V_phase_peak_V": 563.382640840131,
+  "I_phase_peak_A": 1183.3283781561245,
+  "Z_base_ohm": 0.4761,
+  "L_base_H": 0.0015154733681210274,
+  "filter": {
+   "X_f_pu": 0.15,
+   "R_f_pu": 0.005,
+   "L_f_H": 0.0002273210052181541,
+   "R_f_ohm": 0.0023805000000000002
+  },
+  "dc_link": {
+   "V_dc_V": 1408.4566021003275,
+   "C_dc_F": 0.01008191556395715,
+   "note": "stiff regulated source behind C_dc; modulator normalises by measured V_dc"
+  },
+  "pwm": {
+   "carrier_Hz": 5000,
+   "type": "symmetric SPWM, sampling at carrier valley, two-level",
+   "T_s_us": 200
+  },
+  "limits": {
+   "I_max_pu": 1.1,
+   "V_cmd_max_pu": 1.25
+  },
+  "grid": {
+   "X_over_R": 10.0,
+   "Z_g_pu": "1/SCR",
+   "dispatch": "I_op = 1.0 pu, reactive current chosen so that |V_PCC| = 1.0 pu at the operating point ('vs')"
+  }
+ },
+ "grid_by_SCR": {
+  "1.1": {
+   "R_g_ohm": 0.04306701875081599,
+   "L_g_H": 0.0013708657836847414,
+   "i_d_ref_pu": 0.9315320145030587,
+   "i_q_ref_pu": -0.3636593267824618
+  },
+  "1.25": {
+   "R_g_ohm": 0.03789897650071807,
+   "L_g_H": 0.0012063618896425725,
+   "i_d_ref_pu": 0.951768136295089,
+   "i_q_ref_pu": -0.30681821121532676
+  },
+  "2.0": {
+   "R_g_ohm": 0.023686860312948792,
+   "L_g_H": 0.0007539761810266078,
+   "i_d_ref_pu": 0.9883165463903294,
+   "i_q_ref_pu": -0.15241523588897468
+  },
+  "3.0": {
+   "R_g_ohm": 0.015791240208632526,
+   "L_g_H": 0.0005026507873510718,
+   "i_d_ref_pu": 0.9977038539090938,
+   "i_q_ref_pu": -0.06772754162777177
+  },
+  "5.0": {
+   "R_g_ohm": 0.009474744125179518,
+   "L_g_H": 0.0003015904724106431,
+   "i_d_ref_pu": 0.9999998756149093,
+   "i_q_ref_pu": -0.0004987686497178528
+  }
+ },
+ "designs": {
+  "O_A_s6003 (sampled-data objective)": {
+   "raw_pu": {
+    "fc_cl": 428.41478979054233,
+    "fz_cl": 60.0,
+    "fn_pll": 10.611276913278097,
+    "z_pll": 0.7103881204963375,
+    "g": 0.11992893322705875,
+    "pf": 93.70125120665548,
+    "Rv": 0.0,
+    "Tp_us": 50.29606720487934,
+    "pred": true
+   },
+   "current_PI": {
+    "Kp_pu": 1.285244369371627,
+    "Ki_pu_per_s": 484.52571226626594,
+    "note": "error in pu current -> command in pu voltage; trapezoidal integrator with conditional integration when |v_cmd|>1.25 pu"
+   },
+   "PLL": {
+    "Kp_pu_rad_s_per_pu": 94.72687327263628,
+    "Ki_rad_s2_per_pu": 4445.238149911164,
+    "note": "SRF-PLL on v_q (pu); dw in pu of w_b in the code: Kpp=0.301525, Kip=14.149632; trapezoidal integrator and trapezoidal angle update",
+    "vq_prefilter_Hz": 93.70125120665548,
+    "vq_prefilter": "first-order low-pass, Tustin"
+   },
+   "feedforward_gain_g": 0.11992893322705875,
+   "virtual_resistance_Rv_pu": 0.0,
+   "decoupling": "+ j X_f i_fb (X_f = 0.15 pu)",
+   "predictor": {
+    "enabled": true,
+    "T_p_us": 50.29606720487934,
+    "law": "i_fb = i_dq + T_p (w_b/X_f) (v_cmd,prev - v_dq - R_f i_dq - j X_f i_dq); v_cmd,prev = command applied during the previous period"
+   },
+   "SSDC_K": 0.0
+  },
+  "N_A_s3005 (continuous exact-delay objective)": {
+   "raw_pu": {
+    "fc_cl": 500.0,
+    "fz_cl": 60.0,
+    "fn_pll": 10.487253924195574,
+    "z_pll": 0.7980472228941693,
+    "g": 0.18891216906289068,
+    "pf": 126.28240334333022,
+    "Rv": 0.4902112918080963,
+    "Tp_us": 217.16778585571802,
+    "pred": true
+   },
+   "current_PI": {
+    "Kp_pu": 1.4999999999999998,
+    "Ki_pu_per_s": 565.4866776461627,
+    "note": "error in pu current -> command in pu voltage; trapezoidal integrator with conditional integration when |v_cmd|>1.25 pu"
+   },
+   "PLL": {
+    "Kp_pu_rad_s_per_pu": 105.17202554190035,
+    "Ki_rad_s2_per_pu": 4341.9348616688885,
+    "note": "SRF-PLL on v_q (pu); dw in pu of w_b in the code: Kpp=0.334773, Kip=13.820808; trapezoidal integrator and trapezoidal angle update",
+    "vq_prefilter_Hz": 126.28240334333022,
+    "vq_prefilter": "first-order low-pass, Tustin"
+   },
+   "feedforward_gain_g": 0.18891216906289068,
+   "virtual_resistance_Rv_pu": 0.4902112918080963,
+   "decoupling": "+ j X_f i_fb (X_f = 0.15 pu)",
+   "predictor": {
+    "enabled": true,
+    "T_p_us": 217.16778585571802,
+    "law": "i_fb = i_dq + T_p (w_b/X_f) (v_cmd,prev - v_dq - R_f i_dq - j X_f i_dq); v_cmd,prev = command applied during the previous period"
+   },
+   "SSDC_K": 0.0
+  }
+ }
+}
