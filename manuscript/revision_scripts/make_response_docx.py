@@ -15,9 +15,12 @@ def para(text="", bold=False, italic=False, size=None, align=None, space_after=6
     if align: p.alignment = align
     p.paragraph_format.space_after = Pt(space_after); return p
 def rich(label, text):
+    parts = [x.strip() for x in text.split("\n\n") if x.strip()]
     p = doc.add_paragraph(); r = p.add_run(label); r.bold = True
-    # inline **bold** and *italic* not expected inside; plain text
-    p.add_run(text); p.paragraph_format.space_after = Pt(6); return p
+    p.add_run(parts[0] if parts else ""); p.paragraph_format.space_after = Pt(6)
+    for x in parts[1:]:
+        q = doc.add_paragraph(); q.add_run(x); q.paragraph_format.space_after = Pt(6)
+    return p
 lines = md.splitlines()
 # header block
 hdr = {}
@@ -47,8 +50,8 @@ while i < len(body):
             if t.startswith("*") and t.endswith("*") and mode is None: concern.append(t.strip("*"))
             elif t.startswith("**Author response:**"): mode = "r"; resp.append(t.replace("**Author response:**", "").strip())
             elif t.startswith("**Author action:**"): mode = "a"; act.append(t.replace("**Author action:**", "").strip())
-            elif t and mode == "r": resp.append(t)
-            elif t and mode == "a": act.append(t)
+            elif mode == "r": resp.append(t if t else "\n\n")
+            elif mode == "a": act.append(t if t else "\n\n")
             elif t and mode is None: concern.append(t)
             i += 1
         para(title + ":", bold=True, space_after=2)
