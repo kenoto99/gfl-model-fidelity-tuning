@@ -1,0 +1,5 @@
+savefig.dpi : 600
+font.family : serif
+font.serif : Liberation Serif, Times New Roman, DejaVu Serif
+mathtext.fontset : stix
+axes.unicode_minus : False
