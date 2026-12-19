@@ -3,18 +3,57 @@
   "upload_type": "software",
   "description": "Code, frozen protocol, change logs, run records, optimiser checkpoints, per-condition hold-out results, EMT and benchmark results, manuscript sources and the arms added for the December 2026 revision of IEEE Access manuscript Access-2026-53483. One script regenerates every table and figure of the paper from the run records. See README.md for the layout, the environment and the known gaps.",
   "creators": [
-    {"name": "Chooseang, Thananan", "affiliation": "Pathum Thani Technical College, Institute of Vocational Education Central Region 1"},
-    {"name": "Phanrattanachai, Kritphon", "affiliation": "Phetchabun Rajabhat University"},
-    {"name": "Prabpal, Prakasit", "affiliation": "Udon Thani Technical College, Institute of Vocational Education Northeastern Region 1"},
-    {"name": "Sonasang, Somchat", "affiliation": "Nakhon Phanom University"},
-    {"name": "Angkawisittpan, Niwat", "affiliation": "Mahasarakham University"},
-    {"name": "Kittiphotiklang, Thunyaput", "affiliation": "Institute of Vocational Education Eastern Region, Rayong"},
-    {"name": "Bhumkittipich, Krischonme", "affiliation": "Rajamangala University of Technology Thanyaburi"}
+    {
+      "name": "Chooseang, Thananan",
+      "affiliation": "Pathum Thani Technical College, Institute of Vocational Education Central Region 1"
+    },
+    {
+      "name": "Phanrattanachai, Kritphon",
+      "affiliation": "Phetchabun Rajabhat University"
+    },
+    {
+      "name": "Prabpal, Prakasit",
+      "affiliation": "Udon Thani Technical College, Institute of Vocational Education Northeastern Region 1"
+    },
+    {
+      "name": "Ratchatasomboon, Wanchai",
+      "affiliation": "Samut Sakhon Technical College, Institute of Vocational Education Central Region 5",
+      "orcid": "0009-0002-4173-8098"
+    },
+    {
+      "name": "Sonasang, Somchat",
+      "affiliation": "Nakhon Phanom University"
+    },
+    {
+      "name": "Angkawisittpan, Niwat",
+      "affiliation": "Mahasarakham University"
+    },
+    {
+      "name": "Kittiphotiklang, Thunyaput",
+      "affiliation": "Institute of Vocational Education Eastern Region, Rayong"
+    },
+    {
+      "name": "Bhumkittipich, Krischonme",
+      "affiliation": "Rajamangala University of Technology Thanyaburi"
+    }
   ],
-  "keywords": ["grid-following converter", "sampled-data stability", "computation delay", "weak grid", "robust tuning", "differential evolution", "PLL", "reproducibility"],
+  "keywords": [
+    "grid-following converter",
+    "sampled-data stability",
+    "computation delay",
+    "weak grid",
+    "robust tuning",
+    "differential evolution",
+    "PLL",
+    "reproducibility"
+  ],
   "license": "MIT",
   "access_right": "open",
   "related_identifiers": [
-    {"identifier": "https://github.com/kenoto99/gfl-model-fidelity-tuning", "relation": "isSupplementTo", "scheme": "url"}
+    {
+      "identifier": "https://github.com/kenoto99/gfl-model-fidelity-tuning",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
   ]
 }

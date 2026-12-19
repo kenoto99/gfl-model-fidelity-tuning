@@ -2,7 +2,7 @@
 
 Reproducibility package for
 
-> T. Chooseang, K. Phanrattanachai, P. Prabpal, S. Sonasang, N. Angkawisittpan, T. Kittiphotiklang and K. Bhumkittipich, "Model-Fidelity-Aware Robust Tuning of Digitally Controlled Grid-Following Converters: Sampled-Data Stability and Delay Sensitivity," submitted to *IEEE Access* (manuscript Access-2026-53483, revised version December 2026).
+> T. Chooseang, K. Phanrattanachai, P. Prabpal, W. Ratchatasomboon, S. Sonasang, N. Angkawisittpan, T. Kittiphotiklang and K. Bhumkittipich, "Model-Fidelity-Aware Robust Tuning of Digitally Controlled Grid-Following Converters: Sampled-Data Stability and Delay Sensitivity," submitted to *IEEE Access* (manuscript Access-2026-53483, revised version December 2026).
 
 Everything in the paper (tables, figures, statistics) is generated from the files in this repository by the scripts in `src/` and `manuscript/`. No value in the manuscript was typed from memory; the figure-to-data manifest `manuscript/figures/manifest.json` names the source file of every figure.
 
