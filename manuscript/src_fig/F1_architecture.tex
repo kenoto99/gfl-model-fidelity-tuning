@@ -10,7 +10,7 @@
 \node[blk, right=1.6cm of pi] (dly) {delay $\tau$\\ + PWM (ZOH)};
 \node[blk, right=1.6cm of dly] (plant) {plant (1)\\ L / C / LCL + grid};
 \node[blk, below=1.1cm of pll] (avg) {average over $[t_{k-1},t_k]$\\ rotate $+\omega_b T_s/2$};
-\node[blk, anchor=north east] (ssdc) at ($(pi.south)+(0.55,-1.1)$) {SSDC (B): washout,\\ LPF, 1 ms delay,\\ lead--lag, $K$};
+\node[blk, anchor=north east] (ssdc) at ($(pi.south)+(0.85,-1.3)$) {SSDC (B):\\ washout, LPF,\\ 1 ms delay,\\ lead--lag, $K$};
 % forward path
 \draw[sig] (pll) -- node[lab, above, pos=0.65]{$\theta$} (pi);
 \draw[sig] (pi) -- node[lab, above]{$v_{\mathrm{cmd}}[k]$} (dly);
@@ -18,14 +18,15 @@
 % v_prev loop: applied command fed back to the predictor
 \draw[sig] (dly.north) -- ++(0,0.55) -| node[lab, above, pos=0.25]{$v_{\mathrm{prev}}$ (applied command)} (pi.north);
 % SSDC branch: PLL frequency deviation to SSDC, correction into PI
-\coordinate (jn) at ($(pll.east)+(0.4,0)$);
+\coordinate (jn) at ($(pll.east)+(0.35,0)$);
 \fill (jn) circle (1.2pt);
 \draw[sig] (jn) -- node[lab, left, pos=0.45]{$\Delta\omega_{\mathrm{PLL}}$} (jn |- ssdc.west) -- (ssdc.west);
-\draw[sig] ($(pi.south)+(-0.3,0)$ |- ssdc.north) -- node[lab, right]{$\Delta i_d^{*}$} ($(pi.south)+(-0.3,0)$);
+\coordinate (pin) at ($(pi.south)+(-0.2,0)$); \coordinate (sout) at (pin |- ssdc.north);
+\draw[sig] (sout) -- node[lab, right]{$\Delta i_d^{*}$} (pin);
 % measurement path: plant outputs to the averager and the current controller
-\draw[sig] (plant.south) -- ++(0,-2.85) -| node[lab, above, pos=0.22]{$v(t)$ averaged; $i(t_k)$ sampled} (avg.south);
-\draw[sig] ($(plant.south)+(0,-2.85)$) -| ($(pi.south)+(0.9,0)$);
-\node[lab, anchor=west] at ($(pi.south)+(1.0,-0.5)$) {$i[k]$};
+\draw[sig] (plant.south) -- ++(0,-4.0) -| node[lab, above, pos=0.3]{$v(t)$ averaged; $i(t_k)$ sampled} (avg.south);
+\draw[sig] ($(plant.south)+(0,-4.0)$) -| ($(pi.south)+(1.2,0)$);
+\node[lab, anchor=west] at ($(pi.south)+(1.3,-0.5)$) {$i[k]$};
 \draw[sig] (avg.north) -- node[lab, left]{$v[k]$} (pll.south);
 \end{tikzpicture}
 \end{document}
