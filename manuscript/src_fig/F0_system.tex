@@ -7,7 +7,12 @@
   sig/.style={-{Latex[length=2.2mm]}, line width=0.6pt},
   meas/.style={-{Latex[length=2.2mm]}, line width=0.6pt, densely dashed}]
 % ---------------- dc link and converter ----------------
-\draw (0,0.2) to[battery1, l_=$V_{dc}$] (0,2.0) -- (1.0,2.0) to[C, l=$C_{dc}$] (1.0,0.2) -- (0,0.2);
+% stiff dc source, single-cell symbol: long thin plate (+) above, short thick plate (-) below
+\draw (0,0.2) -- (0,0.98); \draw (0,1.22) -- (0,2.0) -- (1.0,2.0) to[C, l=$C_{dc}$] (1.0,0.2) -- (0,0.2);
+\draw[line width=0.6pt] (-0.45,1.22) -- (0.45,1.22);
+\draw[line width=1.8pt] (-0.22,0.98) -- (0.22,0.98);
+\node[anchor=east, font=\small] at (-0.5,1.1) {$V_{dc}$};
+\node[font=\scriptsize] at (0.15,1.42) {$+$};
 \draw (1.0,2.0) -- (1.8,2.0) -- (1.8,1.1);
 \draw (1.0,0.2) -- (1.8,0.2) -- (1.8,1.1);
 \draw[fill=white] (1.8,0.35) rectangle (3.4,1.85);
