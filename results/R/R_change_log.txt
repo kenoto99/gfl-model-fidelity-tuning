@@ -75,3 +75,4 @@
                    hil/HIL_analyze.py (smoke-tested on twin and RD2 records), averaged-twin references hil/twin_reference/, map predictions
                    hil/map_predictions_H.json. Interpretation of each outcome fixed in the protocol, section 4. Any change after the first
                    laboratory run is recorded here with the reason.
+2026-12-19 00:30   RH WITHDRAWN before any laboratory run (PI decision: resubmit the simulation-only package now). No HIL data exist; the manuscript and response state that no hardware validation was undertaken. hil/ kept in the repository, marked not executed.
