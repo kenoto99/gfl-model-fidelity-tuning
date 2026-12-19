@@ -21,15 +21,13 @@
 \usepackage[caption=false,font=normalsize,labelfont=sf,textfont=sf]{subfig}
 \graphicspath{{figures/}}
 % --- resubmission markup: \rev[code]{...} marks new or changed text; in the highlighted build (highlight.flag present) the colour follows the
-%     reviewer the change answers: R1 yellow, R2 blue, R12 green (both), ED grey (editorial); plain text in the clean build
+%     reviewer the change answers (coloured text): R1 red, R2 blue, R12 green (both), ED grey (editorial); plain text in the clean build
 \makeatletter
 \newif\ifhighlight \highlightfalse
 \IfFileExists{highlight.flag}{\highlighttrue}{}
-\definecolor{hlRone}{RGB}{255,240,0}\definecolor{hlRtwo}{RGB}{140,215,255}\definecolor{hlBoth}{RGB}{150,235,150}\definecolor{hlEd}{RGB}{220,220,220}
-\newcommand{\revcol}{hlRone}
-\newcommand{\revword}[1]{{\setlength{\fboxsep}{1pt}\colorbox{\revcol}{\strut #1}}}
-\def\rev@loop#1 #2\@nil{\revword{#1}\ifx\relax#2\relax\else\space\rev@loop#2\@nil\fi}
-\newcommand{\rev}[2][R1]{\ifhighlight\edef\revcol{\ifcsname hl@#1\endcsname\csname hl@#1\endcsname\else hlRone\fi}\rev@loop#2 \relax\@nil\else#2\fi}
+\definecolor{hlRone}{RGB}{200,0,0}\definecolor{hlRtwo}{RGB}{0,60,200}\definecolor{hlBoth}{RGB}{0,130,0}\definecolor{hlEd}{RGB}{110,110,110}
+\colorlet{HLRONE}{hlRone}\colorlet{HLRTWO}{hlRtwo}\colorlet{HLBOTH}{hlBoth}\colorlet{HLED}{hlEd}% section titles are upper-cased by the class
+\newcommand{\rev}[2][R1]{\ifhighlight\textcolor{\ifcsname hl@#1\endcsname\csname hl@#1\endcsname\else hlRone\fi}{#2}\else#2\fi}
 \expandafter\def\csname hl@R1\endcsname{hlRone}\expandafter\def\csname hl@R2\endcsname{hlRtwo}\expandafter\def\csname hl@R12\endcsname{hlBoth}\expandafter\def\csname hl@ED\endcsname{hlEd}
 \makeatother
 
@@ -98,7 +96,7 @@ Rajamangala University of Technology Thanyaburi,
 Pathum Thani 12110, Thailand (e-mail: krischonme.b@en.rmutt.ac.th)}
 
 
-\tfootnote{\rev[R2]{This work received no external funding.}\ifhighlight\ Colour key of this highlighted copy: \colorbox{hlRone}{yellow} = changes answering Reviewer 1; \colorbox{hlRtwo}{blue} = Reviewer 2; \colorbox{hlBoth}{green} = both reviewers; \colorbox{hlEd}{grey} = editorial.\fi}
+\tfootnote{\rev[R2]{This work received no external funding.}}
 
 \markboth{
 Chooseang \headeretal:
