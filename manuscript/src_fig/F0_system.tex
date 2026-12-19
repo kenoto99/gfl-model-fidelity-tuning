@@ -1,0 +1,53 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[american]{circuitikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\ctikzset{bipoles/length=0.9cm, bipoles/thickness=1.1, resistors/scale=0.8, inductors/scale=0.9, capacitors/scale=0.8, instruments/scale=0.9}
+\begin{document}
+\begin{circuitikz}[line width=0.7pt, font=\small, >=Latex,
+  sig/.style={-{Latex[length=2.2mm]}, line width=0.6pt},
+  meas/.style={-{Latex[length=2.2mm]}, line width=0.6pt, densely dashed}]
+% ---------------- dc link and converter ----------------
+\draw (0,0.2) to[battery1, l_=$V_{dc}$] (0,2.0) -- (1.0,2.0) to[C, l=$C_{dc}$] (1.0,0.2) -- (0,0.2);
+\draw (1.0,2.0) -- (1.8,2.0) -- (1.8,1.1);
+\draw (1.0,0.2) -- (1.8,0.2) -- (1.8,1.1);
+\draw[fill=white] (1.8,0.35) rectangle (3.4,1.85);
+\draw (1.8,0.35) -- (3.4,1.85);
+\node at (2.15,1.5) {$=$}; \node at (3.05,0.7) {$\sim$};
+\node[align=center, font=\scriptsize] at (2.6,2.5) {two-level VSC\\ SPWM 5 kHz};
+% ---------------- converter-side filter and current measurement ----------------
+\draw (3.4,1.1) -- (3.8,1.1) node[circ]{} node[above left=0pt and -2pt, font=\scriptsize]{$v_x$}
+      to[L, l=$X_1$ (or $X_f$)] (5.4,1.1)
+      to[R, l=$R_f$] (6.7,1.1)
+      to[rmeterwa, t=A] (7.9,1.1)
+      -- (8.6,1.1) node[circ]{} coordinate (n1);
+\node[font=\scriptsize] at (7.3,1.75) {$i$ ($i_1$)};
+% shunt branch (dashed): current sensor, capacitor, passive damping resistor
+\draw[densely dashed] (n1) to[rmeterwa, t=A] (8.6,-0.2) to[C, l_=$B_c$] (8.6,-1.3) to[R, l_=$R_d$] (8.6,-2.5) node[ground]{};
+\node[font=\scriptsize, anchor=west] at (8.9,0.45) {$i_c$};
+% grid-side reactance (LCL plant) and i2
+\draw (n1) to[L, l=$X_2$ (LCL plant)] (10.3,1.1)
+      to[rmeterwa, t=A] (11.5,1.1)
+      -- (12.2,1.1) node[circ]{} coordinate (pcc);
+\node[font=\scriptsize] at (10.9,1.75) {$i_2$};
+\node[font=\scriptsize, above=2pt] at (12.2,1.2) {PCC};
+% PCC voltage measurement
+\draw (pcc) -- (12.2,0.4) to[rmeterwa, t=V] (12.2,-0.8) node[ground]{};
+% grid Thevenin equivalent
+\draw (pcc) to[L, l=$X_g$] (13.7,1.1) to[R, l=$R_g$] (15.0,1.1) -- (15.5,1.1)
+      to[sV, l_=$e$] (15.5,-0.8) node[ground]{};
+\node[font=\scriptsize, align=left, anchor=west] at (15.8,0.3) {690 V, 50 Hz\\ $Z_g=1/\mathrm{SCR}$\\ $X/R=10$};
+% ---------------- controller ----------------
+\node[draw, align=center, font=\scriptsize, minimum width=12.6cm, minimum height=1.3cm, anchor=north] (ctrl) at (8.6,-3.6)
+  {\textbf{digital controller}\quad $T_s=200\,\mu$s, single update at the carrier valley, computation delay $\tau$\\
+   SRF-PLL; $dq$ PI with predictor $T_p$; feed-forward $g$; virtual resistance $R_v$\\
+   optional: SSDC (B), PLL lead (C), feed-forward filter and angle trim (D); capacitor-current damping $K_{ad}$ (LCL)};
+% measurement signals (dashed) into the controller: taps below each meter
+\draw[meas] (7.3,0.65) -- (7.3,-3.6);  \node[font=\scriptsize, anchor=east] at (7.2,-3.0) {$i$: sampled at $t_k$};
+\draw[meas] (9.3,0.45) -- (9.9,0.45) -- (9.9,-3.6);
+\draw[meas] (10.9,0.65) -- (10.9,-3.6); \node[font=\scriptsize, anchor=west] at (11.0,-3.0) {$i_2$};
+\draw[meas] (12.65,-0.2) -- (13.3,-0.2) -- (13.3,-3.6); \node[font=\scriptsize, anchor=west] at (13.4,-2.6) {$v$: averaged over $[t_{k-1},t_k]$};
+% command to the converter (solid, with arrow into the modulator)
+\draw[sig] (ctrl.west) -- (0.9,-4.25) -- (0.9,-0.5) -- (2.6,-0.5) -- (2.6,0.35);
+\node[font=\scriptsize, align=center, anchor=east] at (0.75,-2.4) {$v_{\mathrm{cmd}}[k]$\\ applied after $\tau$,\\ held for $T_s$};
+\end{circuitikz}
+\end{document}

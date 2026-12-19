@@ -1,0 +1,8 @@
+{"phase": 4, "date": "2026-12-19", "edits": [
+ {"item": "Fig. 1 F0_system redrawn in circuitikz (src_fig/F0_system.tex): dc source + dc-link capacitor + two-level VSC block symbol, ammeters/voltmeter, dashed shunt branch, orthogonal signal lines; v_cmd path no longer crosses labels"},
+ {"item": "Fig. 2 F1_architecture redrawn in TikZ (src_fig/F1_architecture.tex): all arrows anchored on block edges, SSDC input from a junction on the theta signal, i[k] and v[k] measurement paths separated"},
+ {"item": "Abstract condensed from 575 to 242 words (IEEE Access 250-word limit); first page no longer overflows; marked R12"},
+ {"item": "Research question in Sec. I set upright (italic removed)"},
+ {"item": "Table header cells and first-column cells capitalised in all tables (main.tex, tab_*.tex)"},
+ {"item": "Register of revised passages raised to formal academic English (Sec. IV protocol sentence, Sec. IV hold-out definition, Sec. V-D, VI, VII, VIII); no numbers changed"}
+]}

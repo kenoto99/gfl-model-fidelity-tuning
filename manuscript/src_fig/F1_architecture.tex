@@ -1,0 +1,31 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\begin{document}
+\begin{tikzpicture}[font=\small, line width=0.6pt, >=Latex,
+  blk/.style={draw, align=center, minimum height=1.05cm, inner sep=5pt},
+  sig/.style={-{Latex[length=2.2mm]}},
+  lab/.style={font=\scriptsize, inner sep=1.5pt, fill=white}]
+\node[blk] (pll) {SRF-PLL\\ prefilter $f_{pf}$ (lead $\phi_P$)};
+\node[blk, right=1.6cm of pll] (pi) {PI + predictor $T_p$\\ feed-forward $g$, $R_v$};
+\node[blk, right=1.6cm of pi] (dly) {delay $\tau$\\ + PWM (ZOH)};
+\node[blk, right=1.6cm of dly] (plant) {plant (1)\\ L / C / LCL + grid};
+\node[blk, below=1.1cm of pll] (avg) {average over $[t_{k-1},t_k]$\\ rotate $+\omega_b T_s/2$};
+\node[blk, anchor=north east] (ssdc) at ($(pi.south)+(0.55,-1.1)$) {SSDC (B): washout,\\ LPF, 1 ms delay,\\ lead--lag, $K$};
+% forward path
+\draw[sig] (pll) -- node[lab, above, pos=0.65]{$\theta$} (pi);
+\draw[sig] (pi) -- node[lab, above]{$v_{\mathrm{cmd}}[k]$} (dly);
+\draw[sig] (dly) -- node[lab, above]{$v_x(t)$} (plant);
+% v_prev loop: applied command fed back to the predictor
+\draw[sig] (dly.north) -- ++(0,0.55) -| node[lab, above, pos=0.25]{$v_{\mathrm{prev}}$ (applied command)} (pi.north);
+% SSDC branch: PLL frequency deviation to SSDC, correction into PI
+\coordinate (jn) at ($(pll.east)+(0.4,0)$);
+\fill (jn) circle (1.2pt);
+\draw[sig] (jn) -- node[lab, left, pos=0.45]{$\Delta\omega_{\mathrm{PLL}}$} (jn |- ssdc.west) -- (ssdc.west);
+\draw[sig] ($(pi.south)+(-0.3,0)$ |- ssdc.north) -- node[lab, right]{$\Delta i_d^{*}$} ($(pi.south)+(-0.3,0)$);
+% measurement path: plant outputs to the averager and the current controller
+\draw[sig] (plant.south) -- ++(0,-2.85) -| node[lab, above, pos=0.22]{$v(t)$ averaged; $i(t_k)$ sampled} (avg.south);
+\draw[sig] ($(plant.south)+(0,-2.85)$) -| ($(pi.south)+(0.9,0)$);
+\node[lab, anchor=west] at ($(pi.south)+(1.0,-0.5)$) {$i[k]$};
+\draw[sig] (avg.north) -- node[lab, left]{$v[k]$} (pll.south);
+\end{tikzpicture}
+\end{document}
