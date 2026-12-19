@@ -1,4 +1,5 @@
 """Phase O figures (every panel from a results/O file; manifest figures/O/figO_manifest.json)."""
+import sys; sys.path.insert(0, "/home/claude/resub/tex/fig600"); import panelfix
 import os, json, csv, glob
 import numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt

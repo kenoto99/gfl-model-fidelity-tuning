@@ -1,4 +1,5 @@
 """Manuscript figures F3, F5, F7, F8, F10 from Phase-O data (plus the review's rv3_output.json). Run: python3 -I make_ms_figs.py"""
+import sys; sys.path.insert(0, "/home/claude/resub/tex/fig600"); import panelfix
 import os, sys, json, csv, glob
 import numpy as np, matplotlib, warnings
 warnings.filterwarnings("ignore"); np.seterr(all="ignore")
@@ -29,13 +30,12 @@ plt.tight_layout(); plt.savefig(FO + "F3_verification.png", bbox_inches="tight")
 print("F3 nrmse", np.sqrt(np.mean((yt - ym) ** 2)) / np.abs(yt).max())
 
 # ---------------- F10: convergence traces
-fig, ax = plt.subplots(2, 2, figsize=(3.5, 3.6), sharey=True, sharex=True); ax = ax.ravel(); labs = {"SF_ALL": "A", "SSDC_F": "B", "SF_PLEAD": "C", "SF_DFF": "D"}
+fig, ax = plt.subplots(2, 2, figsize=(3.5, 3.8), sharey=True); ax = ax.ravel(); labs = {"SF_ALL": "A", "SSDC_F": "B", "SF_PLEAD": "C", "SF_DFF": "D"}
 for i, a in enumerate(labs):
     for f in sorted(glob.glob(RO + f"runs/O1_{a}_P30A_DE_s60*.json")):
         tr = np.array(json.load(open(f))["trace"]); ax[i].plot(tr[:, 0], np.maximum(tr[:, 1], -0.1), lw=0.7)
     ax[i].set_title(f"({'abcd'[i]}) architecture {labs[a]}", fontsize=8); ax[i].set_xlabel("evaluations"); ax[i].set_ylim(-0.1, 0.42)
 ax[0].set_ylabel("best objective so far"); ax[2].set_ylabel("best objective so far")
-for i in (0,1): ax[i].set_xlabel("")
 plt.tight_layout(); plt.savefig(FO + "F10_convergence.png"); plt.close()
 
 # ---------------- F7: switching vs twin + band decay + time-step convergence

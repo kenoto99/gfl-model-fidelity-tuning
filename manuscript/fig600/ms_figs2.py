@@ -3,6 +3,7 @@ no optimisation, no new designs.  Sources: results/O/runs/O1_*.json (Phase-O win
 results/O/O1_rescore_N.csv / O1_rescore_O.csv, src/O_objective.py (sampled map), src/K_s3_validate.py (hold-out set).
 Run from anywhere:  python3 make_ms_figs2.py        (needs /home/claude/pkgO)
 """
+import sys; sys.path.insert(0, "/home/claude/resub/tex/fig600"); import panelfix
 import os, sys, json, glob, csv
 import numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib; import matplotlib.pyplot as plt
